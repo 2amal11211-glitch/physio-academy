@@ -14,12 +14,13 @@ export default async function TopicPage({
 }) {
   const { locale, section, topic } = await params;
 
-  if (
+if (
   section !== "anatomical-sciences" ||
-  !["topic-1", "topic-2"].includes(topic)
+  !["topic-1", "topic-2", "topic-3"].includes(topic)
 ) {
   notFound();
-}
+}  
+  
   const ar = locale === "ar";
 
 if (topic === "topic-2") {
