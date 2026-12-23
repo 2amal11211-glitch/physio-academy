@@ -1,3 +1,4 @@
+
 export type Section = {
   slug: string;
   icon: string;
@@ -7,16 +8,160 @@ export type Section = {
 };
 
 export const sections: Section[] = [
-  { slug: "introduction", icon: "BookOpen", title: { ar: "مدخل إلى العلاج الطبيعي", en: "Introduction to Physiotherapy" }, description: { ar: "تعرف على المهنة وتاريخها وأدوار أخصائي العلاج الطبيعي.", en: "Explore the profession, its history, and the role of physiotherapists." }, groups: { ar: ["تعريف التخصص", "تاريخ العلاج الطبيعي", "أخلاقيات المهنة"], en: ["The profession", "History of physiotherapy", "Professional ethics"] } },
-  { slug: "human-sciences", icon: "Dna", title: { ar: "علوم جسم الإنسان", en: "Human Body Sciences" }, description: { ar: "العلوم الأساسية التي تفسر بنية الجسم ووظائفه.", en: "Foundational sciences explaining body structure and function." }, groups: { ar: ["التشريح", "وظائف الأعضاء", "علم الأنسجة", "علم الأمراض", "علم الأعصاب"], en: ["Anatomy", "Physiology", "Histology", "Pathology", "Neuroscience"] } },
-  { slug: "movement", icon: "Activity", title: { ar: "علم الحركة والميكانيكا الحيوية", en: "Movement & Biomechanics" }, description: { ar: "فهم الحركة والقوة والاتزان وتحليل المشي.", en: "Understand movement, forces, balance, and gait." }, groups: { ar: ["علم الحركة", "الميكانيكا الحيوية", "تحليل المشي"], en: ["Kinesiology", "Biomechanics", "Gait analysis"] } },
-  { slug: "clinical-assessment", icon: "Stethoscope", title: { ar: "التقييم والفحص السريري", en: "Clinical Assessment" }, description: { ar: "مبادئ جمع المعلومات والفحص وقياس الوظيفة.", en: "Principles of history taking, examination, and functional measurement." }, groups: { ar: ["التاريخ المرضي", "مدى الحركة والقوة", "الاختبارات السريرية"], en: ["Patient history", "Range of motion and strength", "Clinical tests"] } },
-  { slug: "treatment-methods", icon: "HandHeart", title: { ar: "الوسائل والتقنيات العلاجية", en: "Treatment Methods" }, description: { ar: "نظرة علمية على التمارين والوسائل والتدخلات التأهيلية.", en: "Scientific overview of exercise, modalities, and rehabilitation interventions." }, groups: { ar: ["التمارين العلاجية", "العلاج اليدوي", "الوسائل الفيزيائية"], en: ["Therapeutic exercise", "Manual therapy", "Physical agents"] } },
-  { slug: "specialties", icon: "Layers", title: { ar: "التخصصات والفروع", en: "Specialties" }, description: { ar: "اكتشف مجالات الممارسة المختلفة في العلاج الطبيعي.", en: "Explore the different areas of physiotherapy practice." }, groups: { ar: ["العظام", "الأعصاب", "الأطفال", "القلب والرئة", "الرياضة"], en: ["Musculoskeletal", "Neurology", "Paediatrics", "Cardiorespiratory", "Sports"] } },
-  { slug: "conditions", icon: "HeartPulse", title: { ar: "موسوعة الحالات المرضية", en: "Conditions Encyclopedia" }, description: { ar: "تعرف على الحالات وتأثيرها الوظيفي ومبادئ التأهيل.", en: "Understand conditions, their functional impact, and rehabilitation principles." }, groups: { ar: ["العمود الفقري", "الطرف العلوي", "الطرف السفلي", "الحالات العصبية"], en: ["Spine", "Upper limb", "Lower limb", "Neurological conditions"] } },
-  { slug: "rehabilitation", icon: "PersonStanding", title: { ar: "التأهيل والتطبيق العملي", en: "Rehabilitation & Practice" }, description: { ar: "ربط المعرفة بالتخطيط التأهيلي وقياس النتائج.", en: "Connect knowledge to rehabilitation planning and outcome measurement." }, groups: { ar: ["تخطيط التأهيل", "الأهداف العلاجية", "قياس النتائج"], en: ["Rehabilitation planning", "Treatment goals", "Outcome measures"] } },
-  { slug: "clinical-training", icon: "GraduationCap", title: { ar: "التدريب السريري", en: "Clinical Training" }, description: { ar: "موارد تعليمية للاستعداد للتدريب والتعلم تحت الإشراف.", en: "Learning resources for supervised clinical education." }, groups: { ar: ["الاستعداد للتدريب", "التوثيق", "التواصل المهني"], en: ["Placement preparation", "Documentation", "Professional communication"] } },
-  { slug: "research", icon: "Microscope", title: { ar: "البحث العلمي والطب المبني على الدليل", en: "Research & Evidence-Based Practice" }, description: { ar: "تعلم قراءة الأبحاث وتقييم الأدلة العلمية.", en: "Learn to read research and appraise scientific evidence." }, groups: { ar: ["تصميم الدراسات", "قراءة الأبحاث", "الإحصاء الحيوي"], en: ["Study design", "Critical appraisal", "Biostatistics"] } },
-  { slug: "career", icon: "BriefcaseBusiness", title: { ar: "الحياة المهنية والتوظيف", en: "Career & Employment" }, description: { ar: "دليل الانتقال من الدراسة إلى الممارسة المهنية عالميًا.", en: "A guide from education to professional practice around the world." }, groups: { ar: ["السيرة الذاتية", "الترخيص المهني", "المقابلات"], en: ["CV and portfolio", "Professional registration", "Interviews"] } },
-  { slug: "continuing-education", icon: "LibraryBig", title: { ar: "التعليم المستمر والتطوير المهني", en: "Continuing Professional Development" }, description: { ar: "استكشف التعلم مدى الحياة والتخصصات المتقدمة.", en: "Explore lifelong learning and advanced professional development." }, groups: { ar: ["الدراسات العليا", "المؤتمرات", "التطوير المهني"], en: ["Postgraduate study", "Conferences", "Professional development"] } }
+  {
+    slug: "anatomical-sciences",
+    icon: "Bone",
+    title: { ar: "العلوم التشريحية", en: "Anatomical Sciences" },
+    description: {
+      ar: "دراسة تركيب جسم الإنسان والأجهزة والأنسجة والعضلات والأعصاب والمفاصل.",
+      en: "Study of human structure, body systems, tissues, muscles, nerves, and joints."
+    },
+    groups: {
+      ar: ["التشريح العام", "تشريح الجهاز العضلي الهيكلي", "التشريح العصبي", "تشريح القلب والأوعية", "تشريح الجهاز التنفسي", "المفاصل والأربطة"],
+      en: ["General Anatomy", "Musculoskeletal Anatomy", "Neuroanatomy", "Cardiovascular Anatomy", "Respiratory Anatomy", "Joints and Ligaments"]
+    }
+  },
+  {
+    slug: "human-physiology",
+    icon: "Activity",
+    title: { ar: "علم وظائف الأعضاء", en: "Human Physiology" },
+    description: {
+      ar: "فهم وظائف أجهزة الجسم وآليات عملها واستجابتها للنشاط البدني.",
+      en: "Understand body systems, their functions, and responses to physical activity."
+    },
+    groups: {
+      ar: ["فسيولوجيا الخلية", "فسيولوجيا العضلات", "الفسيولوجيا العصبية", "فسيولوجيا القلب والدورة الدموية", "فسيولوجيا التنفس", "فسيولوجيا التمارين"],
+      en: ["Cell Physiology", "Muscle Physiology", "Neurophysiology", "Cardiovascular Physiology", "Respiratory Physiology", "Exercise Physiology"]
+    }
+  },
+  {
+    slug: "kinesiology-biomechanics",
+    icon: "PersonStanding",
+    title: { ar: "علم الحركة والميكانيكا الحيوية", en: "Kinesiology & Biomechanics" },
+    description: {
+      ar: "تحليل حركة الإنسان والقوى المؤثرة في الجسم والاتزان والمشي.",
+      en: "Analysis of human movement, forces, balance, and gait."
+    },
+    groups: {
+      ar: ["علم الحركة", "ميكانيكا المفاصل", "تحليل المشي", "ميكانيكا العمود الفقري", "القوى والعزوم", "الحركة الوظيفية"],
+      en: ["Kinesiology", "Joint Mechanics", "Gait Analysis", "Spinal Biomechanics", "Forces and Moments", "Functional Movement"]
+    }
+  },
+  {
+    slug: "clinical-assessment",
+    icon: "Stethoscope",
+    title: { ar: "التقييم والفحص السريري", en: "Clinical Assessment & Examination" },
+    description: {
+      ar: "منهجية أخذ التاريخ المرضي والفحص البدني والتقييم الوظيفي والاستدلال السريري.",
+      en: "Patient history, physical examination, functional assessment, and clinical reasoning."
+    },
+    groups: {
+      ar: ["التاريخ المرضي", "الفحص البدني", "تقييم القوة العضلية", "مدى الحركة", "التقييم العصبي", "مقاييس النتائج", "الاستدلال السريري"],
+      en: ["Patient History", "Physical Examination", "Muscle Strength Assessment", "Range of Motion", "Neurological Assessment", "Outcome Measures", "Clinical Reasoning"]
+    }
+  },
+  {
+    slug: "musculoskeletal-physiotherapy",
+    icon: "Bone",
+    title: { ar: "العلاج الطبيعي العضلي الهيكلي", en: "Musculoskeletal Physiotherapy" },
+    description: {
+      ar: "دراسة اضطرابات العضلات والمفاصل والعظام وأساليب التأهيل المرتبطة بها.",
+      en: "Study of musculoskeletal disorders and their rehabilitation approaches."
+    },
+    groups: {
+      ar: ["اضطرابات الكتف", "اضطرابات الركبة", "آلام الظهر والرقبة", "إصابات الأربطة والعضلات", "التأهيل بعد العمليات", "اضطرابات المفاصل"],
+      en: ["Shoulder Conditions", "Knee Conditions", "Back and Neck Conditions", "Ligament and Muscle Injuries", "Postoperative Rehabilitation", "Joint Disorders"]
+    }
+  },
+  {
+    slug: "neurological-physiotherapy",
+    icon: "Brain",
+    title: { ar: "العلاج الطبيعي العصبي", en: "Neurological Physiotherapy" },
+    description: {
+      ar: "تأهيل الاضطرابات العصبية وتأثيرها على الحركة والاتزان والوظائف اليومية.",
+      en: "Rehabilitation of neurological conditions affecting movement, balance, and daily function."
+    },
+    groups: {
+      ar: ["السكتة الدماغية", "إصابات الحبل الشوكي", "التصلب المتعدد", "مرض باركنسون", "إصابات الدماغ", "الاتزان والتناسق الحركي"],
+      en: ["Stroke", "Spinal Cord Injury", "Multiple Sclerosis", "Parkinson's Disease", "Traumatic Brain Injury", "Balance and Coordination"]
+    }
+  },
+  {
+    slug: "pediatric-physiotherapy",
+    icon: "Baby",
+    title: { ar: "العلاج الطبيعي للأطفال", en: "Pediatric Physiotherapy" },
+    description: {
+      ar: "النمو الحركي وتقييم وتأهيل الاضطرابات الحركية لدى الأطفال.",
+      en: "Motor development, assessment, and rehabilitation of pediatric conditions."
+    },
+    groups: {
+      ar: ["النمو الحركي", "الشلل الدماغي", "التأخر النمائي", "الاضطرابات العصبية العضلية", "التقييم الحركي للأطفال", "التدخل المبكر"],
+      en: ["Motor Development", "Cerebral Palsy", "Developmental Delay", "Neuromuscular Disorders", "Pediatric Assessment", "Early Intervention"]
+    }
+  },
+  {
+    slug: "cardiopulmonary-physiotherapy",
+    icon: "HeartPulse",
+    title: { ar: "العلاج الطبيعي القلبي الرئوي", en: "Cardiopulmonary Physiotherapy" },
+    description: {
+      ar: "تأهيل أمراض القلب والجهاز التنفسي وتحسين القدرة الوظيفية والتحمل.",
+      en: "Cardiac and respiratory rehabilitation to improve functional capacity and endurance."
+    },
+    groups: {
+      ar: ["فسيولوجيا القلب والرئة", "التأهيل القلبي", "التأهيل الرئوي", "تقنيات تنظيف مجرى الهواء", "تمارين التنفس", "اختبارات القدرة البدنية"],
+      en: ["Cardiopulmonary Physiology", "Cardiac Rehabilitation", "Pulmonary Rehabilitation", "Airway Clearance", "Breathing Exercises", "Exercise Capacity"]
+    }
+  },
+  {
+    slug: "sports-physiotherapy",
+    icon: "Trophy",
+    title: { ar: "العلاج الطبيعي الرياضي", en: "Sports Physiotherapy" },
+    description: {
+      ar: "الوقاية من الإصابات الرياضية وتقييمها وتأهيلها والعودة الآمنة للنشاط.",
+      en: "Sports injury prevention, assessment, rehabilitation, and return to sport."
+    },
+    groups: {
+      ar: ["الإصابات الرياضية", "الوقاية من الإصابات", "التأهيل الرياضي", "العودة إلى الرياضة", "الأداء البدني", "اختبارات اللياقة"],
+      en: ["Sports Injuries", "Injury Prevention", "Sports Rehabilitation", "Return to Sport", "Physical Performance", "Fitness Testing"]
+    }
+  },
+  {
+    slug: "therapeutic-interventions",
+    icon: "HandHeart",
+    title: { ar: "التدخلات والوسائل العلاجية", en: "Therapeutic Interventions & Modalities" },
+    description: {
+      ar: "المبادئ العلمية للتدخلات العلاجية والتمارين والوسائل الفيزيائية.",
+      en: "Scientific principles of therapeutic interventions, exercise, and physical modalities."
+    },
+    groups: {
+      ar: ["التمارين العلاجية", "العلاج اليدوي", "العلاج الكهربائي", "الوسائل الحرارية", "العلاج المائي", "تدريب المشي", "التدريب الوظيفي"],
+      en: ["Therapeutic Exercise", "Manual Therapy", "Electrotherapy", "Thermal Modalities", "Aquatic Therapy", "Gait Training", "Functional Training"]
+    }
+  },
+  {
+    slug: "specialized-physiotherapy",
+    icon: "Layers",
+    title: { ar: "تخصصات العلاج الطبيعي المتقدمة", en: "Specialized Physiotherapy" },
+    description: {
+      ar: "مجالات الممارسة المتخصصة والفئات التي تحتاج إلى برامج تأهيلية متقدمة.",
+      en: "Specialized practice areas and populations requiring advanced rehabilitation."
+    },
+    groups: {
+      ar: ["صحة المرأة", "صحة الحوض", "علاج كبار السن", "التأهيل في العناية المركزة", "تأهيل الحروق", "إدارة الألم"],
+      en: ["Women's Health", "Pelvic Health", "Geriatric Physiotherapy", "ICU Rehabilitation", "Burn Rehabilitation", "Pain Management"]
+    }
+  },
+  {
+    slug: "research-evidence",
+    icon: "Microscope",
+    title: { ar: "البحث العلمي والممارسة المبنية على الدليل", en: "Research & Evidence-Based Practice" },
+    description: {
+      ar: "أسس البحث العلمي والإحصاء الحيوي وتقييم الأدلة وتطبيقها في الممارسة.",
+      en: "Research methodology, biostatistics, evidence appraisal, and clinical application."
+    },
+    groups: {
+      ar: ["منهجية البحث", "الإحصاء الحيوي", "الممارسة المبنية على الدليل", "التقييم النقدي", "تصميم الدراسات", "أخلاقيات البحث", "الكتابة العلمية"],
+      en: ["Research Methodology", "Biostatistics", "Evidence-Based Practice", "Critical Appraisal", "Research Design", "Research Ethics", "Scientific Writing"]
+    }
+  }
 ];
