@@ -23,6 +23,689 @@ if (
   
   const ar = locale === "ar";
 
+if (topic === "topic-3") {
+  const topics = ar
+    ? [
+        {
+          title: "1. التنظيم العام للجهاز العصبي",
+          text: "الجهاز العصبي شبكة متخصصة في استقبال المعلومات الحسية ومعالجتها وإصدار الاستجابات المناسبة. وينقسم تشريحيًا إلى الجهاز العصبي المركزي، ويشمل الدماغ والحبل الشوكي، والجهاز العصبي الطرفي، ويشمل الأعصاب والعقد العصبية خارج الجهاز المركزي."
+        },
+        {
+          title: "2. الجهاز العصبي المركزي",
+          text: "يتكون الجهاز العصبي المركزي من الدماغ والحبل الشوكي. يستقبل المعلومات ويحللها وينسق الاستجابات الحركية والحسية والوظائف المعرفية. يحمي الجمجمة الدماغ، بينما تحيط الفقرات بالحبل الشوكي."
+        },
+        {
+          title: "3. أقسام الدماغ الرئيسية",
+          text: "يشمل الدماغ المخ، والمخيخ، وجذع الدماغ. يتكون المخ من نصفي كرة مخية، ويشارك في الإدراك والحركة الإرادية والذاكرة واللغة. يساهم المخيخ في تنسيق الحركة والتوازن والتعلم الحركي. أما جذع الدماغ فيربط الدماغ بالحبل الشوكي ويساهم في تنظيم وظائف حيوية."
+        },
+        {
+          title: "4. الفصوص المخية",
+          text: "يقسم كل نصف كرة مخية إلى فصوص رئيسية: الفص الجبهي المرتبط بالتخطيط والحركة الإرادية والوظائف التنفيذية، والفص الجداري المرتبط بمعالجة المعلومات الحسية الجسدية، والفص الصدغي المرتبط بالسمع والذاكرة وفهم اللغة، والفص القذالي المسؤول بصورة أساسية عن معالجة المعلومات البصرية."
+        },
+        {
+          title: "5. الحبل الشوكي",
+          text: "يمتد الحبل الشوكي داخل القناة الفقرية، وينقل المعلومات بين الدماغ وأجزاء الجسم، كما يشارك في تنفيذ المنعكسات الشوكية. تتصل به الأعصاب الشوكية عبر جذور خلفية حسية وجذور أمامية حركية."
+        },
+        {
+          title: "6. المادة الرمادية والمادة البيضاء",
+          text: "تحتوي المادة الرمادية بصورة أساسية على أجسام الخلايا العصبية والتشابكات العصبية، بينما تحتوي المادة البيضاء على ألياف عصبية يغطي كثيرًا منها غمد الميالين. يختلف ترتيب المادتين بين الدماغ والحبل الشوكي."
+        },
+        {
+          title: "7. الخلايا العصبية والخلايا الدبقية",
+          text: "العصبون هو الوحدة الوظيفية الأساسية للجهاز العصبي، ويتكون عادة من جسم الخلية والتغصنات والمحور العصبي. تستقبل التغصنات الإشارات، وينقل المحور السيالات العصبية. أما الخلايا الدبقية فتدعم الخلايا العصبية وتحميها وتساهم في تغذيتها وعزل أليافها."
+        },
+        {
+          title: "8. الجهاز العصبي الطرفي",
+          text: "يتكون الجهاز العصبي الطرفي من الأعصاب القحفية والأعصاب الشوكية والعقد العصبية. تنقل الأعصاب الحسية المعلومات من المستقبلات إلى الجهاز العصبي المركزي، بينما تنقل الأعصاب الحركية الأوامر إلى العضلات والغدد."
+        },
+        {
+          title: "9. الجهاز العصبي الذاتي",
+          text: "ينظم الجهاز العصبي الذاتي كثيرًا من الوظائف اللاإرادية، مثل معدل ضربات القلب والهضم ونشاط الغدد. وينقسم وظيفيًا إلى الجهاز الودي والجهاز نظير الودي، اللذين يتكاملان في تنظيم وظائف الأعضاء."
+        },
+        {
+          title: "10. المسارات الحسية والحركية",
+          text: "تنقل المسارات الحسية معلومات مثل اللمس والألم والحرارة ووضعية المفاصل إلى الجهاز العصبي المركزي. أما المسارات الحركية فتنقل الأوامر من المراكز العصبية إلى العضلات، وتشارك في التحكم بالحركة الإرادية والوضعية والتوازن."
+        }
+      ]
+    : [
+        {
+          title: "1. General Organization of the Nervous System",
+          text: "The nervous system is a specialized network that receives sensory information, processes it, and produces appropriate responses. Anatomically, it is divided into the central nervous system, consisting of the brain and spinal cord, and the peripheral nervous system, consisting of nerves and ganglia outside the central nervous system."
+        },
+        {
+          title: "2. Central Nervous System",
+          text: "The central nervous system consists of the brain and spinal cord. It receives and processes information and coordinates sensory, motor, and cognitive functions. The skull protects the brain, while the vertebral column surrounds the spinal cord."
+        },
+        {
+          title: "3. Major Divisions of the Brain",
+          text: "The major divisions include the cerebrum, cerebellum, and brainstem. The cerebrum contributes to perception, voluntary movement, memory, and language. The cerebellum contributes to movement coordination, balance, and motor learning. The brainstem connects the brain to the spinal cord and participates in vital functions."
+        },
+        {
+          title: "4. Cerebral Lobes",
+          text: "Each cerebral hemisphere is divided into major lobes. The frontal lobe contributes to planning, voluntary movement, and executive functions. The parietal lobe processes somatic sensory information. The temporal lobe contributes to hearing, memory, and language comprehension. The occipital lobe is primarily responsible for visual processing."
+        },
+        {
+          title: "5. Spinal Cord",
+          text: "The spinal cord runs within the vertebral canal. It carries information between the brain and the body and participates in spinal reflexes. Spinal nerves connect through posterior sensory roots and anterior motor roots."
+        },
+        {
+          title: "6. Gray Matter and White Matter",
+          text: "Gray matter primarily contains neuronal cell bodies and synapses, whereas white matter contains nerve fibers, many of which are covered by myelin. The arrangement of these tissues differs between the brain and spinal cord."
+        },
+        {
+          title: "7. Neurons and Glial Cells",
+          text: "The neuron is the basic functional unit of the nervous system. It typically consists of a cell body, dendrites, and an axon. Dendrites receive signals, while the axon conducts nerve impulses. Glial cells support, protect, nourish, and insulate nervous tissue."
+        },
+        {
+          title: "8. Peripheral Nervous System",
+          text: "The peripheral nervous system includes cranial nerves, spinal nerves, and ganglia. Sensory nerves carry information from receptors to the central nervous system, while motor nerves transmit commands to muscles and glands."
+        },
+        {
+          title: "9. Autonomic Nervous System",
+          text: "The autonomic nervous system regulates many involuntary functions, including heart rate, digestion, and glandular activity. It is functionally divided into sympathetic and parasympathetic divisions, which work together to regulate organ function."
+        },
+        {
+          title: "10. Sensory and Motor Pathways",
+          text: "Sensory pathways carry information such as touch, pain, temperature, and joint position to the central nervous system. Motor pathways transmit commands from neural centers to muscles and contribute to voluntary movement, posture, and balance."
+        }
+      ];
+
+  const terms = ar
+    ? [
+        ["الدماغ", "Brain", "الجزء الرئيسي من الجهاز العصبي المركزي الموجود داخل الجمجمة."],
+        ["الحبل الشوكي", "Spinal Cord", "تركيب عصبي ينقل المعلومات بين الدماغ والجسم ويساهم في المنعكسات."],
+        ["العصبون", "Neuron", "خلية متخصصة في استقبال الإشارات العصبية ومعالجتها ونقلها."],
+        ["التغصنات", "Dendrites", "امتدادات خلوية تستقبل الإشارات من خلايا أخرى."],
+        ["المحور العصبي", "Axon", "امتداد ينقل السيال العصبي بعيدًا عن جسم الخلية."],
+        ["الميالين", "Myelin", "غمد عازل يحيط بكثير من المحاور العصبية ويساعد على سرعة التوصيل."],
+        ["المشبك العصبي", "Synapse", "منطقة اتصال وظيفي تنتقل عبرها الإشارة بين الخلايا."],
+        ["المنعكس", "Reflex", "استجابة عصبية سريعة ونمطية لمنبه معين."]
+      ]
+    : [
+        ["Brain", "الدماغ", "The main part of the central nervous system located inside the skull."],
+        ["Spinal Cord", "الحبل الشوكي", "A neural structure that carries information between the brain and body and participates in reflexes."],
+        ["Neuron", "العصبون", "A specialized cell that receives, processes, and transmits neural signals."],
+        ["Dendrites", "التغصنات", "Cellular extensions that receive signals from other cells."],
+        ["Axon", "المحور العصبي", "An extension that carries nerve impulses away from the cell body."],
+        ["Myelin", "الميالين", "An insulating sheath surrounding many axons and supporting faster conduction."],
+        ["Synapse", "المشبك العصبي", "A functional junction through which signals pass between cells."],
+        ["Reflex", "المنعكس", "A rapid, stereotyped neural response to a stimulus."]
+      ];
+
+  const questions = ar
+    ? [
+        {
+          q: "ما المكونان الرئيسيان للجهاز العصبي المركزي؟",
+          options: ["الدماغ والحبل الشوكي", "الأعصاب والعضلات", "الأعصاب القحفية والعقد", "المخيخ والأعصاب الطرفية"],
+          answer: 0,
+          why: "يتكون الجهاز العصبي المركزي من الدماغ والحبل الشوكي."
+        },
+        {
+          q: "أي جزء من الدماغ يساهم بصورة أساسية في تنسيق الحركة والتوازن؟",
+          options: ["الفص القذالي", "المخيخ", "الفص الصدغي", "المهاد"],
+          answer: 1,
+          why: "يساهم المخيخ في تنسيق الحركة والتوازن والتعلم الحركي."
+        },
+        {
+          q: "أي جذر من جذور العصب الشوكي ينقل المعلومات الحسية إلى الحبل الشوكي؟",
+          options: ["الجذر الأمامي", "الجذر الخلفي", "الجذر العضلي", "الجذر الجانبي"],
+          answer: 1,
+          why: "الجذر الخلفي حسي، بينما الجذر الأمامي حركي."
+        },
+        {
+          q: "ما الوظيفة الأساسية للميالين؟",
+          options: ["إنتاج الهرمونات", "تكوين العظام", "المساعدة على سرعة توصيل السيال العصبي", "إنتاج السائل الزلالي"],
+          answer: 2,
+          why: "يساعد غمد الميالين على زيادة سرعة انتقال السيالات العصبية على طول المحور."
+        },
+        {
+          q: "أي فص يرتبط بصورة أساسية بمعالجة المعلومات البصرية؟",
+          options: ["الجبهي", "الجداري", "الصدغي", "القذالي"],
+          answer: 3,
+          why: "الفص القذالي هو المركز الرئيسي لمعالجة المعلومات البصرية."
+        },
+        {
+          q: "ما القسم المسؤول عن تنظيم كثير من الوظائف اللاإرادية؟",
+          options: ["الجهاز العصبي الذاتي", "الجهاز الهيكلي", "الجهاز العضلي", "الجهاز الحسي الجسدي فقط"],
+          answer: 0,
+          why: "ينظم الجهاز العصبي الذاتي وظائف مثل نشاط القلب والهضم والغدد."
+        }
+      ]
+    : [
+        {
+          q: "What are the two main components of the central nervous system?",
+          options: ["Brain and spinal cord", "Nerves and muscles", "Cranial nerves and ganglia", "Cerebellum and peripheral nerves"],
+          answer: 0,
+          why: "The central nervous system consists of the brain and spinal cord."
+        },
+        {
+          q: "Which brain structure primarily contributes to movement coordination and balance?",
+          options: ["Occipital lobe", "Cerebellum", "Temporal lobe", "Thalamus"],
+          answer: 1,
+          why: "The cerebellum contributes to movement coordination, balance, and motor learning."
+        },
+        {
+          q: "Which spinal nerve root carries sensory information into the spinal cord?",
+          options: ["Anterior root", "Posterior root", "Muscular root", "Lateral root"],
+          answer: 1,
+          why: "The posterior root is sensory, whereas the anterior root is motor."
+        },
+        {
+          q: "What is the main function of myelin?",
+          options: ["Hormone production", "Bone formation", "Supporting faster nerve impulse conduction", "Synovial fluid production"],
+          answer: 2,
+          why: "Myelin increases the speed of impulse transmission along many axons."
+        },
+        {
+          q: "Which lobe is primarily associated with visual processing?",
+          options: ["Frontal", "Parietal", "Temporal", "Occipital"],
+          answer: 3,
+          why: "The occipital lobe is the main cortical region for visual processing."
+        },
+        {
+          q: "Which division regulates many involuntary functions?",
+          options: ["Autonomic nervous system", "Skeletal system", "Muscular system", "Somatic sensory system only"],
+          answer: 0,
+          why: "The autonomic nervous system regulates functions such as cardiac activity, digestion, and glandular activity."
+        }
+      ];
+
+  return (
+    <main dir={ar ? "rtl" : "ltr"}>
+      <section className="page-hero">
+        <div className="container">
+          <div className="breadcrumb">
+            <Link href={`/${locale}`}>PHYSIO ACADEMY</Link>
+            {" / "}
+            <Link href={`/${locale}/anatomical-sciences`}>
+              {ar ? "العلوم التشريحية" : "ANATOMICAL SCIENCES"}
+            </Link>
+            {" / "}
+            {ar ? "التشريح العصبي" : "NEUROANATOMY"}
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 25 }}>
+            {ar ? "الدرس الثالث · التشريح العصبي" : "LESSON 03 · NEUROANATOMY"}
+          </div>
+
+          <h1>
+            {ar
+              ? "التشريح العصبي: بنية الجهاز العصبي وتنظيمه"
+              : "Neuroanatomy: Structure and Organization of the Nervous System"}
+          </h1>
+
+          <p>
+            {ar
+              ? "استكشف البنية التشريحية للجهاز العصبي، وأقسام الدماغ والحبل الشوكي، والخلايا العصبية والمسارات الحسية والحركية، وعلاقتها بالوظيفة الحركية في العلاج الطبيعي."
+              : "Explore the anatomical organization of the nervous system, the brain and spinal cord, neurons, sensory and motor pathways, and their relationship to movement in physiotherapy."}
+          </p>
+
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 18, marginTop: 25, fontSize: 12 }}>
+            <span>{ar ? "المستوى: جامعي" : "Level: Undergraduate"}</span>
+            <span>{ar ? "المجال: العلوم التشريحية" : "Field: Anatomical Sciences"}</span>
+            <span>{ar ? "اللغة: عربي / English" : "Language: English / Arabic"}</span>
+          </div>
+        </div>
+      </section>
+
+      <div className="container content-layout">
+        <article className="content-main">
+          <div className="section-kicker">01 · {ar ? "مقدمة" : "INTRODUCTION"}</div>
+          <h2>{ar ? "ما التشريح العصبي؟" : "What Is Neuroanatomy?"}</h2>
+          <p>
+            {ar
+              ? "التشريح العصبي (Neuroanatomy) هو فرع من علم التشريح يدرس البنية المادية للجهاز العصبي، بما يشمل الدماغ والحبل الشوكي والأعصاب والخلايا العصبية، والعلاقات بين هذه التراكيب."
+              : "Neuroanatomy is the branch of anatomy concerned with the physical structure of the nervous system, including the brain, spinal cord, nerves, neurons, and the relationships between these structures."}
+          </p>
+          <p>
+            {ar
+              ? "يمثل الجهاز العصبي حلقة الاتصال والتحكم بين أجزاء الجسم؛ فهو يستقبل المعلومات من البيئة الداخلية والخارجية، ويعالجها، وينسق الاستجابات المناسبة. وتُعد معرفته ضرورية لفهم التحكم الحركي والتوازن والإحساس والتعلم الحركي في العلاج الطبيعي."
+              : "The nervous system provides communication and control throughout the body. It receives information from the internal and external environments, processes it, and coordinates appropriate responses. Understanding it is essential for studying motor control, balance, sensation, and motor learning in physiotherapy."}
+          </p>
+
+          <figure style={{ margin: "25px 0", padding: 18, background: "#f4efe4", border: "1px solid var(--line)" }}>
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Brain_human_sagittal_section.svg"
+              alt="Human brain sagittal section anatomical illustration"
+              style={{ width: "100%", maxHeight: 460, objectFit: "contain" }}
+              loading="lazy"
+            />
+            <figcaption style={{ fontSize: 12, lineHeight: 1.8, color: "var(--muted)" }}>
+              {ar ? "مقطع سهمي تشريحي للدماغ يوضح عددًا من التراكيب الداخلية." : "Sagittal anatomical section of the brain showing internal structures."}
+              {" "}
+              <a href="https://commons.wikimedia.org/wiki/Special:FilePath/Brain_human_sagittal_section.svg" target="_blank" rel="noreferrer">Wikimedia Commons</a>
+            </figcaption>
+          </figure>
+
+          <div className="section-kicker">02 · {ar ? "الأهداف التعليمية" : "LEARNING OBJECTIVES"}</div>
+          <h2>{ar ? "بنهاية الدرس ستكون قادرًا على:" : "By the end of this lesson, you should be able to:"}</h2>
+          <ul>
+            {(ar
+              ? [
+                  "التمييز بين الجهاز العصبي المركزي والطرفي.",
+                  "تحديد الأقسام الرئيسية للدماغ ووظائفها العامة.",
+                  "شرح التنظيم التشريحي للحبل الشوكي.",
+                  "التمييز بين المادة الرمادية والمادة البيضاء.",
+                  "وصف تركيب العصبون ووظائف الخلايا الدبقية.",
+                  "شرح المبادئ الأساسية للمسارات الحسية والحركية.",
+                  "ربط التشريح العصبي بالتحكم الحركي والتوازن في العلاج الطبيعي."
+                ]
+              : [
+                  "Differentiate the central and peripheral nervous systems.",
+                  "Identify the major brain divisions and their general functions.",
+                  "Describe the anatomical organization of the spinal cord.",
+                  "Differentiate gray matter from white matter.",
+                  "Describe neuron structure and glial cell functions.",
+                  "Explain the basic principles of sensory and motor pathways.",
+                  "Relate neuroanatomy to motor control and balance in physiotherapy."
+                ]
+            ).map((item) => <li key={item}>{item}</li>)}
+          </ul>
+
+          <div className="section-kicker">03 · {ar ? "التنظيم العصبي" : "NERVOUS SYSTEM ORGANIZATION"}</div>
+          <h2>{ar ? "التقسيم التشريحي للجهاز العصبي" : "Anatomical Divisions of the Nervous System"}</h2>
+          <p>
+            {ar
+              ? "يقسم الجهاز العصبي تشريحيًا إلى قسمين رئيسيين، يعملان بصورة متكاملة:"
+              : "The nervous system is anatomically divided into two major components that function together:"}
+          </p>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 14, margin: "22px 0" }}>
+            <div style={{ padding: 20, background: "#f4efe4", border: "1px solid var(--line)" }}>
+              <h3 style={{ color: "var(--navy)", marginTop: 0 }}>{ar ? "الجهاز العصبي المركزي" : "Central Nervous System"}</h3>
+              <strong>Central Nervous System (CNS)</strong>
+              <p>{ar ? "الدماغ والحبل الشوكي. يمثل مركز استقبال المعلومات ومعالجتها وتنسيق الاستجابات." : "The brain and spinal cord. It receives and processes information and coordinates responses."}</p>
+            </div>
+            <div style={{ padding: 20, background: "#fff", border: "1px solid var(--line)" }}>
+              <h3 style={{ color: "var(--navy)", marginTop: 0 }}>{ar ? "الجهاز العصبي الطرفي" : "Peripheral Nervous System"}</h3>
+              <strong>Peripheral Nervous System (PNS)</strong>
+              <p>{ar ? "الأعصاب والعقد العصبية خارج الجهاز المركزي، وتربط الجهاز المركزي ببقية الجسم." : "Nerves and ganglia outside the CNS, connecting it to the rest of the body."}</p>
+            </div>
+          </div>
+
+          <div className="section-kicker">04 · {ar ? "الدماغ" : "THE BRAIN"}</div>
+          <h2>{ar ? "الأقسام الرئيسية للدماغ" : "Major Divisions of the Brain"}</h2>
+          <p>
+            {ar
+              ? "الدماغ تركيب معقد داخل الجمجمة، ويضم مناطق متخصصة تتعاون في التحكم بالحركة والإحساس والوظائف المعرفية والوظائف الحيوية."
+              : "The brain is a complex structure within the skull. Its specialized regions work together to control movement, sensation, cognition, and vital functions."}
+          </p>
+
+          <figure style={{ margin: "25px 0", padding: 18, background: "#f4efe4", border: "1px solid var(--line)" }}>
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Basic_structures_of_the_brain_highlighted.png"
+              alt="Major anatomical structures of the human brain"
+              style={{ width: "100%", maxHeight: 430, objectFit: "contain" }}
+              loading="lazy"
+            />
+            <figcaption style={{ fontSize: 12, color: "var(--muted)", lineHeight: 1.8 }}>
+              {ar ? "رسم تشريحي يوضح التراكيب الرئيسية للدماغ." : "Anatomical illustration of the major brain structures."}
+              {" "}
+              <a href="https://commons.wikimedia.org/wiki/Special:FilePath/Basic_structures_of_the_brain_highlighted.png" target="_blank" rel="noreferrer">Wikimedia Commons</a>
+            </figcaption>
+          </figure>
+
+          <div style={{ display: "grid", gap: 12 }}>
+            {(ar
+              ? [
+                  ["المخ (Cerebrum)", "أكبر أجزاء الدماغ، ويتكون من نصفي كرة مخية. يشارك في الإدراك والتفكير والذاكرة واللغة والحركة الإرادية."],
+                  ["المخيخ (Cerebellum)", "يساهم في تنسيق الحركة والتوازن ودقة الأداء والتعلم الحركي."],
+                  ["جذع الدماغ (Brainstem)", "يتكون من الدماغ الأوسط والجسر والنخاع المستطيل، ويربط الدماغ بالحبل الشوكي ويشارك في تنظيم وظائف حيوية."]
+                ]
+              : [
+                  ["Cerebrum", "The largest part of the brain, consisting of two cerebral hemispheres. It contributes to perception, thinking, memory, language, and voluntary movement."],
+                  ["Cerebellum", "Contributes to movement coordination, balance, movement accuracy, and motor learning."],
+                  ["Brainstem", "Consists of the midbrain, pons, and medulla oblongata. It connects the brain to the spinal cord and participates in vital functions."]
+                ]
+            ).map(([name, description]) => (
+              <div key={name} style={{ padding: 18, border: "1px solid var(--line)", background: "#fff" }}>
+                <h3 style={{ color: "var(--navy)", marginTop: 0 }}>{name}</h3>
+                <p>{description}</p>
+              </div>
+            ))}
+          </div>
+
+          <h3>{ar ? "الفصوص المخية" : "Cerebral Lobes"}</h3>
+          <div style={{ overflowX: "auto" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 430 }}>
+              <thead>
+                <tr style={{ background: "var(--navy)", color: "white" }}>
+                  <th style={{ padding: 12 }}>{ar ? "الفص" : "Lobe"}</th>
+                  <th style={{ padding: 12 }}>{ar ? "الوظائف العامة" : "General Functions"}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {(ar
+                  ? [
+                      ["الجبهي Frontal", "التخطيط والوظائف التنفيذية والحركة الإرادية وإنتاج الكلام."],
+                      ["الجداري Parietal", "معالجة المعلومات الحسية الجسدية والإدراك المكاني."],
+                      ["الصدغي Temporal", "السمع والذاكرة وفهم اللغة."],
+                      ["القذالي Occipital", "المعالجة البصرية."]
+                    ]
+                  : [
+                      ["Frontal", "Planning, executive functions, voluntary movement, and speech production."],
+                      ["Parietal", "Somatic sensory processing and spatial awareness."],
+                      ["Temporal", "Hearing, memory, and language comprehension."],
+                      ["Occipital", "Visual processing."]
+                    ]
+                ).map(([name, desc], i) => (
+                  <tr key={name} style={{ background: i % 2 ? "#fbf8f1" : "white", borderBottom: "1px solid var(--line)" }}>
+                    <td style={{ padding: 12 }}>{name}</td>
+                    <td style={{ padding: 12 }}>{desc}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>05 · {ar ? "الحبل الشوكي" : "SPINAL CORD"}</div>
+          <h2>{ar ? "تركيب الحبل الشوكي ووظائفه" : "Spinal Cord Structure and Functions"}</h2>
+          <p>
+            {ar
+              ? "الحبل الشوكي امتداد للجهاز العصبي المركزي داخل القناة الفقرية. ينقل المعلومات الحسية إلى الدماغ، وينقل الأوامر الحركية إلى أجزاء الجسم، كما يشارك في دوائر المنعكسات."
+              : "The spinal cord is an extension of the central nervous system within the vertebral canal. It carries sensory information toward the brain, transmits motor commands to the body, and participates in reflex circuits."}
+          </p>
+
+          <figure style={{ margin: "25px 0", padding: 18, background: "#f4efe4", border: "1px solid var(--line)" }}>
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Spinal_Cord_Sectional_Anatomy.png"
+              alt="Cross section of spinal cord anatomy"
+              style={{ width: "100%", maxHeight: 420, objectFit: "contain" }}
+              loading="lazy"
+            />
+            <figcaption style={{ fontSize: 12, color: "var(--muted)", lineHeight: 1.8 }}>
+              {ar ? "مقطع عرضي يوضح التنظيم التشريحي للحبل الشوكي." : "Cross-sectional view showing the anatomical organization of the spinal cord."}
+              {" "}
+              <a href="https://commons.wikimedia.org/wiki/Special:FilePath/Spinal_Cord_Sectional_Anatomy.png" target="_blank" rel="noreferrer">Wikimedia Commons</a>
+            </figcaption>
+          </figure>
+
+          <h3>{ar ? "الجذور العصبية" : "Nerve Roots"}</h3>
+          <ul>
+            {(ar
+              ? [
+                  "الجذر الخلفي (Dorsal Root): يحمل المعلومات الحسية باتجاه الحبل الشوكي، وتوجد أجسام الخلايا العصبية الحسية في العقدة الجذرية الخلفية.",
+                  "الجذر الأمامي (Ventral Root): يحمل الألياف الحركية بعيدًا عن الحبل الشوكي باتجاه العضلات أو الأهداف الأخرى."
+                ]
+              : [
+                  "Dorsal root: Carries sensory information toward the spinal cord. Sensory neuron cell bodies are located in the dorsal root ganglion.",
+                  "Ventral root: Carries motor fibers away from the spinal cord toward muscles and other targets."
+                ]
+            ).map((item) => <li key={item}>{item}</li>)}
+          </ul>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>06 · {ar ? "الأنسجة العصبية" : "NEURAL TISSUE"}</div>
+          <h2>{ar ? "المادة الرمادية والمادة البيضاء" : "Gray Matter and White Matter"}</h2>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 14 }}>
+            <div style={{ padding: 18, border: "1px solid var(--line)", background: "#fbf8f1" }}>
+              <h3>{ar ? "المادة الرمادية" : "Gray Matter"}</h3>
+              <p>{ar ? "تحتوي بصورة أساسية على أجسام الخلايا العصبية والتغصنات والمشابك العصبية، وتشارك في معالجة المعلومات." : "Primarily contains neuronal cell bodies, dendrites, and synapses, and participates in information processing."}</p>
+            </div>
+            <div style={{ padding: 18, border: "1px solid var(--line)", background: "#fff" }}>
+              <h3>{ar ? "المادة البيضاء" : "White Matter"}</h3>
+              <p>{ar ? "تتكون بصورة أساسية من ألياف عصبية، كثير منها مغطى بالميالين، وتساهم في نقل الإشارات بين المناطق العصبية." : "Primarily consists of nerve fibers, many covered by myelin, and supports communication between neural regions."}</p>
+            </div>
+          </div>
+          <p style={{ marginTop: 16 }}>
+            {ar
+              ? "ملاحظة مهمة: في الدماغ تقع المادة الرمادية غالبًا في القشرة الخارجية مع وجود نوى عميقة، بينما تقع المادة الرمادية في الحبل الشوكي مركزيًا وتحيط بها المادة البيضاء."
+              : "Important: In the brain, gray matter is commonly found in the outer cortex as well as in deep nuclei. In the spinal cord, gray matter is centrally located and surrounded by white matter."}
+          </p>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>07 · {ar ? "الخلايا العصبية" : "NEURONS"}</div>
+          <h2>{ar ? "تركيب العصبون" : "Neuron Structure"}</h2>
+          <p>
+            {ar
+              ? "العصبون خلية متخصصة في استقبال المعلومات ونقل الإشارات العصبية. تختلف أشكال العصبونات بحسب وظيفتها وموقعها، لكن كثيرًا منها يتكون من جسم الخلية والتغصنات والمحور العصبي."
+              : "A neuron is a specialized cell that receives information and transmits neural signals. Neurons vary in shape according to their function and location, but many consist of a cell body, dendrites, and an axon."}
+          </p>
+          <ul>
+            {(ar
+              ? [
+                  "جسم الخلية (Cell Body): يحتوي النواة والمكونات الخلوية الأساسية.",
+                  "التغصنات (Dendrites): تستقبل الإشارات من الخلايا الأخرى.",
+                  "المحور العصبي (Axon): ينقل السيال العصبي بعيدًا عن جسم الخلية.",
+                  "غمد الميالين (Myelin Sheath): عازل يحيط بكثير من المحاور ويساعد على سرعة التوصيل.",
+                  "النهايات المحورية (Axon Terminals): تشارك في نقل الإشارة إلى الخلية التالية عبر المشبك."
+                ]
+              : [
+                  "Cell body: Contains the nucleus and essential cellular components.",
+                  "Dendrites: Receive signals from other cells.",
+                  "Axon: Conducts nerve impulses away from the cell body.",
+                  "Myelin sheath: Insulates many axons and supports faster conduction.",
+                  "Axon terminals: Participate in transmitting signals to the next cell across a synapse."
+                ]
+            ).map((item) => <li key={item}>{item}</li>)}
+          </ul>
+
+          <h3>{ar ? "الخلايا الدبقية" : "Glial Cells"}</h3>
+          <p>
+            {ar
+              ? "الخلايا الدبقية (Glial Cells) ليست مجرد خلايا داعمة؛ بل تؤدي وظائف أساسية في الحفاظ على بيئة الجهاز العصبي، وتكوين الميالين، والمساهمة في الحماية المناعية وتنظيم البيئة المحيطة بالعصبونات."
+              : "Glial cells are not merely structural support cells. They perform essential roles in maintaining the neural environment, forming myelin, contributing to immune protection, and regulating the environment surrounding neurons."}
+          </p>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>08 · {ar ? "الأعصاب الطرفية" : "PERIPHERAL NERVES"}</div>
+          <h2>{ar ? "الأعصاب القحفية والشوكية" : "Cranial and Spinal Nerves"}</h2>
+          <p>
+            {ar
+              ? "يضم الجهاز العصبي الطرفي 12 زوجًا من الأعصاب القحفية تنشأ من الدماغ أو جذع الدماغ، و31 زوجًا من الأعصاب الشوكية تتصل بالحبل الشوكي. وتختلف وظائفها بين الحسية والحركية والمختلطة."
+              : "The peripheral nervous system includes 12 pairs of cranial nerves arising from the brain or brainstem and 31 pairs of spinal nerves connected to the spinal cord. Their functions may be sensory, motor, or mixed."}
+          </p>
+          <div style={{ padding: 20, background: "#eae4d8", borderInlineStart: "4px solid var(--gold)", margin: "22px 0" }}>
+            <strong>{ar ? "ارتباط بالعلاج الطبيعي" : "Physiotherapy Connection"}</strong>
+            <p>
+              {ar
+                ? "يساعد فهم توزيع الأعصاب على تفسير أنماط الضعف العضلي والتغيرات الحسية، وربط نتائج الفحص بالتوزيع العصبي المحتمل. ويجب تفسير هذه النتائج ضمن تقييم سريري متكامل."
+                : "Understanding nerve distribution helps interpret patterns of muscle weakness and sensory changes and relate examination findings to possible neural involvement. These findings must be interpreted within a comprehensive clinical assessment."}
+            </p>
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>09 · {ar ? "الجهاز العصبي الذاتي" : "AUTONOMIC NERVOUS SYSTEM"}</div>
+          <h2>{ar ? "الودي ونظير الودي" : "Sympathetic and Parasympathetic Divisions"}</h2>
+          <p>
+            {ar
+              ? "ينظم الجهاز العصبي الذاتي وظائف الأعضاء الداخلية بصورة لا إرادية. ويشمل قسمين رئيسيين يتكاملان في المحافظة على الاتزان الداخلي."
+              : "The autonomic nervous system regulates internal organ functions involuntarily. It includes two major divisions that work together to maintain internal balance."}
+          </p>
+          <div style={{ overflowX: "auto" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 440 }}>
+              <thead>
+                <tr style={{ background: "var(--navy)", color: "white" }}>
+                  <th style={{ padding: 12 }}>{ar ? "القسم" : "Division"}</th>
+                  <th style={{ padding: 12 }}>{ar ? "الدور العام" : "General Role"}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {(ar
+                  ? [
+                      ["الودي Sympathetic", "يساهم في تهيئة الجسم للاستجابة للجهد أو التهديد، مثل زيادة معدل ضربات القلب."],
+                      ["نظير الودي Parasympathetic", "يساهم في وظائف الراحة والهضم والمحافظة على الطاقة."]
+                    ]
+                  : [
+                      ["Sympathetic", "Supports responses to effort or threat, such as increasing heart rate."],
+                      ["Parasympathetic", "Supports rest, digestion, and energy conservation."]
+                    ]
+                ).map(([name, desc], i) => (
+                  <tr key={name} style={{ background: i % 2 ? "#fbf8f1" : "white", borderBottom: "1px solid var(--line)" }}>
+                    <td style={{ padding: 12 }}>{name}</td>
+                    <td style={{ padding: 12 }}>{desc}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>10 · {ar ? "المسارات العصبية" : "NEURAL PATHWAYS"}</div>
+          <h2>{ar ? "المسارات الحسية والحركية" : "Sensory and Motor Pathways"}</h2>
+          <p>
+            {ar
+              ? "تحتاج الحركة الطبيعية إلى استقبال معلومات حسية مستمر، ومعالجتها في الجهاز العصبي، ثم إرسال أوامر حركية إلى العضلات. ويعمل هذا التكامل على ضبط الحركة والتوازن والاستجابة للتغيرات في البيئة."
+              : "Normal movement requires continuous sensory input, processing within the nervous system, and motor commands sent to muscles. This integration helps regulate movement, balance, and responses to environmental changes."}
+          </p>
+          <div style={{ display: "grid", gap: 12 }}>
+            <div style={{ padding: 18, border: "1px solid var(--line)" }}>
+              <h3>{ar ? "المسارات الحسية (Afferent)" : "Sensory Pathways (Afferent)"}</h3>
+              <p>{ar ? "تنقل المعلومات من المستقبلات الحسية باتجاه الجهاز العصبي المركزي، مثل اللمس والألم والحرارة والإحساس بوضعية المفصل." : "Carry information from sensory receptors toward the central nervous system, including touch, pain, temperature, and joint position."}</p>
+            </div>
+            <div style={{ padding: 18, border: "1px solid var(--line)" }}>
+              <h3>{ar ? "المسارات الحركية (Efferent)" : "Motor Pathways (Efferent)"}</h3>
+              <p>{ar ? "تنقل الأوامر من الجهاز العصبي المركزي إلى العضلات والغدد، وتساهم في تنفيذ الحركة والاستجابات." : "Carry commands from the central nervous system to muscles and glands, contributing to movement and other responses."}</p>
+            </div>
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>11 · {ar ? "الأهمية السريرية" : "CLINICAL RELEVANCE"}</div>
+          <h2>{ar ? "التشريح العصبي في العلاج الطبيعي" : "Neuroanatomy in Physiotherapy"}</h2>
+          <p>
+            {ar
+              ? "تساعد معرفة التشريح العصبي على فهم العلاقة بين الجهاز العصبي والأداء الحركي. فعند تقييم التوازن أو المشي أو التحكم في الأطراف، يحتاج أخصائي العلاج الطبيعي إلى فهم التكامل بين المعلومات الحسية والمعالجة المركزية والاستجابة العضلية."
+              : "Neuroanatomical knowledge helps explain the relationship between the nervous system and motor performance. When assessing balance, gait, or limb control, physiotherapists need to understand the integration of sensory input, central processing, and muscular response."}
+          </p>
+          <ul>
+            {(ar
+              ? [
+                  "فهم دور الجهاز العصبي في التحكم بالوضعية والتوازن.",
+                  "ربط الإحساس العميق والتغذية الراجعة الحسية بالتحكم الحركي.",
+                  "فهم الأساس التشريحي للمنعكسات.",
+                  "التعرف على العلاقة بين الأعصاب الطرفية والوظيفة العضلية.",
+                  "تفسير بعض التغيرات الحسية والحركية ضمن التقييم السريري."
+                ]
+              : [
+                  "Understand the nervous system's role in postural control and balance.",
+                  "Relate proprioception and sensory feedback to motor control.",
+                  "Understand the anatomical basis of reflexes.",
+                  "Recognize the relationship between peripheral nerves and muscle function.",
+                  "Interpret selected sensory and motor changes within clinical assessment."
+                ]
+            ).map((item) => <li key={item}>{item}</li>)}
+          </ul>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>12 · {ar ? "المصطلحات" : "TERMINOLOGY"}</div>
+          <h2>{ar ? "قاموس التشريح العصبي" : "Neuroanatomy Terminology"}</h2>
+          <div style={{ overflowX: "auto" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 450 }}>
+              <thead>
+                <tr style={{ background: "var(--navy)", color: "white" }}>
+                  <th style={{ padding: 12 }}>{ar ? "العربية" : "Arabic"}</th>
+                  <th style={{ padding: 12 }}>English</th>
+                  <th style={{ padding: 12 }}>{ar ? "التعريف" : "Definition"}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {terms.map((term, i) => (
+                  <tr key={term[1]} style={{ background: i % 2 ? "#fbf8f1" : "white", borderBottom: "1px solid var(--line)" }}>
+                    <td style={{ padding: 11 }}>{term[0]}</td>
+                    <td style={{ padding: 11 }}>{term[1]}</td>
+                    <td style={{ padding: 11 }}>{term[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>13 · {ar ? "الخلاصة" : "SUMMARY"}</div>
+          <h2>{ar ? "أهم النقاط" : "Key Takeaways"}</h2>
+          <ul>
+            {(ar
+              ? [
+                  "يتكون الجهاز العصبي المركزي من الدماغ والحبل الشوكي.",
+                  "يتكون الجهاز العصبي الطرفي من الأعصاب والعقد العصبية.",
+                  "يساهم المخ في الإدراك والحركة الإرادية والوظائف المعرفية.",
+                  "يساهم المخيخ في تنسيق الحركة والتوازن.",
+                  "تنقل المسارات الحسية المعلومات إلى الجهاز العصبي المركزي، وتنقل المسارات الحركية الأوامر إلى الأهداف.",
+                  "يتكامل الجهاز العصبي مع الجهاز العضلي الهيكلي لإنتاج الحركة الوظيفية."
+                ]
+              : [
+                  "The central nervous system consists of the brain and spinal cord.",
+                  "The peripheral nervous system includes nerves and ganglia.",
+                  "The cerebrum contributes to cognition and voluntary movement.",
+                  "The cerebellum contributes to movement coordination and balance.",
+                  "Sensory pathways carry information toward the CNS, while motor pathways carry commands to their targets.",
+                  "The nervous and musculoskeletal systems work together to produce functional movement."
+                ]
+            ).map((item) => <li key={item}>{item}</li>)}
+          </ul>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>14 · {ar ? "اختبر معلوماتك" : "KNOWLEDGE CHECK"}</div>
+          <h2>{ar ? "اختبار الدرس الثالث" : "Lesson 3 Quiz"}</h2>
+          <p>{ar ? "حاول الإجابة أولًا، ثم افتح التفسير للتحقق من فهمك." : "Try to answer first, then reveal the explanation to check your understanding."}</p>
+          {questions.map((question, i) => (
+            <details key={question.q} style={{ padding: 17, margin: "12px 0", border: "1px solid var(--line)", background: "white" }}>
+              <summary style={{ cursor: "pointer", color: "var(--navy)", fontWeight: 600 }}>
+                {i + 1}. {question.q}
+              </summary>
+              <ol style={{ marginTop: 14 }}>
+                {question.options.map((option) => <li key={option}>{option}</li>)}
+              </ol>
+              <details style={{ padding: 12, background: "#f4efe4" }}>
+                <summary style={{ cursor: "pointer", color: "var(--gold)" }}>
+                  {ar ? "إظهار الإجابة والتفسير" : "Show answer and explanation"}
+                </summary>
+                <p>
+                  <strong>{ar ? "الإجابة الصحيحة: " : "Correct answer: "}</strong>
+                  {question.options[question.answer]}
+                </p>
+                <p>{question.why}</p>
+              </details>
+            </details>
+          ))}
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>15 · {ar ? "المراجع" : "REFERENCES"}</div>
+          <h2>{ar ? "المصادر العلمية" : "Academic References"}</h2>
+          <ol>
+            <li>
+              OpenStax, <em>Anatomy and Physiology 2e</em>, The Nervous System.
+              {" "}
+              <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/12-introduction" target="_blank" rel="noreferrer">OpenStax reference</a>
+            </li>
+            <li>
+              Blumenfeld, H. <em>Neuroanatomy Through Clinical Cases.</em>
+            </li>
+            <li>
+              Snell, R. S. <em>Clinical Neuroanatomy.</em>
+            </li>
+            <li>
+              Standring, S. <em>Gray's Anatomy: The Anatomical Basis of Clinical Practice.</em>
+            </li>
+          </ol>
+
+          <p style={{ fontSize: 12, color: "var(--muted)", borderTop: "1px solid var(--line)", paddingTop: 18 }}>
+            {ar
+              ? "ملاحظة أكاديمية: هذا المحتوى تعليمي تأسيسي، ويحتاج إلى مراجعة مختص أكاديمي قبل اعتماده رسميًا. لا يُعد بديلًا عن التقييم السريري أو الإرشاد الطبي."
+              : "Academic note: This is foundational educational content and requires academic review before formal adoption. It is not a substitute for clinical assessment or medical advice."}
+          </p>
+
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 12, marginTop: 25 }}>
+            <Link href={`/${locale}/anatomical-sciences/topic-2`} className="button-primary">
+              {ar ? "الدرس السابق: الجهاز العضلي الهيكلي" : "Previous Lesson: Musculoskeletal Anatomy"}
+            </Link>
+            <Link href={`/${locale}/anatomical-sciences`} className="button-primary">
+              {ar ? "العودة إلى العلوم التشريحية" : "Back to Anatomical Sciences"}
+            </Link>
+          </div>
+        </article>
+
+        <aside className="content-aside">
+          <h3>{ar ? "محاور الدرس" : "Lesson Contents"}</h3>
+          <ol style={{ paddingInlineStart: 20, lineHeight: 2.2, fontSize: 12 }}>
+            {(ar
+              ? ["مقدمة", "الأهداف", "التنظيم العصبي", "الدماغ", "الحبل الشوكي", "الأنسجة العصبية", "الخلايا العصبية", "الأعصاب الطرفية", "الجهاز الذاتي", "المسارات العصبية", "الأهمية السريرية", "المصطلحات", "الخلاصة", "الاختبار", "المراجع"]
+              : ["Introduction", "Objectives", "Organization", "Brain", "Spinal Cord", "Neural Tissue", "Neurons", "Peripheral Nerves", "Autonomic System", "Neural Pathways", "Clinical Relevance", "Terminology", "Summary", "Quiz", "References"]
+            ).map((item) => <li key={item}>{item}</li>)}
+          </ol>
+          <div style={{ borderTop: "1px solid var(--line)", paddingTop: 18, marginTop: 18 }}>
+            <h3>{ar ? "مفهوم أساسي" : "Key Concept"}</h3>
+            <p>
+              {ar
+                ? "المسارات الحسية تنقل المعلومات إلى الجهاز العصبي المركزي، والمسارات الحركية تنقل الأوامر منه إلى العضلات."
+                : "Sensory pathways carry information toward the CNS; motor pathways carry commands from it to muscles."}
+            </p>
+          </div>
+        </aside>
+      </div>
+    </main>
+  );
+}
+
 if (topic === "topic-2") {
   const sectionsContent = ar
     ? [
