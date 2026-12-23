@@ -14,11 +14,474 @@ export default async function TopicPage({
 }) {
   const { locale, section, topic } = await params;
 
-  if (section !== "anatomical-sciences" || topic !== "topic-1") {
-    notFound();
-  }
-
+  if (
+  section !== "anatomical-sciences" ||
+  !["topic-1", "topic-2"].includes(topic)
+) {
+  notFound();
+}
   const ar = locale === "ar";
+
+if (topic === "topic-2") {
+  const sectionsContent = ar
+    ? [
+        {
+          title: "وظائف الجهاز الهيكلي",
+          text: "يوفر الهيكل العظمي الدعامة للجسم، ويساهم في الحركة من خلال عمل العظام كروافع، ويحمي الأعضاء الداخلية، ويخزن المعادن مثل الكالسيوم والفوسفات، كما يحتوي نخاع العظم على أنسجة مسؤولة عن تكوين خلايا الدم.",
+        },
+        {
+          title: "تقسيم الهيكل العظمي",
+          text: "ينقسم الهيكل العظمي إلى الهيكل المحوري، الذي يضم الجمجمة والعمود الفقري والقفص الصدري، والهيكل الطرفي الذي يضم عظام الأطراف والأحزمة التي تربطها بالجذع. يتكون الهيكل العظمي البالغ عادة من 206 عظام.",
+        },
+        {
+          title: "تصنيف العظام",
+          text: "تصنف العظام وفق شكلها إلى عظام طويلة مثل عظم الفخذ، وقصيرة مثل عظام الرسغ، ومسطحة مثل عظام الجمجمة، وغير منتظمة مثل الفقرات، وسمسمانية مثل الرضفة.",
+        },
+        {
+          title: "الأنسجة العظمية",
+          text: "يتكون العظم من نسيج عظمي كثيف (Compact Bone) ونسيج إسفنجي (Spongy Bone). ويحتوي النسيج العظمي على خلايا متخصصة تشمل بانيات العظم (Osteoblasts)، وناقضات العظم (Osteoclasts)، والخلايا العظمية الناضجة (Osteocytes).",
+        },
+        {
+          title: "المفاصل وتصنيفها",
+          text: "المفصل هو موضع اتصال عظمتين أو أكثر. تصنف المفاصل بنيويًا إلى ليفية وغضروفية وزلالية، كما يمكن تصنيفها وظيفيًا وفق مقدار الحركة إلى عديمة الحركة وقليلة الحركة وحرة الحركة.",
+        },
+        {
+          title: "العضلات وأنواعها",
+          text: "توجد ثلاثة أنواع رئيسية من النسيج العضلي: الهيكلي المخطط، والقلبي المخطط، والملساء غير المخططة. العضلات الهيكلية ترتبط غالبًا بالعظام عبر الأوتار، وتؤدي دورًا أساسيًا في الحركة الإرادية والثبات والتحكم في وضعية الجسم.",
+        },
+      ]
+    : [
+        {
+          title: "Functions of the Skeletal System",
+          text: "The skeleton supports the body, facilitates movement by acting as a system of levers, protects internal organs, stores minerals such as calcium and phosphate, and houses bone marrow responsible for blood cell production.",
+        },
+        {
+          title: "Divisions of the Skeleton",
+          text: "The axial skeleton includes the skull, vertebral column, and thoracic cage. The appendicular skeleton includes the bones of the limbs and the girdles connecting them to the trunk. The typical adult skeleton contains 206 bones.",
+        },
+        {
+          title: "Bone Classification",
+          text: "Bones are classified by shape into long bones such as the femur, short bones such as carpals, flat bones such as cranial bones, irregular bones such as vertebrae, and sesamoid bones such as the patella.",
+        },
+        {
+          title: "Bone Tissue",
+          text: "Bone consists of compact bone and spongy bone. Specialized bone cells include osteoblasts, osteoclasts, and mature osteocytes.",
+        },
+        {
+          title: "Joints and Their Classification",
+          text: "A joint is the site where two or more bones meet. Structurally, joints are classified as fibrous, cartilaginous, or synovial. Functionally, they may be classified according to their degree of movement.",
+        },
+        {
+          title: "Muscles and Their Types",
+          text: "The three major muscle tissue types are skeletal, cardiac, and smooth muscle. Skeletal muscles are usually connected to bones by tendons and play a major role in voluntary movement, stability, and posture.",
+        },
+      ];
+
+  const terms = [
+    ["العظم", "Bone", "نسيج ضام متخصص يوفر الدعامة والحماية ويساهم في الحركة."],
+    ["الغضروف", "Cartilage", "نسيج ضام مرن يدعم التراكيب ويغطي الأسطح المفصلية."],
+    ["المفصل", "Joint", "موضع اتصال عظمتين أو أكثر."],
+    ["الوتر", "Tendon", "نسيج ضام قوي ينقل قوة العضلة إلى العظم."],
+    ["الرباط", "Ligament", "نسيج ضام يربط العظام ببعضها ويساهم في ثبات المفصل."],
+    ["اللفافة", "Fascia", "نسيج ضام يحيط بالعضلات والتراكيب ويفصل بينها أو يربطها."],
+    ["السمحاق", "Periosteum", "غشاء ضام يغطي معظم السطح الخارجي للعظم."],
+    ["الغشاء الزلالي", "Synovial Membrane", "يبطن السطح الداخلي للمحفظة المفصلية ويساهم في إنتاج السائل الزلالي."],
+  ];
+
+  const jointTypes = [
+    {
+      name: ar ? "المفاصل الليفية" : "Fibrous Joints",
+      example: ar ? "دروز الجمجمة" : "Skull sutures",
+      desc: ar
+        ? "ترتبط العظام فيها بنسيج ضام ليفي، وتكون حركتها معدومة أو محدودة جدًا."
+        : "Bones are connected by dense fibrous connective tissue, with absent or very limited movement.",
+    },
+    {
+      name: ar ? "المفاصل الغضروفية" : "Cartilaginous Joints",
+      example: ar ? "الأقراص بين الفقرات" : "Intervertebral discs",
+      desc: ar
+        ? "ترتبط العظام فيها بالغضروف، وتسمح عادة بحركة محدودة أو توفر امتصاصًا للأحمال."
+        : "Bones are connected by cartilage and generally allow limited movement or help absorb loads.",
+    },
+    {
+      name: ar ? "المفاصل الزلالية" : "Synovial Joints",
+      example: ar ? "مفصل الركبة والكتف" : "Knee and shoulder joints",
+      desc: ar
+        ? "تحتوي على تجويف مفصلي وسائل زلالي، وتسمح بدرجات متفاوتة من الحركة."
+        : "They contain a joint cavity and synovial fluid, allowing varying degrees of movement.",
+    },
+  ];
+
+  const questions = [
+    {
+      q: ar ? "أي العظام التالية تُعد من العظام الطويلة؟" : "Which of the following is a long bone?",
+      options: ar
+        ? ["الرضفة", "عظم الفخذ", "عظام الرسغ", "إحدى الفقرات"]
+        : ["Patella", "Femur", "Carpals", "Vertebra"],
+      answer: 1,
+      explanation: ar
+        ? "عظم الفخذ مثال على العظام الطويلة، إذ يتميز بجسم طويل ونهايتين."
+        : "The femur is a long bone with a shaft and two ends.",
+    },
+    {
+      q: ar ? "أي نوع من المفاصل يحتوي على تجويف مفصلي؟" : "Which joint type contains a joint cavity?",
+      options: ar
+        ? ["الليفي", "الغضروفي", "الزلالي", "جميعها"]
+        : ["Fibrous", "Cartilaginous", "Synovial", "All of them"],
+      answer: 2,
+      explanation: ar
+        ? "المفصل الزلالي يتميز بوجود تجويف مفصلي يحتوي على السائل الزلالي."
+        : "Synovial joints are characterized by a joint cavity containing synovial fluid.",
+    },
+    {
+      q: ar ? "ما النسيج الذي يربط العضلة بالعظم غالبًا؟" : "Which tissue usually connects muscle to bone?",
+      options: ar
+        ? ["الرباط", "الوتر", "الغضروف", "الغشاء الزلالي"]
+        : ["Ligament", "Tendon", "Cartilage", "Synovial membrane"],
+      answer: 1,
+      explanation: ar
+        ? "الأوتار تنقل القوة الناتجة عن انقباض العضلة إلى العظم."
+        : "Tendons transmit the force generated by muscle contraction to bone.",
+    },
+    {
+      q: ar ? "أي الخلايا مسؤولة عن بناء نسيج عظمي جديد؟" : "Which cells are responsible for building new bone tissue?",
+      options: ar
+        ? ["ناقضات العظم", "بانيات العظم", "الخلايا العصبية", "الخلايا العضلية"]
+        : ["Osteoclasts", "Osteoblasts", "Neurons", "Muscle cells"],
+      answer: 1,
+      explanation: ar
+        ? "بانيات العظم Osteoblasts مسؤولة عن تكوين المصفوفة العظمية والمساهمة في تمعدنها."
+        : "Osteoblasts produce bone matrix and contribute to its mineralization.",
+    },
+    {
+      q: ar ? "ما نوع العضلات التي ترتبط غالبًا بالعظام وتساهم في الحركة الإرادية؟" : "Which muscle type is usually attached to bones and produces voluntary movement?",
+      options: ar
+        ? ["الملساء", "القلبية", "الهيكلية", "جميعها"]
+        : ["Smooth", "Cardiac", "Skeletal", "All of them"],
+      answer: 2,
+      explanation: ar
+        ? "العضلات الهيكلية عضلات مخططة تخضع غالبًا للتحكم الإرادي."
+        : "Skeletal muscles are striated and are generally under voluntary control.",
+    },
+  ];
+
+  return (
+    <main dir={ar ? "rtl" : "ltr"}>
+      <section className="page-hero">
+        <div className="container">
+          <div className="breadcrumb">
+            <a href={`/${locale}`}>PHYSIO ACADEMY</a>
+            {" / "}
+            <a href={`/${locale}/anatomical-sciences`}>
+              {ar ? "العلوم التشريحية" : "ANATOMICAL SCIENCES"}
+            </a>
+            {" / "}
+            {ar ? "الجهاز العضلي الهيكلي" : "MUSCULOSKELETAL SYSTEM"}
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 25 }}>
+            {ar ? "الدرس الثاني · التشريح الوظيفي" : "LESSON 02 · FUNCTIONAL ANATOMY"}
+          </div>
+
+          <h1>
+            {ar
+              ? "التنظيم التشريحي للجهاز العضلي الهيكلي"
+              : "Anatomical Organization of the Musculoskeletal System"}
+          </h1>
+
+          <p>
+            {ar
+              ? "دراسة تكامل العظام والمفاصل والعضلات والأوتار والأربطة في دعم الجسم وإنتاج الحركة والمحافظة على الثبات."
+              : "Study how bones, joints, muscles, tendons, and ligaments work together to support the body, produce movement, and maintain stability."}
+          </p>
+        </div>
+      </section>
+
+      <div className="container content-layout">
+        <article className="content-main">
+          <div className="section-kicker">01 · {ar ? "مقدمة" : "INTRODUCTION"}</div>
+          <h2>{ar ? "ما الجهاز العضلي الهيكلي؟" : "What Is the Musculoskeletal System?"}</h2>
+          <p>
+            {ar
+              ? "الجهاز العضلي الهيكلي (Musculoskeletal System) هو منظومة مترابطة تتكون من العظام والعضلات والمفاصل والغضاريف والأوتار والأربطة والأنسجة الضامة. لا تعمل هذه المكونات بصورة منفصلة؛ بل تتكامل لتوفير الدعم والحماية والثبات وإنتاج الحركة."
+              : "The musculoskeletal system is an integrated system consisting of bones, muscles, joints, cartilage, tendons, ligaments, and connective tissues. These components work together to provide support, protection, stability, and movement."}
+          </p>
+          <p>
+            {ar
+              ? "في العلاج الطبيعي، لا تُدرس هذه التراكيب بوصفها أجزاء منفصلة فقط، بل تُفهم ضمن سلسلة وظيفية تربط الجهاز العصبي بالعضلات والمفاصل والعظام، وتفسر كيفية تنفيذ المهام الحركية مثل المشي وصعود الدرج ورفع الذراع."
+              : "In physiotherapy, these structures are not studied in isolation. They are understood as part of a functional chain involving the nervous system, muscles, joints, and bones, explaining tasks such as walking, stair climbing, and arm elevation."}
+          </p>
+
+          <figure style={{ margin: "25px 0", padding: 18, background: "#f4efe4", border: "1px solid var(--line)" }}>
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Skeleton_and_muscles.png"
+              alt="Human skeleton and muscular system anatomical illustration"
+              style={{ width: "100%", maxHeight: 520, objectFit: "contain" }}
+              loading="lazy"
+            />
+            <figcaption style={{ fontSize: 12, lineHeight: 1.8, color: "var(--muted)" }}>
+              {ar
+                ? "رسم تشريحي يوضح تكامل الجهازين الهيكلي والعضلي. المصدر: Wikimedia Commons، ملف Skeleton and muscles."
+                : "Anatomical illustration showing the skeletal and muscular systems. Source: Wikimedia Commons, Skeleton and muscles."}
+              {" "}
+              <a href="https://commons.wikimedia.org/wiki/File:Skeleton_and_muscles.png" target="_blank" rel="noreferrer">Image source</a>
+            </figcaption>
+          </figure>
+
+          <div className="section-kicker">02 · {ar ? "الأهداف التعليمية" : "LEARNING OBJECTIVES"}</div>
+          <h2>{ar ? "بنهاية الدرس ستكون قادرًا على:" : "By the end of this lesson, you should be able to:"}</h2>
+          <ul>
+            {(ar
+              ? [
+                  "شرح الوظائف الرئيسية للجهاز العضلي الهيكلي.",
+                  "التمييز بين الهيكل المحوري والهيكل الطرفي.",
+                  "تصنيف العظام وفق أشكالها.",
+                  "التعرف على أنواع المفاصل وخصائصها.",
+                  "توضيح الاختلاف بين الأوتار والأربطة والغضاريف.",
+                  "شرح دور العضلات في الحركة والثبات.",
+                  "ربط المفاهيم التشريحية بالتطبيقات الحركية في العلاج الطبيعي.",
+                ]
+              : [
+                  "Explain the major functions of the musculoskeletal system.",
+                  "Differentiate the axial and appendicular skeleton.",
+                  "Classify bones according to their shapes.",
+                  "Identify joint types and their characteristics.",
+                  "Distinguish tendons, ligaments, and cartilage.",
+                  "Explain the role of muscles in movement and stability.",
+                  "Relate anatomical concepts to movement in physiotherapy.",
+                ]
+            ).map((x) => <li key={x}>{x}</li>)}
+          </ul>
+
+          <div className="section-kicker">03 · {ar ? "المكونات والوظائف" : "COMPONENTS AND FUNCTIONS"}</div>
+          <h2>{ar ? "المكونات الرئيسية للجهاز" : "Main Components"}</h2>
+          {sectionsContent.map((item, i) => (
+            <section key={item.title} style={{ margin: "22px 0", paddingBottom: 18, borderBottom: "1px solid var(--line)" }}>
+              <h3 style={{ color: "var(--navy)" }}>{i + 1}. {item.title}</h3>
+              <p>{item.text}</p>
+            </section>
+          ))}
+
+          <div className="section-kicker">04 · {ar ? "تشريح المفصل" : "JOINT ANATOMY"}</div>
+          <h2>{ar ? "المفصل الزلالي ومكوناته" : "The Synovial Joint and Its Structures"}</h2>
+          <p>
+            {ar
+              ? "تُعد المفاصل الزلالية من أكثر أنواع المفاصل أهمية في الحركة الوظيفية. وتتميز بوجود تجويف مفصلي بين الأسطح العظمية، وتغطي الأسطح المتقابلة طبقة من الغضروف المفصلي الذي يقلل الاحتكاك ويساعد على توزيع الأحمال."
+              : "Synovial joints are especially important for functional movement. They contain a joint cavity between articulating bones, and the opposing surfaces are covered by articular cartilage, which reduces friction and helps distribute loads."}
+          </p>
+          <figure style={{ margin: "25px 0", padding: 18, background: "#f4efe4", border: "1px solid var(--line)" }}>
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Synovial_Joint.png"
+              alt="Anatomical diagram of a synovial joint"
+              style={{ width: "100%", maxHeight: 430, objectFit: "contain" }}
+              loading="lazy"
+            />
+            <figcaption style={{ fontSize: 12, color: "var(--muted)", lineHeight: 1.8 }}>
+              {ar ? "رسم توضيحي لتركيب المفصل الزلالي." : "Illustration of synovial joint anatomy."}
+              {" "}
+              <a href="https://commons.wikimedia.org/wiki/File:Synovial_Joint.png" target="_blank" rel="noreferrer">BruceBlaus · CC BY-SA 4.0</a>
+            </figcaption>
+          </figure>
+          <ul>
+            {(ar
+              ? [
+                  "الغضروف المفصلي: يغطي الأسطح العظمية المتقابلة ويساعد على تقليل الاحتكاك.",
+                  "المحفظة المفصلية: تحيط بالمفصل وتوفر الدعم البنيوي.",
+                  "الغشاء الزلالي: يبطن السطح الداخلي للمحفظة ويساهم في إفراز السائل الزلالي.",
+                  "السائل الزلالي: يساعد في تزييت المفصل وتغذية الغضروف المفصلي.",
+                  "الأربطة: تعزز الثبات وتحد من الحركة المفرطة في اتجاهات معينة.",
+                ]
+              : [
+                  "Articular cartilage: Covers opposing bone surfaces and helps reduce friction.",
+                  "Joint capsule: Surrounds the joint and provides structural support.",
+                  "Synovial membrane: Lines the inner capsule and produces synovial fluid.",
+                  "Synovial fluid: Lubricates the joint and supports articular cartilage nutrition.",
+                  "Ligaments: Reinforce stability and limit excessive movement in specific directions.",
+                ]
+            ).map((x) => <li key={x}>{x}</li>)}
+          </ul>
+
+          <h3>{ar ? "التصنيف البنيوي للمفاصل" : "Structural Classification of Joints"}</h3>
+          <div style={{ display: "grid", gap: 12 }}>
+            {jointTypes.map((joint) => (
+              <div key={joint.name} style={{ padding: 18, border: "1px solid var(--line)", background: "#fff" }}>
+                <h3 style={{ color: "var(--navy)", marginTop: 0 }}>{joint.name}</h3>
+                <p>{joint.desc}</p>
+                <strong style={{ color: "var(--gold)", fontSize: 12 }}>
+                  {ar ? "مثال: " : "Example: "}{joint.example}
+                </strong>
+              </div>
+            ))}
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>05 · {ar ? "العضلات والحركة" : "MUSCLES AND MOVEMENT"}</div>
+          <h2>{ar ? "كيف تنتج العضلات الحركة؟" : "How Do Muscles Produce Movement?"}</h2>
+          <p>
+            {ar
+              ? "عندما تنقبض العضلة الهيكلية، تولد قوة تنتقل عبر الوتر إلى العظم. وإذا أثرت القوة في عظم يعبر مفصلًا، فقد ينتج عنها دوران أو حركة للجزء المرتبط به. تعتمد النتيجة على اتجاه القوة وموقع ارتباط العضلة ومحور المفصل ووضع الطرف."
+              : "When a skeletal muscle contracts, it generates force that is transmitted through a tendon to bone. If the force acts across a joint, it may produce rotation or movement of the attached segment. The outcome depends on force direction, muscle attachments, joint axis, and limb position."}
+          </p>
+          <h3>{ar ? "أدوار العضلات أثناء الحركة" : "Muscle Roles During Movement"}</h3>
+          <ul>
+            {(ar
+              ? [
+                  "المحرك الأساسي (Agonist): العضلة التي تنتج المساهمة الرئيسية في الحركة المحددة.",
+                  "المضاد (Antagonist): العضلة التي تنتج فعلًا معاكسًا أو تتحكم في الحركة المقابلة.",
+                  "المساعد (Synergist): يساهم في الحركة أو يقلل الحركات غير المرغوبة.",
+                  "المثبت (Stabilizer): يساعد على تثبيت جزء من الجسم لتوفير قاعدة مستقرة للحركة.",
+                ]
+              : [
+                  "Agonist: The muscle producing the primary contribution to a particular movement.",
+                  "Antagonist: A muscle producing an opposing action or controlling the opposite movement.",
+                  "Synergist: Assists the movement or reduces unwanted actions.",
+                  "Stabilizer: Helps hold a body segment steady to provide a stable base for movement.",
+                ]
+            ).map((x) => <li key={x}>{x}</li>)}
+          </ul>
+
+          <div style={{ padding: 22, background: "#eae4d8", borderInlineStart: "4px solid var(--gold)", margin: "25px 0" }}>
+            <strong>{ar ? "مثال حركي: ثني المرفق" : "Movement Example: Elbow Flexion"}</strong>
+            <p>
+              {ar
+                ? "عند ثني المرفق، تساهم العضلة ذات الرأسين العضدية والعضلة العضدية في إنتاج العزم القابض. وتشارك العضلة ثلاثية الرؤوس العضدية في التحكم بالحركة بوصفها عضلة مضادة بحسب المهمة وسرعة الحركة والحمل."
+                : "During elbow flexion, the biceps brachii and brachialis contribute to the flexion torque. The triceps brachii may act as an antagonist, helping control the movement depending on the task, speed, and load."}
+            </p>
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>06 · {ar ? "المصطلحات" : "TERMINOLOGY"}</div>
+          <h2>{ar ? "قاموس المصطلحات الأساسية" : "Essential Terminology"}</h2>
+          <div style={{ overflowX: "auto" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 420 }}>
+              <thead>
+                <tr style={{ background: "var(--navy)", color: "white" }}>
+                  <th style={{ padding: 12 }}>{ar ? "العربية" : "Arabic"}</th>
+                  <th style={{ padding: 12 }}>{ar ? "English" : "English"}</th>
+                  <th style={{ padding: 12 }}>{ar ? "التعريف" : "Definition"}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {terms.map((term, i) => (
+                  <tr key={term[1]} style={{ background: i % 2 ? "#fbf8f1" : "white", borderBottom: "1px solid var(--line)" }}>
+                    <td style={{ padding: 11 }}>{term[0]}</td>
+                    <td style={{ padding: 11, fontFamily: "Arial" }}>{term[1]}</td>
+                    <td style={{ padding: 11 }}>{term[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>07 · {ar ? "التطبيق السريري" : "CLINICAL APPLICATION"}</div>
+          <h2>{ar ? "لماذا تهم هذه المعرفة في العلاج الطبيعي؟" : "Clinical Relevance to Physiotherapy"}</h2>
+          <p>
+            {ar
+              ? "يساعد فهم العلاقة بين العظام والمفاصل والعضلات على تحليل الحركة وتفسير محدودية المدى الحركي، واختيار الفحص المناسب، وفهم العوامل الميكانيكية المؤثرة في الأداء. فعند تقييم صعود الدرج، مثلًا، يحتاج الأخصائي إلى فهم عمل مفصل الورك والركبة والكاحل، والعضلات المنتجة للحركة والمتحكمة فيها، إضافة إلى التوازن والتحكم العصبي."
+              : "Understanding the relationship between bones, joints, and muscles supports movement analysis, interpretation of range-of-motion limitations, selection of appropriate assessments, and understanding mechanical factors affecting performance. During stair ascent, for example, the clinician considers the hip, knee, and ankle joints, the muscles producing and controlling movement, as well as balance and neuromotor control."}
+          </p>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>08 · {ar ? "الخلاصة" : "SUMMARY"}</div>
+          <h2>{ar ? "تذكر هذه النقاط" : "Key Takeaways"}</h2>
+          <ul>
+            {(ar
+              ? [
+                  "الجهاز العضلي الهيكلي منظومة متكاملة وليس مجموعة تراكيب منفصلة.",
+                  "العظام توفر الدعامة والحماية وتعمل كروافع للحركة.",
+                  "المفاصل تربط العظام وتختلف في بنيتها ومدى حركتها.",
+                  "الأوتار تربط العضلات بالعظام، بينما تربط الأربطة العظام ببعضها.",
+                  "العضلات الهيكلية تولد القوة وتساهم في الحركة والثبات والتحكم.",
+                  "الحركة الوظيفية تنتج من تفاعل الجهاز العضلي الهيكلي مع الجهاز العصبي.",
+                ]
+              : [
+                  "The musculoskeletal system is an integrated system, not isolated structures.",
+                  "Bones provide support and protection and act as levers.",
+                  "Joints connect bones and differ in structure and mobility.",
+                  "Tendons connect muscles to bones, while ligaments connect bones to bones.",
+                  "Skeletal muscles generate force and contribute to movement, stability, and control.",
+                  "Functional movement results from interaction between musculoskeletal and nervous systems.",
+                ]
+            ).map((x) => <li key={x}>{x}</li>)}
+          </ul>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>09 · {ar ? "اختبر معلوماتك" : "KNOWLEDGE CHECK"}</div>
+          <h2>{ar ? "اختبار الدرس" : "Lesson Quiz"}</h2>
+          <p>{ar ? "اختر الإجابة، ثم افتح التفسير للتحقق من فهمك." : "Review each question and reveal the explanation to check your understanding."}</p>
+          {questions.map((question, i) => (
+            <details key={question.q} style={{ padding: 17, margin: "12px 0", border: "1px solid var(--line)", background: "white" }}>
+              <summary style={{ cursor: "pointer", color: "var(--navy)", fontWeight: 600 }}>
+                {i + 1}. {question.q}
+              </summary>
+              <ol style={{ marginTop: 14 }}>
+                {question.options.map((option) => <li key={option}>{option}</li>)}
+              </ol>
+              <details style={{ padding: 12, background: "#f4efe4" }}>
+                <summary style={{ cursor: "pointer", color: "var(--gold)" }}>
+                  {ar ? "إظهار الإجابة والتفسير" : "Show answer and explanation"}
+                </summary>
+                <p>
+                  <strong>{ar ? "الإجابة الصحيحة: " : "Correct answer: "}</strong>
+                  {question.options[question.answer]}
+                  <br />
+                  {question.explanation}
+                </p>
+              </details>
+            </details>
+          ))}
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>10 · {ar ? "المراجع" : "REFERENCES"}</div>
+          <h2>{ar ? "المصادر العلمية" : "Academic References"}</h2>
+          <ol>
+            <li>
+              OpenStax, <em>Anatomy and Physiology 2e</em>, Chapter 6: The Functions of the Skeletal System.
+              {" "}
+              <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/6-1-the-functions-of-the-skeletal-system" target="_blank" rel="noreferrer">Read chapter</a>
+            </li>
+            <li>
+              OpenStax, <em>Anatomy and Physiology 2e</em>, Chapter 9: Joints.
+              {" "}
+              <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/9-introduction" target="_blank" rel="noreferrer">Read chapter</a>
+            </li>
+            <li>
+              OpenStax, <em>Anatomy and Physiology 2e</em>, Chapter 11: The Muscular System.
+              {" "}
+              <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/11-introduction" target="_blank" rel="noreferrer">Read chapter</a>
+            </li>
+            <li>
+              Moore, K. L., Dalley, A. F., & Agur, A. M. R. <em>Clinically Oriented Anatomy.</em>
+            </li>
+          </ol>
+
+          <p style={{ fontSize: 12, color: "var(--muted)", borderTop: "1px solid var(--line)", paddingTop: 18 }}>
+            {ar
+              ? "ملاحظة أكاديمية: هذا محتوى تعليمي تأسيسي، ويحتاج إلى مراجعة مختص أكاديمي قبل اعتماده رسميًا. لا يُعد بديلًا عن التقييم السريري أو الإرشاد الطبي."
+              : "Academic note: This is foundational educational content and requires academic review before formal adoption. It is not a substitute for clinical assessment or medical advice."}
+          </p>
+
+          <Link href={`/${locale}/anatomical-sciences/topic-1`} className="button-primary" style={{ display: "inline-flex", marginTop: 20 }}>
+            {ar ? "الدرس السابق: مقدمة علم التشريح" : "Previous Lesson: Introduction to Anatomy"}
+          </Link>
+        </article>
+
+        <aside className="content-aside">
+          <h3>{ar ? "محاور الدرس" : "Lesson Topics"}</h3>
+          <ol style={{ paddingInlineStart: 20, lineHeight: 2.2, fontSize: 12 }}>
+            {(ar
+              ? ["مقدمة", "الأهداف", "المكونات والوظائف", "المفاصل", "العضلات والحركة", "المصطلحات", "التطبيق السريري", "الخلاصة", "الاختبار", "المراجع"]
+              : ["Introduction", "Objectives", "Components", "Joints", "Muscles and Movement", "Terminology", "Clinical Relevance", "Summary", "Quiz", "References"]
+            ).map((x) => <li key={x}>{x}</li>)}
+          </ol>
+          <div style={{ borderTop: "1px solid var(--line)", paddingTop: 18, marginTop: 18 }}>
+            <h3>{ar ? "مفهوم أساسي" : "Key Concept"}</h3>
+            <p>
+              {ar
+                ? "الوتر يربط العضلة بالعظم، أما الرباط فيربط العظم بالعظم."
+                : "A tendon connects muscle to bone; a ligament connects bone to bone."}
+            </p>
+          </div>
+        </aside>
+      </div>
+    </main>
+  );
+}
 
   const objectives = ar
     ? [
