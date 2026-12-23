@@ -1,0 +1,34 @@
+{
+  "nav": {
+    "home": "Home",
+    "paths": "Learning Paths",
+    "encyclopedia": "Encyclopedia",
+    "specialties": "Specialties",
+    "conditions": "Conditions",
+    "clinical": "Clinical Practice",
+    "research": "Research",
+    "career": "Career",
+    "library": "Library",
+    "about": "About"
+  },
+  "home": {
+    "eyebrow": "Independent Academic Encyclopedia",
+    "title": "Understand the human body. Explore movement and rehabilitation.",
+    "description": "A connected learning journey through physiotherapy—from foundational sciences to assessment, rehabilitation, and professional practice.",
+    "explore": "Explore learning paths",
+    "search": "Search a topic or medical term...",
+    "pathsTitle": "Begin your learning journey",
+    "pathsDescription": "Connected pathways designed to build understanding step by step.",
+    "sectionsTitle": "Explore the encyclopedia",
+    "sectionsDescription": "Discover the knowledge and practice areas of physiotherapy.",
+    "featured": "Your gateway to movement and rehabilitation science",
+    "featuredText": "Accessible and in-depth bilingual learning grounded in scientific references."
+  },
+  "common": {
+    "readMore": "Explore section",
+    "comingSoon": "Coming soon",
+    "free": "Free and open to everyone",
+    "language": "العربية",
+    "footer": "Scientific knowledge is the foundation of thoughtful practice."
+  }
+}
