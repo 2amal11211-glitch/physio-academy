@@ -1,4 +1,5 @@
 
+
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { sections } from "@/lib/sections";
@@ -55,38 +56,17 @@ export default async function SectionPage({
           <div className="section-grid">
             {groups.map((group, index) => (
               <div className="section-card" key={group}>
-          {slug === "anatomical-sciences" && index < 2 ? (
-  <Link href={`/${locale}/${slug}/topic-${index + 1}`}>
-    <h3>{group}</h3>
-    <p>
-      {ar
-        ? index === 0
-          ? "مقدمة في علم التشريح والمصطلحات التشريحية."
-          : "دراسة العظام والمفاصل والعضلات والتنظيم الحركي."
-        : index === 0
-          ? "Introduction to anatomy and anatomical terminology."
-          : "Study of bones, joints, muscles, and movement."}
-    </p>
-    <span className="card-bottom">
-      {ar ? "ابدأ الدرس ←" : "Start lesson →"}
-    </span>
-  </Link>
-) : (
-  <>
-    <h3>{group}</h3>
-    <p>
-      {ar
-        ? "سيُضاف الدرس التفصيلي لهذا الموضوع."
-        : "The detailed lesson for this topic will be added."}
-    </p>
-  </>
-)}
-                  <Link href={`/${locale}/${slug}/topic-1`}>
+                {slug === "anatomical-sciences" && index < 2 ? (
+                  <Link href={`/${locale}/${slug}/topic-${index + 1}`}>
                     <h3>{group}</h3>
                     <p>
                       {ar
-                        ? "افتح الدرس الأكاديمي وابدأ التعلم."
-                        : "Open the academic lesson and start learning."}
+                        ? index === 0
+                          ? "مقدمة في علم التشريح والمصطلحات التشريحية."
+                          : "دراسة العظام والمفاصل والعضلات والتنظيم الحركي."
+                        : index === 0
+                          ? "Introduction to anatomy and anatomical terminology."
+                          : "Study of bones, joints, muscles, and movement."}
                     </p>
                     <span className="card-bottom">
                       {ar ? "ابدأ الدرس ←" : "Start lesson →"}
