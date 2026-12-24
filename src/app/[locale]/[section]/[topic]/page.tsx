@@ -591,6 +591,353 @@ if (topic === "topic-5") {
   );
 }
 
+if (topic === "topic-6") {
+  const content = ar
+    ? [
+        ["مقدمة في تشريح المفاصل", "المفصل (Joint) هو موضع اتصال عظمتين أو أكثر، أو اتصال العظم بالغضروف. تؤدي المفاصل دورًا أساسيًا في الحركة ونقل الأحمال والمحافظة على ثبات الهيكل العظمي. وتختلف المفاصل في تركيبها ومدى حركتها بحسب وظيفتها وموقعها."],
+        ["التصنيف البنيوي للمفاصل", "تصنف المفاصل بنيويًا إلى ثلاثة أنواع رئيسية: المفاصل الليفية التي ترتبط فيها العظام بنسيج ضام ليفي، والمفاصل الغضروفية التي تتصل فيها العظام بالغضروف، والمفاصل الزلالية التي تتميز بوجود تجويف مفصلي يسمح بالحركة."],
+        ["المفاصل الليفية والغضروفية", "تشمل المفاصل الليفية الدروز الموجودة بين عظام الجمجمة، والارتباطات الليفية بين بعض العظام. أما المفاصل الغضروفية فتشمل المفاصل الغضروفية الأولية مثل اتصال الضلع الأول بالقص، والثانوية مثل الارتفاق العاني والأقراص بين الفقرات."],
+        ["تركيب المفصل الزلالي", "يتكون المفصل الزلالي من أسطح عظمية مغطاة بالغضروف المفصلي، وتجويف مفصلي يحتوي على السائل الزلالي، ومحفظة مفصلية تحيط بالمفصل. تتكون المحفظة من طبقة ليفية خارجية وغشاء زلالي داخلي يبطن معظم سطحها الداخلي."],
+        ["الغضروف المفصلي والسائل الزلالي", "الغضروف المفصلي نسيج غضروفي زجاجي يغطي الأسطح العظمية المتقابلة، ويساعد على توزيع الأحمال وتقليل الاحتكاك. أما السائل الزلالي فيساهم في تزييت الأسطح المفصلية وتغذية الغضروف الذي لا يحتوي على أوعية دموية."],
+        ["الأربطة وتصنيفها", "الأربطة (Ligaments) أشرطة من نسيج ضام كثيف تربط العظام ببعضها، وتساهم في توجيه الحركة ومقاومة الحركة الزائدة. قد تكون محفظية، أو خارج المحفظة، أو داخل المحفظة. وتختلف خصائصها بحسب موقعها ووظيفتها واتجاه أليافها."],
+        ["التراكيب المساعدة للمفاصل", "تشمل التراكيب المساعدة الأقراص المفصلية والغضاريف الهلالية التي تساعد على توزيع الأحمال وتحسين التوافق بين الأسطح، والشفة المفصلية التي تزيد عمق بعض التجاويف مثل الحق الحُقّي والتجويف الحقاني، والأجربة الزلالية التي تقلل الاحتكاك بين الأنسجة المتحركة."],
+        ["تصنيف المفاصل الزلالية حسب الشكل", "تشمل المفاصل الزلالية المسطحة، والرَزّية، والمحورية، واللقمية، والسرجية، والكروية الحُقّية. يرتبط شكل السطح المفصلي باتجاهات الحركة الممكنة ومدى الحرية الحركية في المفصل."],
+        ["حركة المفاصل ومدى الحركة", "تشمل الحركات المفصلية الثني والمد، والتبعيد والتقريب، والدوران الداخلي والخارجي، والحركة الدائرية، والانزلاق. يُقاس مدى الحركة المفصلية (Range of Motion) باستخدام القياس الزاوي (Goniometry)، مع مراعاة الحركة النشطة والسلبية والمقارنة بين الجانبين."],
+        ["ثبات المفاصل والعوامل المؤثرة فيه", "يعتمد ثبات المفصل على التوافق بين الأسطح المفصلية، وقوة المحفظة والأربطة، ونشاط العضلات المحيطة، والضغط داخل المفصل، والتحكم العصبي العضلي. ويختلف دور كل عامل باختلاف المفصل والوضعية والحمل الواقع عليه."],
+        ["الأهمية في العلاج الطبيعي", "تساعد معرفة تشريح المفاصل والأربطة على فهم نتائج فحص مدى الحركة، وتقييم الثبات المفصلي، وتحليل القيود الحركية. كما تدعم فهم إصابات الأربطة والالتواءات ومبادئ التأهيل التدريجي، دون الاعتماد على اختبار واحد لتحديد التشخيص."]
+      ]
+    : [
+        ["Introduction to Joint Anatomy", "A joint is the site where two or more bones meet, or where bone meets cartilage. Joints are essential for movement, load transmission, and skeletal stability. Their structure and range of motion vary according to their location and function."],
+        ["Structural Classification of Joints", "Structurally, joints are classified into three major groups: fibrous joints, in which bones are connected by fibrous connective tissue; cartilaginous joints, in which bones are connected by cartilage; and synovial joints, which contain a joint cavity that permits movement."],
+        ["Fibrous and Cartilaginous Joints", "Fibrous joints include skull sutures and fibrous connections between certain bones. Cartilaginous joints include primary cartilaginous joints, such as the first sternocostal joint, and secondary cartilaginous joints, such as the pubic symphysis and intervertebral discs."],
+        ["Structure of a Synovial Joint", "A synovial joint consists of articular surfaces covered by articular cartilage, a joint cavity containing synovial fluid, and an articular capsule. The capsule has an outer fibrous layer and an inner synovial membrane lining most of its internal surface."],
+        ["Articular Cartilage and Synovial Fluid", "Articular cartilage is hyaline cartilage covering opposing bone surfaces. It helps distribute loads and reduce friction. Synovial fluid lubricates articular surfaces and contributes to cartilage nutrition, as articular cartilage is avascular."],
+        ["Ligaments and Their Classification", "Ligaments are bands of dense connective tissue connecting bones. They guide movement and resist excessive joint motion. They may be capsular, extracapsular, or intracapsular. Their properties vary according to location, function, and fiber orientation."],
+        ["Accessory Structures of Joints", "Accessory structures include articular discs and menisci, which help distribute loads and improve joint congruence; labra, which deepen certain joint cavities such as the acetabulum and glenoid cavity; and bursae, which reduce friction between moving tissues."],
+        ["Classification of Synovial Joints by Shape", "Synovial joints include plane, hinge, pivot, condyloid, saddle, and ball-and-socket types. The shape of the articular surfaces influences the available directions and freedom of movement."],
+        ["Joint Movements and Range of Motion", "Joint movements include flexion and extension, abduction and adduction, internal and external rotation, circumduction, and gliding. Range of motion is commonly assessed using goniometry, considering active and passive movement and comparison between sides."],
+        ["Joint Stability and Its Determinants", "Joint stability depends on articular congruence, the strength of the capsule and ligaments, surrounding muscle activity, intra-articular pressure, and neuromuscular control. The contribution of each factor varies by joint, posture, and applied load."],
+        ["Relevance to Physiotherapy", "Knowledge of joint and ligament anatomy supports the assessment of range of motion, joint stability, and movement restrictions. It also provides a foundation for understanding ligament injuries, sprains, and progressive rehabilitation principles. No single test should be used in isolation to establish a diagnosis."]
+      ];
+
+  const terms = ar
+    ? [
+        ["المفصل", "Joint", "موضع اتصال عظمتين أو أكثر."],
+        ["المحفظة المفصلية", "Articular Capsule", "غلاف يحيط بالمفصل الزلالي."],
+        ["الغضروف المفصلي", "Articular Cartilage", "غضروف يغطي الأسطح العظمية داخل المفصل."],
+        ["السائل الزلالي", "Synovial Fluid", "سائل يساهم في تزييت المفصل وتغذية الغضروف."],
+        ["الرباط", "Ligament", "نسيج ضام يربط العظام ببعضها."],
+        ["الوتر", "Tendon", "نسيج ضام ينقل قوة العضلة إلى العظم."],
+        ["الغضروف الهلالي", "Meniscus", "تركيب غضروفي يساعد على توزيع الأحمال في بعض المفاصل."],
+        ["الشفة المفصلية", "Labrum", "حافة غضروفية تزيد عمق بعض التجاويف المفصلية."],
+        ["مدى الحركة", "Range of Motion", "مقدار الحركة المتاح في المفصل."],
+        ["القياس الزاوي", "Goniometry", "طريقة قياس الزوايا ومدى الحركة المفصلية."]
+      ]
+    : [
+        ["Joint", "المفصل", "The site where two or more bones meet."],
+        ["Articular Capsule", "المحفظة المفصلية", "A capsule surrounding a synovial joint."],
+        ["Articular Cartilage", "الغضروف المفصلي", "Cartilage covering the articular bone surfaces."],
+        ["Synovial Fluid", "السائل الزلالي", "Fluid that lubricates the joint and supports cartilage nutrition."],
+        ["Ligament", "الرباط", "Connective tissue connecting bone to bone."],
+        ["Tendon", "الوتر", "Connective tissue transmitting muscle force to bone."],
+        ["Meniscus", "الغضروف الهلالي", "A fibrocartilaginous structure helping distribute loads in certain joints."],
+        ["Labrum", "الشفة المفصلية", "A fibrocartilaginous rim that deepens certain joint cavities."],
+        ["Range of Motion", "مدى الحركة", "The amount of movement available at a joint."],
+        ["Goniometry", "القياس الزاوي", "Measurement of joint angles and range of motion."]
+      ];
+
+  const questions = ar
+    ? [
+        { q: "ما الأنواع البنيوية الرئيسية للمفاصل؟", options: ["ليفية وغضروفية وزلالية", "طويلة وقصيرة ومسطحة", "سطحية وعميقة ومختلطة", "متحركة وثابتة فقط"], answer: 0, why: "التصنيف البنيوي الأساسي يشمل المفاصل الليفية والغضروفية والزلالية." },
+        { q: "أي تركيب يبطن السطح الداخلي للمحفظة المفصلية؟", options: ["الغضروف المفصلي", "الغشاء الزلالي", "الوتر", "السمحاق"], answer: 1, why: "يبطن الغشاء الزلالي معظم السطح الداخلي للمحفظة ويساهم في إنتاج السائل الزلالي." },
+        { q: "ما الوظيفة الأساسية للأربطة؟", options: ["ربط العضلات بالعظام", "ربط العظام ببعضها والمساهمة في الثبات", "إنتاج خلايا الدم", "تكوين السائل الزلالي"], answer: 1, why: "تربط الأربطة العظام وتساعد على توجيه الحركة ومقاومة الحركة الزائدة." },
+        { q: "أي نوع من المفاصل الزلالية يسمح بالدوران حول محور واحد؟", options: ["السرجي", "المسطح", "المحوري", "الكروي الحُقّي"], answer: 2, why: "المفصل المحوري يسمح بحركة الدوران حول محور طولي." },
+        { q: "ما الأداة الشائعة لقياس مدى الحركة المفصلية؟", options: ["مقياس التأكسج", "مقياس الزوايا", "السماعة الطبية", "ميزان الحرارة"], answer: 1, why: "يستخدم القياس الزاوي (Goniometry) لتقدير زوايا المفصل ومدى حركته." }
+      ]
+    : [
+        { q: "What are the three major structural classes of joints?", options: ["Fibrous, cartilaginous, and synovial", "Long, short, and flat", "Superficial, deep, and mixed", "Mobile and fixed only"], answer: 0, why: "The major structural classes are fibrous, cartilaginous, and synovial joints." },
+        { q: "Which structure lines the inner surface of the articular capsule?", options: ["Articular cartilage", "Synovial membrane", "Tendon", "Periosteum"], answer: 1, why: "The synovial membrane lines most of the internal capsule and contributes to synovial fluid production." },
+        { q: "What is a primary function of ligaments?", options: ["Connect muscle to bone", "Connect bones and contribute to stability", "Produce blood cells", "Form synovial fluid"], answer: 1, why: "Ligaments connect bones, guide movement, and resist excessive motion." },
+        { q: "Which synovial joint type permits rotation around a single axis?", options: ["Saddle", "Plane", "Pivot", "Ball-and-socket"], answer: 2, why: "A pivot joint permits rotation around a longitudinal axis." },
+        { q: "Which instrument is commonly used to measure joint range of motion?", options: ["Pulse oximeter", "Goniometer", "Stethoscope", "Thermometer"], answer: 1, why: "Goniometry is used to measure joint angles and range of motion." }
+      ];
+
+  return (
+    <main dir={ar ? "rtl" : "ltr"}>
+      <section className="page-hero">
+        <div className="container">
+          <div className="breadcrumb">
+            <Link href={`/${locale}`}>PHYSIO ACADEMY</Link>
+            {" / "}
+            <Link href={`/${locale}/anatomical-sciences`}>
+              {ar ? "العلوم التشريحية" : "ANATOMICAL SCIENCES"}
+            </Link>
+            {" / "}
+            {ar ? "تشريح المفاصل والأربطة" : "JOINT AND LIGAMENT ANATOMY"}
+          </div>
+          <div className="section-kicker" style={{ marginTop: 25 }}>
+            {ar ? "الدرس السادس · تشريح المفاصل والأربطة" : "LESSON 06 · JOINT AND LIGAMENT ANATOMY"}
+          </div>
+          <h1>
+            {ar
+              ? "تشريح المفاصل والأربطة: التركيب والثبات والحركة"
+              : "Joint and Ligament Anatomy: Structure, Stability and Movement"}
+          </h1>
+          <p>
+            {ar
+              ? "دراسة التصنيف البنيوي للمفاصل، وتركيب المفاصل الزلالية، والغضاريف والأربطة والتراكيب المساعدة، وآليات الثبات ومدى الحركة، مع تطبيقات في التقييم والتأهيل الحركي."
+              : "A study of joint classification, synovial joint structure, cartilage, ligaments, accessory structures, stability, and range of motion, with applications to physiotherapy assessment and rehabilitation."}
+          </p>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 18, marginTop: 25, fontSize: 12 }}>
+            <span>{ar ? "المستوى: جامعي" : "Level: Undergraduate"}</span>
+            <span>{ar ? "المجال: العلوم التشريحية" : "Field: Anatomical Sciences"}</span>
+            <span>{ar ? "اللغة: عربي / English" : "Language: English / Arabic"}</span>
+          </div>
+        </div>
+      </section>
+
+      <div className="container content-layout">
+        <article className="content-main">
+          <div className="section-kicker">01 · {ar ? "مقدمة" : "INTRODUCTION"}</div>
+          <h2>{ar ? "ما أهمية تشريح المفاصل؟" : "Why Is Joint Anatomy Important?"}</h2>
+          <p>
+            {ar
+              ? "تربط المفاصل أجزاء الهيكل العظمي وتسمح بدرجات مختلفة من الحركة، كما تنقل القوى بين القطاعات الجسمية. ويعتمد فهم الحركة الطبيعية والاضطرابات العضلية الهيكلية على معرفة بنية المفصل والأنسجة المحيطة به."
+              : "Joints connect parts of the skeleton, permit different degrees of movement, and transmit forces between body segments. Understanding normal movement and musculoskeletal disorders requires knowledge of joint structure and surrounding tissues."}
+          </p>
+
+          <div className="section-kicker" style={{ marginTop: 35 }}>02 · {ar ? "الأهداف التعليمية" : "LEARNING OBJECTIVES"}</div>
+          <ul>
+            {(ar
+              ? ["تصنيف المفاصل بنيويًا ووظيفيًا.", "شرح مكونات المفصل الزلالي.", "تمييز وظائف الغضروف المفصلي والسائل الزلالي.", "شرح تركيب الأربطة وأنواعها.", "التعرف على التراكيب المفصلية المساعدة.", "ربط شكل المفصل بالحركة والثبات.", "فهم مبادئ قياس مدى الحركة في العلاج الطبيعي."]
+              : ["Classify joints structurally and functionally.", "Describe the components of a synovial joint.", "Differentiate the roles of articular cartilage and synovial fluid.", "Explain ligament structure and classification.", "Identify accessory joint structures.", "Relate joint shape to movement and stability.", "Understand the principles of range-of-motion measurement in physiotherapy."]
+            ).map((item) => <li key={item}>{item}</li>)}
+          </ul>
+
+          <div className="section-kicker" style={{ marginTop: 35 }}>03 · {ar ? "التصنيف البنيوي" : "STRUCTURAL CLASSIFICATION"}</div>
+          <h2>{ar ? "الأنواع الرئيسية للمفاصل" : "Major Joint Types"}</h2>
+          <div style={{ display: "grid", gap: 14 }}>
+            {[
+              {
+                name: ar ? "المفاصل الليفية" : "Fibrous Joints",
+                example: ar ? "مثال: دروز الجمجمة" : "Example: Skull sutures",
+                description: ar ? "ترتبط العظام بنسيج ضام ليفي، وتكون الحركة معدومة أو محدودة جدًا." : "Bones are connected by fibrous connective tissue, with absent or very limited movement."
+              },
+              {
+                name: ar ? "المفاصل الغضروفية" : "Cartilaginous Joints",
+                example: ar ? "مثال: الأقراص بين الفقرات" : "Example: Intervertebral discs",
+                description: ar ? "ترتبط العظام بالغضروف، وتسمح عادة بحركة محدودة أو تساعد على امتصاص الأحمال." : "Bones are connected by cartilage, generally allowing limited movement or helping absorb loads."
+              },
+              {
+                name: ar ? "المفاصل الزلالية" : "Synovial Joints",
+                example: ar ? "مثال: الركبة والكتف" : "Example: Knee and shoulder",
+                description: ar ? "تحتوي على تجويف مفصلي وسائل زلالي ومحفظة مفصلية، وتسمح بمدى واسع من الحركة." : "They contain a joint cavity, synovial fluid, and an articular capsule, allowing a wide range of movement."
+              }
+            ].map((item) => (
+              <section key={item.name} style={{ padding: 18, border: "1px solid var(--line)", background: "#fbf8f1" }}>
+                <h3 style={{ color: "var(--navy)", marginTop: 0 }}>{item.name}</h3>
+                <p>{item.description}</p>
+                <strong style={{ color: "var(--gold)" }}>{item.example}</strong>
+              </section>
+            ))}
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 35 }}>04 · {ar ? "تركيب المفصل الزلالي" : "SYNOVIAL JOINT ANATOMY"}</div>
+          <h2>{ar ? "المكونات الأساسية للمفصل الزلالي" : "Main Components of a Synovial Joint"}</h2>
+          <p>
+            {ar
+              ? "يُعد المفصل الزلالي النموذج الأكثر شيوعًا للمفاصل واسعة الحركة. يوضح المخطط التالي العلاقة بين مكوناته الأساسية بصورة تخطيطية تعليمية."
+              : "Synovial joints are the most common type of freely movable joints. The following schematic illustrates the relationships between their main components."}
+          </p>
+          <div style={{ border: "1px solid var(--line)", padding: 18, background: "#f4efe4", display: "grid", gap: 8, textAlign: "center" }}>
+            <div style={{ padding: 12, background: "#d9c5a2", color: "#352d25", borderRadius: 6 }}>
+              <strong>{ar ? "العظم العلوي" : "Upper bone"}</strong>
+              <div style={{ fontSize: 12 }}>{ar ? "مغطى بالغضروف المفصلي" : "Covered by articular cartilage"}</div>
+            </div>
+            <div style={{ padding: 12, border: "2px dashed #9b805b", background: "#fff", borderRadius: 6 }}>
+              <strong>{ar ? "التجويف المفصلي" : "Joint cavity"}</strong>
+              <div style={{ fontSize: 12 }}>{ar ? "يحتوي على السائل الزلالي" : "Contains synovial fluid"}</div>
+            </div>
+            <div style={{ padding: 12, background: "#d9c5a2", color: "#352d25", borderRadius: 6 }}>
+              <strong>{ar ? "العظم السفلي" : "Lower bone"}</strong>
+              <div style={{ fontSize: 12 }}>{ar ? "مغطى بالغضروف المفصلي" : "Covered by articular cartilage"}</div>
+            </div>
+            <div style={{ padding: 12, background: "#e7e0d4", border: "1px solid #9b805b", borderRadius: 6, fontSize: 13 }}>
+              {ar ? "تحيط المحفظة المفصلية بالمكونات السابقة، وتبطنها طبقة الغشاء الزلالي من الداخل." : "The articular capsule surrounds these components, with the synovial membrane lining its inner surface."}
+            </div>
+          </div>
+
+          <div style={{ display: "grid", gap: 12, marginTop: 18 }}>
+            {(ar
+              ? ["الأسطح المفصلية: مناطق التقاء العظام داخل المفصل.", "الغضروف المفصلي: يقلل الاحتكاك ويساعد على توزيع الأحمال.", "التجويف المفصلي: حيز بين الأسطح المفصلية.", "الغشاء الزلالي: يبطن السطح الداخلي للمحفظة وينتج السائل الزلالي.", "المحفظة الليفية: توفر غلافًا ميكانيكيًا داعمًا للمفصل."]
+              : ["Articular surfaces: The areas where bones meet within the joint.", "Articular cartilage: Reduces friction and helps distribute loads.", "Joint cavity: The space between the articular surfaces.", "Synovial membrane: Lines the inner capsule and contributes to synovial fluid production.", "Fibrous capsule: Provides a supportive mechanical envelope around the joint."]
+            ).map((item) => <div key={item} style={{ padding: 13, borderInlineStart: "3px solid var(--gold)", background: "#fbf8f1" }}>{item}</div>)}
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 35 }}>05 · {ar ? "الأربطة" : "LIGAMENTS"}</div>
+          <h2>{ar ? "تركيب الأربطة ووظائفها" : "Ligament Structure and Functions"}</h2>
+          <p>
+            {ar
+              ? "تتكون الأربطة أساسًا من ألياف الكولاجين المنظمة ضمن نسيج ضام كثيف، وتتميز بقدرتها على مقاومة قوى الشد. تربط العظام ببعضها وتساهم في توجيه الحركة والحد من الحركة غير الطبيعية، لكنها ليست العامل الوحيد المسؤول عن ثبات المفصل."
+              : "Ligaments consist primarily of collagen fibers organized within dense connective tissue and are adapted to resist tensile forces. They connect bones, guide movement, and limit excessive motion, but they are not the only contributors to joint stability."}
+          </p>
+          <ul>
+            {(ar
+              ? ["الأربطة المحفظية: تمثل مناطق متخصصة أو سميكة من المحفظة المفصلية.", "الأربطة خارج المحفظة: تقع خارج المحفظة وتدعم المفصل من الخارج.", "الأربطة داخل المحفظة: تقع داخل حدود المحفظة الليفية، وقد تكون خارج التجويف الزلالي."]
+              : ["Capsular ligaments: Specialized or thickened regions of the articular capsule.", "Extracapsular ligaments: Located outside the capsule and support the joint externally.", "Intracapsular ligaments: Located within the fibrous capsule, but may remain outside the synovial cavity."]
+            ).map((item) => <li key={item}>{item}</li>)}
+          </ul>
+          <p>
+            {ar
+              ? "من الأمثلة المعروفة الرباط الصليبي الأمامي والرباط الصليبي الخلفي في الركبة، والرباط الجانبي الزندي في المرفق، والأربطة الحرقفية الفخذية والعانية الفخذية والإسكية الفخذية في مفصل الورك."
+              : "Examples include the anterior and posterior cruciate ligaments of the knee, the ulnar collateral ligament of the elbow, and the iliofemoral, pubofemoral, and ischiofemoral ligaments of the hip."}
+          </p>
+
+          <div className="section-kicker" style={{ marginTop: 35 }}>06 · {ar ? "التراكيب المساعدة" : "ACCESSORY STRUCTURES"}</div>
+          <h2>{ar ? "الغضاريف الهلالية والأقراص والأجربة" : "Menisci, Discs, Labra and Bursae"}</h2>
+          <ul>
+            {(ar
+              ? ["الغضاريف الهلالية: مثل غضروفي الركبة الإنسي والوحشي، ويساعدان على توزيع الحمل وتحسين التوافق بين الأسطح.", "الأقراص المفصلية: تراكيب غضروفية ليفية قد تقسم التجويف المفصلي جزئيًا أو كليًا، مثل القرص المفصلي في المفصل القصي الترقوي.", "الشفة المفصلية: حافة من الغضروف الليفي تزيد عمق التجويف، كما في مفصلي الكتف والورك.", "الأجربة الزلالية: أكياس صغيرة مملوءة بسائل تقلل الاحتكاك بين الأوتار والعضلات والعظام."]
+              : ["Menisci: The medial and lateral menisci of the knee help distribute loads and improve articular congruence.", "Articular discs: Fibrocartilaginous structures that may partially or completely divide a joint cavity, such as the sternoclavicular disc.", "Labra: Fibrocartilaginous rims that deepen joint cavities, as in the shoulder and hip.", "Bursae: Small fluid-filled sacs that reduce friction between tendons, muscles, and bones."]
+            ).map((item) => <li key={item}>{item}</li>)}
+          </ul>
+
+          <div className="section-kicker" style={{ marginTop: 35 }}>07 · {ar ? "أنواع المفاصل الزلالية" : "SYNOVIAL JOINT TYPES"}</div>
+          <h2>{ar ? "التصنيف حسب شكل الأسطح المفصلية" : "Classification by Articular Shape"}</h2>
+          <div style={{ overflowX: "auto" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 500 }}>
+              <thead>
+                <tr style={{ background: "var(--navy)", color: "#fff" }}>
+                  <th style={{ padding: 11 }}>{ar ? "النوع" : "Type"}</th>
+                  <th style={{ padding: 11 }}>{ar ? "طبيعة الحركة" : "Movement"}</th>
+                  <th style={{ padding: 11 }}>{ar ? "مثال" : "Example"}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {(ar
+                  ? [["مسطح", "انزلاق", "المفاصل بين عظام الرسغ"], ["رَزّي", "ثني ومد", "المفصل العضدي الزندي"], ["محوري", "دوران حول محور", "المفصل الأطلسي المحوري"], ["لقمي", "ثنائي المحور", "المفصل الكعبري الرسغي"], ["سرجي", "ثنائي المحور", "المفصل الرسغي المشطي الأول"], ["كروي حُقّي", "متعدد المحاور", "الكتف والورك"]]
+                  : [["Plane", "Gliding", "Intercarpal joints"], ["Hinge", "Flexion and extension", "Humeroulnar joint"], ["Pivot", "Rotation around an axis", "Atlantoaxial joint"], ["Condyloid", "Biaxial movement", "Radiocarpal joint"], ["Saddle", "Biaxial movement", "First carpometacarpal joint"], ["Ball-and-socket", "Multiaxial movement", "Shoulder and hip"]]
+                ).map((item) => (
+                  <tr key={item[0]} style={{ borderBottom: "1px solid var(--line)" }}>
+                    {item.map((cell) => <td key={cell} style={{ padding: 11 }}>{cell}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 35 }}>08 · {ar ? "الحركة والثبات" : "MOVEMENT AND STABILITY"}</div>
+          <h2>{ar ? "العلاقة بين شكل المفصل والحركة" : "Relationship Between Joint Shape and Movement"}</h2>
+          <p>
+            {ar
+              ? "تحدد هندسة الأسطح المفصلية اتجاهات الحركة الممكنة، بينما تحد الأربطة والمحفظة والعضلات من الحركة الزائدة. فمفصل الكتف يتميز بمدى حركة واسع مقابل اعتماد أكبر على التحكم العضلي والأنسجة الرخوة للثبات، في حين يوفر مفصل الورك توافقًا عظميًا أكبر وثباتًا نسبيًا مع السماح بالحركة في عدة محاور."
+              : "Articular geometry influences available movement directions, while ligaments, the capsule, and muscles limit excessive motion. The shoulder has a wide range of movement and relies substantially on muscular and soft-tissue control for stability. The hip has greater bony congruence and relative stability while still permitting movement in multiple axes."}
+          </p>
+          <p>
+            {ar
+              ? "من الحركات الأساسية: الثني والمد، والتبعيد والتقريب، والدوران الداخلي والخارجي، والحركة الدائرية والانزلاق. ويعتمد توصيف الحركة على المفصل والوضعية التشريحية المرجعية."
+              : "Fundamental movements include flexion, extension, abduction, adduction, internal and external rotation, circumduction, and gliding. Movement descriptions depend on the joint and the standard anatomical reference position."}
+          </p>
+
+          <div className="section-kicker" style={{ marginTop: 35 }}>09 · {ar ? "التطبيق في العلاج الطبيعي" : "PHYSIOTHERAPY APPLICATION"}</div>
+          <h2>{ar ? "تقييم المفاصل والأربطة" : "Joint and Ligament Assessment"}</h2>
+          <p>
+            {ar
+              ? "يشمل التقييم السريري أخذ التاريخ المرضي، وملاحظة الوضعية والتورم، وقياس مدى الحركة النشطة والسلبية، وتقييم القوة العضلية، وإجراء اختبارات خاصة عند الحاجة. تُفسر النتائج مجتمعة وفق آلية الإصابة والأعراض والفحص، ولا يُعتمد على اختبار منفرد لتشخيص إصابة رباط."
+              : "Clinical assessment includes history taking, observation of posture and swelling, measurement of active and passive range of motion, muscle strength assessment, and selected special tests when indicated. Findings must be interpreted together with the injury mechanism, symptoms, and examination; no single test should be used alone to diagnose a ligament injury."}
+          </p>
+
+          <div className="section-kicker" style={{ marginTop: 35 }}>10 · {ar ? "المصطلحات" : "TERMINOLOGY"}</div>
+          <h2>{ar ? "مصطلحات تشريحية أساسية" : "Key Anatomical Terminology"}</h2>
+          <div style={{ overflowX: "auto" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 520 }}>
+              <thead>
+                <tr style={{ background: "var(--navy)", color: "#fff" }}>
+                  <th style={{ padding: 11 }}>{ar ? "العربية" : "Arabic"}</th>
+                  <th style={{ padding: 11 }}>English</th>
+                  <th style={{ padding: 11 }}>{ar ? "التعريف" : "Definition"}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {terms.map((term, index) => (
+                  <tr key={term[1]} style={{ background: index % 2 ? "#fbf8f1" : "#fff", borderBottom: "1px solid var(--line)" }}>
+                    {term.map((cell) => <td key={cell} style={{ padding: 11 }}>{cell}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 35 }}>11 · {ar ? "اختبر فهمك" : "KNOWLEDGE CHECK"}</div>
+          <h2>{ar ? "اختبار قصير" : "Short Quiz"}</h2>
+          <div style={{ display: "grid", gap: 13 }}>
+            {questions.map((question, index) => (
+              <details key={question.q} style={{ padding: 16, border: "1px solid var(--line)", background: "#fff" }}>
+                <summary style={{ cursor: "pointer", fontWeight: 600 }}>
+                  {index + 1}. {question.q}
+                </summary>
+                <ol type="A" style={{ marginTop: 12 }}>
+                  {question.options.map((option) => <li key={option}>{option}</li>)}
+                </ol>
+                <details style={{ padding: 12, background: "#f4efe4" }}>
+                  <summary style={{ cursor: "pointer", color: "var(--gold)" }}>
+                    {ar ? "إظهار الإجابة والتفسير" : "Reveal answer and explanation"}
+                  </summary>
+                  <p>
+                    <strong>{ar ? "الإجابة الصحيحة: " : "Correct answer: "}</strong>
+                    {question.options[question.answer]}
+                  </p>
+                  <p>{question.why}</p>
+                </details>
+              </details>
+            ))}
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 35 }}>12 · {ar ? "المراجع" : "REFERENCES"}</div>
+          <h2>{ar ? "المراجع العلمية" : "Academic References"}</h2>
+          <ol>
+            <li>OpenStax. <em>Anatomy and Physiology 2e</em>, Chapter 9: Joints.</li>
+            <li>Moore, K. L., Dalley, A. F., & Agur, A. M. R. <em>Clinically Oriented Anatomy.</em></li>
+            <li>Standring, S. <em>Gray's Anatomy: The Anatomical Basis of Clinical Practice.</em></li>
+            <li>Neumann, D. A. <em>Kinesiology of the Musculoskeletal System: Foundations for Rehabilitation.</em></li>
+          </ol>
+          <p style={{ fontSize: 12, color: "var(--muted)", borderTop: "1px solid var(--line)", paddingTop: 18 }}>
+            {ar
+              ? "ملاحظة أكاديمية: المحتوى تعليمي ويحتاج إلى مراجعة أكاديمية قبل اعتماده رسميًا، ولا يُعد بديلًا عن التقييم السريري."
+              : "Academic note: This educational content requires academic review before formal adoption and is not a substitute for clinical assessment."}
+          </p>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 12, marginTop: 25 }}>
+            <Link href={`/${locale}/anatomical-sciences/topic-5`} className="button-primary">
+              {ar ? "الدرس السابق: تشريح الجهاز التنفسي" : "Previous Lesson: Respiratory Anatomy"}
+            </Link>
+            <Link href={`/${locale}/anatomical-sciences`} className="button-primary">
+              {ar ? "العودة إلى العلوم التشريحية" : "Back to Anatomical Sciences"}
+            </Link>
+          </div>
+        </article>
+
+        <aside className="content-aside">
+          <h3>{ar ? "محاور الدرس" : "Lesson Contents"}</h3>
+          <ol style={{ paddingInlineStart: 20, lineHeight: 2.2, fontSize: 12 }}>
+            {(ar
+              ? ["مقدمة", "الأهداف", "تصنيف المفاصل", "المفصل الزلالي", "الأربطة", "التراكيب المساعدة", "أنواع المفاصل الزلالية", "الحركة والثبات", "التطبيق السريري", "المصطلحات", "الاختبار", "المراجع"]
+              : ["Introduction", "Objectives", "Joint Classification", "Synovial Joint", "Ligaments", "Accessory Structures", "Synovial Joint Types", "Movement and Stability", "Clinical Application", "Terminology", "Quiz", "References"]
+            ).map((item) => <li key={item}>{item}</li>)}
+          </ol>
+          <div style={{ borderTop: "1px solid var(--line)", paddingTop: 18, marginTop: 18 }}>
+            <h3>{ar ? "مفهوم أساسي" : "Key Concept"}</h3>
+            <p>
+              {ar
+                ? "ثبات المفصل ينتج عن تكامل شكل الأسطح المفصلية والمحفظة والأربطة والعضلات والتحكم العصبي العضلي."
+                : "Joint stability results from the combined contribution of articular shape, capsule, ligaments, muscles, and neuromuscular control."}
+            </p>
+          </div>
+        </aside>
+      </div>
+    </main>
+  );
+}
+
 if (topic === "topic-3") {
   const topics = ar
     ? [
