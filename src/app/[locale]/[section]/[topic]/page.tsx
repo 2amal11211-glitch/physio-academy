@@ -15,11 +15,17 @@ export default async function TopicPage({
   const { locale, section, topic } = await params;
 
 if (
-  section !== "anatomical-sciences" ||
-!["topic-1", "topic-2", "topic-3", "topic-4", "topic-5", "topic-6"].includes(topic)
+  !(
+    section === "anatomical-sciences" &&
+    ["topic-1", "topic-2", "topic-3", "topic-4", "topic-5", "topic-6"].includes(topic)
+  ) &&
+  !(
+    section === "human-physiology" &&
+    ["topic-1", "topic-2", "topic-3", "topic-4", "topic-5", "topic-6", "topic-7", "topic-8", "topic-9", "topic-10", "topic-11", "topic-12"].includes(topic)
+  )
 ) {
   notFound();
-}  
+}
   
   const ar = locale === "ar";
 
