@@ -71,7 +71,24 @@ export default async function SectionPage({
           <div className="section-grid">
             {groups.map((group, index) => (
               <div className="section-card" key={group}>
-                {slug === "anatomical-sciences" && index < 6 ? (
+           {(
+  slug === "anatomical-sciences" ||
+  slug === "human-physiology"
+) ? (
+  <Link href={`/${locale}/${slug}/topic-${index + 1}`}>
+    <h3>{group}</h3>
+    <p>
+      {slug === "anatomical-sciences"
+        ? anatomyDescriptions[index]
+        : ar
+          ? "دراسة أكاديمية تفصيلية لوظائف الجسم وآليات عمل أجهزته."
+          : "A detailed academic study of body functions and organ systems."}
+    </p>
+    <span className="card-bottom">
+      {ar ? "ابدأ الدرس ←" : "Start lesson →"}
+    </span>
+  </Link>
+) : (
                   <Link href={`/${locale}/${slug}/topic-${index + 1}`}>
                     <h3>{group}</h3>
                     <p>{anatomyDescriptions[index]}</p>
