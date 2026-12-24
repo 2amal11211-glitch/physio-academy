@@ -29,10 +29,38 @@ export const sections: Section[] = [
       ar: "فهم وظائف أجهزة الجسم وآليات عملها واستجابتها للنشاط البدني.",
       en: "Understand body systems, their functions, and responses to physical activity."
     },
-    groups: {
-      ar: ["فسيولوجيا الخلية", "فسيولوجيا العضلات", "الفسيولوجيا العصبية", "فسيولوجيا القلب والدورة الدموية", "فسيولوجيا التنفس", "فسيولوجيا التمارين"],
-      en: ["Cell Physiology", "Muscle Physiology", "Neurophysiology", "Cardiovascular Physiology", "Respiratory Physiology", "Exercise Physiology"]
-    }
+    
+groups: {
+  ar: [
+    "مقدمة في علم وظائف الأعضاء",
+    "فسيولوجيا الخلية والاتزان الداخلي",
+    "فسيولوجيا الجهاز العصبي",
+    "فسيولوجيا العضلات",
+    "فسيولوجيا الجهاز القلبي الوعائي",
+    "فسيولوجيا الجهاز التنفسي",
+    "فسيولوجيا الجهاز الهضمي",
+    "فسيولوجيا الجهاز الكلوي",
+    "فسيولوجيا الغدد الصماء",
+    "فسيولوجيا الجهاز المناعي",
+    "فسيولوجيا النشاط البدني",
+    "التكامل الوظيفي بين أجهزة الجسم"
+  ],
+  en: [
+    "Introduction to Human Physiology",
+    "Cell Physiology & Homeostasis",
+    "Nervous System Physiology",
+    "Muscle Physiology",
+    "Cardiovascular Physiology",
+    "Respiratory Physiology",
+    "Gastrointestinal Physiology",
+    "Renal Physiology",
+    "Endocrine Physiology",
+    "Immune System Physiology",
+    "Exercise Physiology",
+    "Integration of Body Systems"
+  ]
+}
+
   },
   {
     slug: "kinesiology-biomechanics",
