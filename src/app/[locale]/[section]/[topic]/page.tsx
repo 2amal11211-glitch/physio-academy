@@ -28,7 +28,205 @@ if (
 }
   
   const ar = locale === "ar";
+if (section === "human-physiology" && topic === "topic-1") {
+  const content = ar
+    ? [
+        {
+          title: "ما علم وظائف الأعضاء؟",
+          body: "علم وظائف الأعضاء هو العلم الذي يدرس وظائف أعضاء الجسم وأجهزته، والآليات الحيوية والكيميائية التي تحافظ على الحياة. يهتم بفهم كيفية عمل الخلايا والأنسجة والأعضاء بصورة منفردة ومتكاملة."
+        },
+        {
+          title: "مستويات التنظيم الوظيفي",
+          body: "يُنظّم الجسم في مستويات مترابطة تبدأ بالمستوى الكيميائي، ثم الخلوي، فالنسيجي، ثم الأعضاء، فالأجهزة، وصولًا إلى الكائن الحي. ويعتمد الأداء الطبيعي للجسم على تكامل هذه المستويات."
+        },
+        {
+          title: "الاتزان الداخلي",
+          body: "الاتزان الداخلي (Homeostasis) هو قدرة الجسم على المحافظة على بيئة داخلية مستقرة نسبيًا رغم التغيرات الداخلية والخارجية. يشمل ذلك تنظيم درجة الحرارة، وتركيز الجلوكوز، وضغط الدم، وتوازن السوائل والأيونات."
+        },
+        {
+          title: "آليات التغذية الراجعة",
+          body: "تُعد التغذية الراجعة السلبية الآلية الأكثر شيوعًا للمحافظة على الاتزان الداخلي؛ إذ تقلل الاستجابة من التغير الحاصل وتعيد المتغير نحو نطاقه الطبيعي. أما التغذية الراجعة الإيجابية فتُعزز التغير وتستمر حتى اكتمال حدث محدد، مثل انقباضات الولادة."
+        },
+        {
+          title: "أهمية علم وظائف الأعضاء في العلاج الطبيعي",
+          body: "يساعد فهم وظائف الأعضاء اختصاصي العلاج الطبيعي على تفسير استجابات الجسم للحركة والتمارين، وفهم التعب العضلي والتكيف القلبي التنفسي، وتحديد الاستجابات الطبيعية وغير الطبيعية أثناء التأهيل."
+        }
+      ]
+    : [
+        {
+          title: "What Is Human Physiology?",
+          body: "Human physiology is the study of the functions of the body's organs and systems, including the biological and chemical mechanisms that sustain life. It explains how cells, tissues, and organs work individually and together."
+        },
+        {
+          title: "Levels of Functional Organization",
+          body: "The body is organized into interconnected levels: chemical, cellular, tissue, organ, organ-system, and organism levels. Normal body function depends on the integration of all these levels."
+        },
+        {
+          title: "Homeostasis",
+          body: "Homeostasis is the body's ability to maintain a relatively stable internal environment despite internal and external changes. It involves regulating body temperature, blood glucose, blood pressure, fluid balance, and electrolyte concentrations."
+        },
+        {
+          title: "Feedback Mechanisms",
+          body: "Negative feedback is the most common mechanism for maintaining homeostasis. It counteracts a change and moves a variable toward its normal range. Positive feedback amplifies a change until a specific event is completed, such as uterine contractions during childbirth."
+        },
+        {
+          title: "Importance of Physiology in Physiotherapy",
+          body: "Understanding physiology helps physiotherapists interpret the body's responses to movement and exercise, understand muscle fatigue and cardiorespiratory adaptation, and distinguish normal from abnormal responses during rehabilitation."
+        }
+      ];
 
+  const objectives = ar
+    ? [
+        "تعريف علم وظائف الأعضاء وتحديد نطاق دراسته.",
+        "شرح مستويات التنظيم الوظيفي في جسم الإنسان.",
+        "توضيح مفهوم الاتزان الداخلي وأهميته.",
+        "التمييز بين التغذية الراجعة السلبية والإيجابية.",
+        "ربط المبادئ الفسيولوجية بالممارسة السريرية للعلاج الطبيعي."
+      ]
+    : [
+        "Define human physiology and describe its scope.",
+        "Explain the levels of functional organization in the human body.",
+        "Describe homeostasis and its importance.",
+        "Differentiate between negative and positive feedback.",
+        "Relate physiological principles to physiotherapy practice."
+      ];
+
+  const questions = ar
+    ? [
+        {
+          question: "ما المقصود بعلم وظائف الأعضاء؟",
+          options: [
+            "دراسة تركيب الجسم فقط",
+            "دراسة وظائف الجسم وآليات عمل أجهزته",
+            "دراسة الأمراض المعدية فقط",
+            "دراسة الأدوية وتأثيراتها فقط"
+          ],
+          answer: 1,
+          explanation: "يركز علم وظائف الأعضاء على كيفية عمل الخلايا والأنسجة والأعضاء والأجهزة."
+        },
+        {
+          question: "أي مما يلي يمثل مثالًا على الاتزان الداخلي؟",
+          options: [
+            "زيادة طول العظام",
+            "تنظيم درجة حرارة الجسم",
+            "تغير لون الشعر",
+            "نمو الأظافر"
+          ],
+          answer: 1,
+          explanation: "ينظم الجسم درجة حرارته ضمن نطاق مناسب رغم تغير الظروف المحيطة."
+        },
+        {
+          question: "ما نوع التغذية الراجعة الأكثر شيوعًا في تنظيم الجسم؟",
+          options: [
+            "التغذية الراجعة الإيجابية",
+            "التغذية الراجعة السلبية",
+            "التغذية العشوائية",
+            "لا توجد آليات تنظيم"
+          ],
+          answer: 1,
+          explanation: "تقاوم التغذية الراجعة السلبية التغير وتحافظ على استقرار البيئة الداخلية."
+        }
+      ]
+    : [
+        {
+          question: "What is human physiology?",
+          options: [
+            "The study of body structure only",
+            "The study of body functions and mechanisms",
+            "The study of infectious diseases only",
+            "The study of drugs only"
+          ],
+          answer: 1,
+          explanation: "Physiology focuses on how cells, tissues, organs, and systems function."
+        },
+        {
+          question: "Which is an example of homeostasis?",
+          options: [
+            "Increase in bone length",
+            "Regulation of body temperature",
+            "Change in hair color",
+            "Growth of nails"
+          ],
+          answer: 1,
+          explanation: "The body regulates its temperature within a suitable range despite environmental changes."
+        },
+        {
+          question: "Which feedback mechanism is most common in body regulation?",
+          options: [
+            "Positive feedback",
+            "Negative feedback",
+            "Random feedback",
+            "No regulatory mechanism"
+          ],
+          answer: 1,
+          explanation: "Negative feedback counteracts changes and helps maintain internal stability."
+        }
+      ];
+
+  return (
+    <main className="mx-auto max-w-5xl space-y-8 px-4 py-10" dir={ar ? "rtl" : "ltr"}>
+      <div className="space-y-3">
+        <p className="text-sm font-semibold text-blue-600">
+          {ar ? "علم وظائف الأعضاء" : "Human Physiology"}
+        </p>
+        <h1 className="text-3xl font-bold">
+          {ar ? "مقدمة في علم وظائف الأعضاء" : "Introduction to Human Physiology"}
+        </h1>
+        <p className="text-gray-500">
+          {ar
+            ? "مدخل إلى وظائف الجسم وآليات المحافظة على الحياة والاتزان الداخلي."
+            : "An introduction to body functions, life-sustaining mechanisms, and homeostasis."}
+        </p>
+      </div>
+
+      <section className="rounded-2xl border p-6 space-y-4">
+        <h2 className="text-xl font-bold">
+          {ar ? "أهداف التعلم" : "Learning Objectives"}
+        </h2>
+        <ul className="list-disc space-y-2 pr-5">
+          {objectives.map((item, index) => (
+            <li key={index}>{item}</li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="space-y-5">
+        {content.map((item, index) => (
+          <article key={index} className="rounded-2xl border p-6 space-y-3">
+            <h2 className="text-xl font-bold">{item.title}</h2>
+            <p className="leading-8 text-gray-700">{item.body}</p>
+          </article>
+        ))}
+      </section>
+
+      <section className="rounded-2xl border p-6 space-y-5">
+        <h2 className="text-xl font-bold">
+          {ar ? "اختبر فهمك" : "Test Your Understanding"}
+        </h2>
+        {questions.map((q, index) => (
+          <div key={index} className="space-y-3">
+            <p className="font-semibold">{index + 1}. {q.question}</p>
+            <ol className="list-[upper-alpha] space-y-2 pr-6">
+              {q.options.map((option, optionIndex) => (
+                <li key={optionIndex}>{option}</li>
+              ))}
+            </ol>
+            <details className="rounded-lg bg-gray-50 p-3">
+              <summary className="cursor-pointer font-semibold">
+                {ar ? "إظهار الإجابة والتفسير" : "Show answer and explanation"}
+              </summary>
+              <p className="mt-2">
+                {ar ? "الإجابة الصحيحة: " : "Correct answer: "}
+                {q.options[q.answer]}
+              </p>
+              <p className="mt-1 text-gray-600">{q.explanation}</p>
+            </details>
+          </div>
+        ))}
+      </section>
+    </main>
+  );
+}
 if (topic === "topic-4") {
   const topics = ar
     ? [
