@@ -298,6 +298,299 @@ if (topic === "topic-4") {
   );
 }
 
+if (topic === "topic-5") {
+  const topics = ar
+    ? [
+        ["التنظيم العام للجهاز التنفسي", "يتكون الجهاز التنفسي من أجزاء علوية وأخرى سفلية. تشمل الأجزاء العلوية الأنف والتجويف الأنفي والجيوب جانب الأنفية والبلعوم، بينما تشمل الأجزاء السفلية الحنجرة والقصبة الهوائية والشعب الهوائية والقصيبات والرئتين. وتعمل هذه التراكيب بصورة متكاملة لتوصيل الهواء إلى مناطق التبادل الغازي."],
+        ["التجويف الأنفي والجيوب جانب الأنفية", "يمثل التجويف الأنفي المدخل الطبيعي للهواء، ويساهم الغشاء المخاطي والأهداب والشعيرات في ترطيبه وتدفئته وتنقيته. وتتصل به الجيوب جانب الأنفية، وهي تجاويف هوائية داخل عظام الجمجمة، وتساهم في تخفيف وزن الجمجمة ورنين الصوت."],
+        ["البلعوم والحنجرة", "البلعوم ممر عضلي مشترك للهواء والطعام، وينقسم إلى البلعوم الأنفي والفموي والحنجري. تقع الحنجرة بين البلعوم والقصبة الهوائية، وتحتوي على الأحبال الصوتية، كما يساهم لسان المزمار في حماية مدخل المجرى التنفسي أثناء البلع."],
+        ["القصبة الهوائية والشعب الهوائية", "تمتد القصبة الهوائية من الحنجرة إلى مستوى الانقسام إلى الشعبة الهوائية الرئيسية اليمنى واليسرى. تدعمها حلقات غضروفية غير مكتملة على شكل حرف C، وتبطنها ظهارة تنفسية مهدبة. تتفرع الشعب إلى شعب فصية ثم قطعية، ثم إلى قصيبات أصغر."],
+        ["الرئتان والفصوص الرئوية", "تقع الرئتان داخل التجويف الصدري على جانبي المنصف. تتكون الرئة اليمنى من ثلاثة فصوص: علوي وأوسط وسفلي، بينما تتكون الرئة اليسرى من فصين: علوي وسفلي، وتتميز بوجود الثلمة القلبية لاستيعاب موضع القلب. تفصل الشقوق بين الفصوص الرئوية."],
+        ["غشاء الجنب والتجويف الجنبي", "يحيط بكل رئة غشاء مصلي يسمى غشاء الجنب، ويتكون من طبقة حشوية تلتصق بسطح الرئة وطبقة جدارية تبطن جدار الصدر والحجاب الحاجز والمنصف. يحتوي التجويف الجنبي بين الطبقتين على كمية قليلة من السائل الذي يقلل الاحتكاك ويساعد على اقتران حركة الرئة بحركة جدار الصدر."],
+        ["القصيبات والحويصلات الهوائية", "تتفرع القصيبات إلى قصيبات نهائية ثم قصيبات تنفسية وقنوات حويصلية تنتهي بالأكياس والحويصلات الهوائية. تمثل الحويصلات الموقع الأساسي للتبادل الغازي، وتحيط بها شبكة كثيفة من الشعيرات الدموية. تتكون الحاجزات الهوائية الدموية من طبقات رقيقة تسمح بانتشار الأكسجين وثاني أكسيد الكربون."],
+        ["عضلات التنفس", "يُعد الحجاب الحاجز العضلة الرئيسية للشهيق، إذ ينقبض ويتحرك إلى الأسفل فيزداد الحجم الرأسي للتجويف الصدري. تساهم العضلات الوربية الخارجية في رفع الأضلاع وتوسيع القفص الصدري. وفي التنفس القسري قد تشارك العضلات المساعدة للشهيق، بينما تساهم العضلات الوربية الداخلية وعضلات جدار البطن في الزفير القسري."],
+        ["الأهمية في العلاج الطبيعي", "يساعد فهم تشريح الجهاز التنفسي أخصائي العلاج الطبيعي على فهم ميكانيكا التنفس وحركة القفص الصدري، وتقييم نمط التنفس واستخدام العضلات المساعدة، وفهم المبادئ التشريحية لتقنيات تنظيف مجرى الهواء والتأهيل الرئوي. كما يدعم الربط بين البنية التشريحية والقدرة على أداء الأنشطة الوظيفية."]
+      ]
+    : [
+        ["General Organization of the Respiratory System", "The respiratory system consists of upper and lower respiratory structures. The upper tract includes the nose, nasal cavity, paranasal sinuses, and pharynx. The lower tract includes the larynx, trachea, bronchi, bronchioles, and lungs. These structures work together to conduct air to the sites of gas exchange."],
+        ["Nasal Cavity and Paranasal Sinuses", "The nasal cavity is the natural entry route for inspired air. Its mucosa, cilia, and hairs contribute to warming, humidifying, and filtering the air. The paranasal sinuses are air-filled spaces within the skull bones and contribute to reducing skull weight and voice resonance."],
+        ["Pharynx and Larynx", "The pharynx is a muscular passage shared by the respiratory and digestive systems. It is divided into the nasopharynx, oropharynx, and laryngopharynx. The larynx lies between the pharynx and trachea, contains the vocal folds, and helps protect the airway during swallowing through the action of the epiglottis."],
+        ["Trachea and Bronchial Tree", "The trachea extends from the larynx and divides into the right and left main bronchi. It is supported by incomplete C-shaped cartilage rings and lined by ciliated respiratory epithelium. The main bronchi divide into lobar and segmental bronchi, followed by progressively smaller bronchioles."],
+        ["Lungs and Pulmonary Lobes", "The lungs lie within the thoracic cavity on either side of the mediastinum. The right lung has three lobes: superior, middle, and inferior. The left lung has two lobes: superior and inferior, and contains a cardiac notch to accommodate the heart. Fissures separate the pulmonary lobes."],
+        ["Pleura and Pleural Cavity", "Each lung is surrounded by a serous membrane called the pleura. The visceral pleura covers the lung surface, while the parietal pleura lines the thoracic wall, diaphragm, and mediastinum. A small amount of fluid within the pleural cavity reduces friction and helps couple lung movement to the thoracic wall."],
+        ["Bronchioles and Alveoli", "Bronchioles branch into terminal bronchioles, respiratory bronchioles, alveolar ducts, and alveolar sacs. Alveoli are the primary sites of gas exchange and are surrounded by dense capillary networks. The thin air-blood barrier permits diffusion of oxygen and carbon dioxide."],
+        ["Respiratory Muscles", "The diaphragm is the primary muscle of inspiration. When it contracts, it descends and increases the vertical dimension of the thoracic cavity. The external intercostal muscles elevate the ribs and expand the thorax. Accessory inspiratory muscles may assist during increased respiratory demand, while the internal intercostals and abdominal muscles contribute to forced expiration."],
+        ["Relevance to Physiotherapy", "Understanding respiratory anatomy helps physiotherapists interpret breathing mechanics and thoracic movement, assess breathing patterns and accessory muscle use, and understand the anatomical principles underlying airway clearance techniques and pulmonary rehabilitation. It also links structural anatomy to functional activity."]
+      ];
+
+  const terms = ar
+    ? [
+        ["القصبة الهوائية", "Trachea", "أنبوب هوائي يصل الحنجرة بالشعب الهوائية الرئيسية."],
+        ["الشعبة الهوائية", "Bronchus", "فرع من القصبة الهوائية ينقل الهواء إلى الرئتين."],
+        ["القصيبة الهوائية", "Bronchiole", "مجرى هوائي صغير يتفرع من الشعب الهوائية."],
+        ["الحويصلة الهوائية", "Alveolus", "كيس هوائي مجهري يحدث فيه التبادل الغازي."],
+        ["غشاء الجنب", "Pleura", "غشاء مصلي يحيط بالرئة ويبطن أجزاء من التجويف الصدري."],
+        ["الحجاب الحاجز", "Diaphragm", "العضلة الرئيسية المسؤولة عن الشهيق."],
+        ["المنصف", "Mediastinum", "الحيز المركزي في الصدر بين التجويفين الرئويين."],
+        ["الحاجز الهوائي الدموي", "Blood-Air Barrier", "حاجز رقيق يسمح بتبادل الغازات بين الحويصلات والشعيرات."]
+      ]
+    : [
+        ["Trachea", "القصبة الهوائية", "An airway connecting the larynx to the main bronchi."],
+        ["Bronchus", "الشعبة الهوائية", "A branch of the trachea conducting air into the lungs."],
+        ["Bronchiole", "القصيبة الهوائية", "A small airway branching from the bronchi."],
+        ["Alveolus", "الحويصلة الهوائية", "A microscopic air sac where gas exchange occurs."],
+        ["Pleura", "غشاء الجنب", "A serous membrane surrounding the lungs and lining parts of the thorax."],
+        ["Diaphragm", "الحجاب الحاجز", "The primary muscle of inspiration."],
+        ["Mediastinum", "المنصف", "The central compartment between the two pleural cavities."],
+        ["Blood-Air Barrier", "الحاجز الهوائي الدموي", "A thin barrier allowing gas exchange between alveoli and capillaries."]
+      ];
+
+  const questions = ar
+    ? [
+        { q: "كم عدد فصوص الرئة اليمنى؟", options: ["فص واحد", "فصان", "ثلاثة فصوص", "أربعة فصوص"], answer: 2, why: "تتكون الرئة اليمنى من ثلاثة فصوص: علوي وأوسط وسفلي." },
+        { q: "ما الموقع الأساسي للتبادل الغازي؟", options: ["القصبة الهوائية", "الحنجرة", "الحويصلات الهوائية", "البلعوم"], answer: 2, why: "تسمح جدران الحويصلات الرقيقة بانتشار الغازات مع الشعيرات الدموية المحيطة." },
+        { q: "ما العضلة الرئيسية للشهيق؟", options: ["العضلة المستقيمة البطنية", "الحجاب الحاجز", "العضلة الوربية الداخلية", "العضلة شبه المنحرفة"], answer: 1, why: "ينقبض الحجاب الحاجز ويهبط أثناء الشهيق، مما يزيد حجم التجويف الصدري." },
+        { q: "أي طبقة من غشاء الجنب تلتصق مباشرة بسطح الرئة؟", options: ["الجدارية", "الحشوية", "الليفية", "المخاطية"], answer: 1, why: "تغطي الطبقة الحشوية سطح الرئة مباشرة." },
+        { q: "كم عدد فصوص الرئة اليسرى؟", options: ["فص واحد", "فصان", "ثلاثة فصوص", "أربعة فصوص"], answer: 1, why: "تتكون الرئة اليسرى من فصين، علوي وسفلي، مع وجود الثلمة القلبية."]
+      ]
+    : [
+        { q: "How many lobes does the right lung have?", options: ["One", "Two", "Three", "Four"], answer: 2, why: "The right lung has superior, middle, and inferior lobes." },
+        { q: "What is the primary site of gas exchange?", options: ["Trachea", "Larynx", "Alveoli", "Pharynx"], answer: 2, why: "Thin alveolar walls allow gases to diffuse across the surrounding capillary network." },
+        { q: "What is the primary muscle of inspiration?", options: ["Rectus abdominis", "Diaphragm", "Internal intercostal", "Trapezius"], answer: 1, why: "The diaphragm contracts and descends during inspiration, increasing thoracic volume." },
+        { q: "Which pleural layer directly covers the lung surface?", options: ["Parietal", "Visceral", "Fibrous", "Mucosal"], answer: 1, why: "The visceral pleura directly covers the lung surface." },
+        { q: "How many lobes does the left lung have?", options: ["One", "Two", "Three", "Four"], answer: 1, why: "The left lung has superior and inferior lobes and a cardiac notch."]
+      ];
+
+  return (
+    <main dir={ar ? "rtl" : "ltr"}>
+      <section className="page-hero">
+        <div className="container">
+          <div className="breadcrumb">
+            <Link href={`/${locale}`}>PHYSIO ACADEMY</Link>
+            {" / "}
+            <Link href={`/${locale}/anatomical-sciences`}>
+              {ar ? "العلوم التشريحية" : "ANATOMICAL SCIENCES"}
+            </Link>
+            {" / "}
+            {ar ? "تشريح الجهاز التنفسي" : "RESPIRATORY ANATOMY"}
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 25 }}>
+            {ar ? "الدرس الخامس · تشريح الجهاز التنفسي" : "LESSON 05 · RESPIRATORY ANATOMY"}
+          </div>
+
+          <h1>
+            {ar
+              ? "تشريح الجهاز التنفسي: الممرات الهوائية والرئتان وعضلات التنفس"
+              : "Respiratory Anatomy: Airways, Lungs and Respiratory Muscles"}
+          </h1>
+
+          <p>
+            {ar
+              ? "دراسة البنية التشريحية للجهاز التنفسي، من التجويف الأنفي والبلعوم والحنجرة إلى القصبة الهوائية والشعب والرئتين والحويصلات الهوائية، مع فهم غشاء الجنب وعضلات التنفس والتطبيقات الأساسية في العلاج الطبيعي."
+              : "A comprehensive study of respiratory structures, from the nasal cavity and pharynx to the tracheobronchial tree, lungs, and alveoli, including pleural anatomy, respiratory muscles, and foundational applications to physiotherapy."}
+          </p>
+
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 18, marginTop: 25, fontSize: 12 }}>
+            <span>{ar ? "المستوى: جامعي" : "Level: Undergraduate"}</span>
+            <span>{ar ? "المجال: العلوم التشريحية" : "Field: Anatomical Sciences"}</span>
+            <span>{ar ? "اللغة: عربي / English" : "Language: English / Arabic"}</span>
+          </div>
+        </div>
+      </section>
+
+      <div className="container content-layout">
+        <article className="content-main">
+          <div className="section-kicker">01 · {ar ? "مقدمة" : "INTRODUCTION"}</div>
+          <h2>{ar ? "ما تشريح الجهاز التنفسي؟" : "What Is Respiratory Anatomy?"}</h2>
+          <p>
+            {ar
+              ? "يدرس تشريح الجهاز التنفسي التراكيب المسؤولة عن مرور الهواء من البيئة الخارجية إلى الرئتين، والعلاقات التشريحية بين الممرات الهوائية والرئتين والقفص الصدري وعضلات التنفس. ويشكل فهم هذه البنية أساسًا لدراسة التهوية الرئوية والتبادل الغازي ووظائف الجهاز التنفسي."
+              : "Respiratory anatomy examines the structures responsible for moving air from the external environment into the lungs and the anatomical relationships among the airways, lungs, thoracic cage, and respiratory muscles. It provides the structural foundation for understanding pulmonary ventilation and gas exchange."}
+          </p>
+
+          <figure style={{ margin: "25px 0", padding: 18, background: "#f4efe4", border: "1px solid var(--line)" }}>
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Respiratory_system_complete_ar.svg"
+              alt={ar ? "رسم تشريحي للجهاز التنفسي البشري" : "Anatomical illustration of the human respiratory system"}
+              style={{ width: "100%", maxHeight: 560, objectFit: "contain" }}
+              loading="lazy"
+            />
+            <figcaption style={{ fontSize: 12, lineHeight: 1.8, color: "var(--muted)" }}>
+              {ar
+                ? "رسم تشريحي للجهاز التنفسي يوضح الممرات الهوائية والرئتين وعضلات التنفس. المصدر: Wikimedia Commons، ملكية عامة."
+                : "Anatomical illustration of the respiratory tract, lungs, and respiratory muscles. Source: Wikimedia Commons, public domain."}
+              {" "}
+              <a href="https://commons.wikimedia.org/wiki/File:Respiratory_system_complete_ar.svg" target="_blank" rel="noreferrer">
+                Wikimedia Commons
+              </a>
+            </figcaption>
+          </figure>
+
+          <div className="section-kicker">02 · {ar ? "الأهداف التعليمية" : "LEARNING OBJECTIVES"}</div>
+          <h2>{ar ? "بنهاية الدرس ستكون قادرًا على:" : "By the end of this lesson, you should be able to:"}</h2>
+          <ul>
+            {(ar
+              ? [
+                  "تمييز الأجزاء العلوية والسفلية للجهاز التنفسي.",
+                  "وصف تشريح البلعوم والحنجرة والقصبة الهوائية.",
+                  "تحديد الشعب الهوائية وتفرعاتها.",
+                  "مقارنة الفصوص الرئوية اليمنى واليسرى.",
+                  "شرح تركيب غشاء الجنب والحويصلات الهوائية.",
+                  "تحديد العضلات الرئيسية والمساعدة للتنفس.",
+                  "ربط التشريح التنفسي بالتقييم والتأهيل في العلاج الطبيعي."
+                ]
+              : [
+                  "Differentiate the upper and lower respiratory tracts.",
+                  "Describe the anatomy of the pharynx, larynx, and trachea.",
+                  "Identify the bronchi and their branches.",
+                  "Compare the right and left pulmonary lobes.",
+                  "Explain pleural and alveolar anatomy.",
+                  "Identify the primary and accessory respiratory muscles.",
+                  "Relate respiratory anatomy to physiotherapy assessment and rehabilitation."
+                ]).map((item) => <li key={item}>{item}</li>)}
+          </ul>
+
+          <div className="section-kicker">03 · {ar ? "المحتوى العلمي" : "CORE ANATOMY"}</div>
+          <h2>{ar ? "التراكيب التشريحية للجهاز التنفسي" : "Anatomical Structures of the Respiratory System"}</h2>
+          <div style={{ display: "grid", gap: 16 }}>
+            {topics.map(([title, text], i) => (
+              <section key={title} style={{ padding: 18, border: "1px solid var(--line)", background: i % 2 === 0 ? "#fbf8f1" : "#fff" }}>
+                <h3 style={{ color: "var(--navy)", marginTop: 0 }}>
+                  {String(i + 1).padStart(2, "0")}. {title}
+                </h3>
+                <p>{text}</p>
+              </section>
+            ))}
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>04 · {ar ? "مسار الهواء" : "AIRFLOW PATHWAY"}</div>
+          <h2>{ar ? "تتبّع مسار الهواء إلى الحويصلات الهوائية" : "Trace the Airflow Pathway to the Alveoli"}</h2>
+          <ol>
+            {(ar
+              ? [
+                  "الأنف أو التجويف الفموي.",
+                  "التجويف الأنفي أو الفموي.",
+                  "البلعوم.",
+                  "الحنجرة.",
+                  "القصبة الهوائية.",
+                  "الشعب الهوائية الرئيسية.",
+                  "الشعب الفصية والقطعية.",
+                  "القصيبات الهوائية.",
+                  "القصيبات التنفسية والقنوات الحويصلية.",
+                  "الأكياس والحويصلات الهوائية."
+                ]
+              : [
+                  "Nose or oral cavity.",
+                  "Nasal or oral passage.",
+                  "Pharynx.",
+                  "Larynx.",
+                  "Trachea.",
+                  "Main bronchi.",
+                  "Lobar and segmental bronchi.",
+                  "Bronchioles.",
+                  "Respiratory bronchioles and alveolar ducts.",
+                  "Alveolar sacs and alveoli."
+                ]).map((item) => <li key={item}>{item}</li>)}
+          </ol>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>05 · {ar ? "المصطلحات" : "TERMINOLOGY"}</div>
+          <h2>{ar ? "مصطلحات تشريحية أساسية" : "Key Anatomical Terminology"}</h2>
+          <div style={{ overflowX: "auto" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 520 }}>
+              <thead>
+                <tr style={{ background: "var(--navy)", color: "#fff" }}>
+                  <th style={{ padding: 12 }}>{ar ? "العربية" : "Arabic"}</th>
+                  <th style={{ padding: 12 }}>English</th>
+                  <th style={{ padding: 12 }}>{ar ? "التعريف" : "Definition"}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {terms.map((term, i) => (
+                  <tr key={term[1]} style={{ background: i % 2 ? "#fbf8f1" : "#fff", borderBottom: "1px solid var(--line)" }}>
+                    {term.map((cell) => <td key={cell} style={{ padding: 12 }}>{cell}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>06 · {ar ? "التطبيق السريري" : "CLINICAL RELEVANCE"}</div>
+          <h2>{ar ? "أهمية التشريح التنفسي في العلاج الطبيعي" : "Respiratory Anatomy in Physiotherapy"}</h2>
+          <p>
+            {ar
+              ? "يعتمد التقييم التنفسي في العلاج الطبيعي على فهم حركة القفص الصدري والحجاب الحاجز، وملاحظة نمط التنفس وتناسق حركة جانبي الصدر واستخدام العضلات المساعدة. كما ترتبط المعرفة التشريحية بتطبيق تقنيات التنفس، والتوسيع الصدري، وتنظيف مجرى الهواء، وبرامج التأهيل الرئوي. ويجب اختيار التدخلات وفق التقييم السريري واحتياجات المريض."
+              : "Respiratory physiotherapy assessment relies on understanding thoracic and diaphragmatic movement, observing breathing patterns, assessing chest expansion, and identifying accessory muscle use. Anatomical knowledge also supports breathing techniques, thoracic expansion, airway clearance, and pulmonary rehabilitation. Interventions should be selected according to clinical assessment and individual patient needs."}
+          </p>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>07 · {ar ? "اختبر فهمك" : "KNOWLEDGE CHECK"}</div>
+          <h2>{ar ? "اختبار قصير" : "Short Quiz"}</h2>
+          <div style={{ display: "grid", gap: 14 }}>
+            {questions.map((question, i) => (
+              <details key={question.q} style={{ padding: 16, border: "1px solid var(--line)", background: "#fff" }}>
+                <summary style={{ cursor: "pointer", fontWeight: 600 }}>
+                  {i + 1}. {question.q}
+                </summary>
+                <ol type="A" style={{ marginTop: 12 }}>
+                  {question.options.map((option) => <li key={option}>{option}</li>)}
+                </ol>
+                <p style={{ color: "var(--navy)", fontWeight: 600 }}>
+                  {ar ? "الإجابة الصحيحة: " : "Correct answer: "}
+                  {question.options[question.answer]}
+                </p>
+                <p>{question.why}</p>
+              </details>
+            ))}
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>08 · {ar ? "المراجع" : "REFERENCES"}</div>
+          <h2>{ar ? "مصادر للتوسع والمراجعة" : "Further Reading"}</h2>
+          <ul>
+            <li>OpenStax. Anatomy and Physiology 2e. Chapter 22: The Respiratory System.</li>
+            <li>Drake, R. L., Vogl, A. W., & Mitchell, A. W. M. Gray's Anatomy for Students.</li>
+            <li>Standring, S. Gray's Anatomy: The Anatomical Basis of Clinical Practice.</li>
+            <li>Moore, K. L., Dalley, A. F., & Agur, A. M. R. Clinically Oriented Anatomy.</li>
+          </ul>
+
+          <p style={{ fontSize: 12, color: "var(--muted)", borderTop: "1px solid var(--line)", paddingTop: 18 }}>
+            {ar
+              ? "ملاحظة أكاديمية: المحتوى تعليمي ويحتاج إلى مراجعة أكاديمية قبل اعتماده رسميًا، ولا يُعد بديلًا عن التقييم الطبي أو السريري."
+              : "Academic note: This educational content requires academic review before formal adoption and is not a substitute for medical or clinical assessment."}
+          </p>
+
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 12, marginTop: 25 }}>
+            <Link href={`/${locale}/anatomical-sciences/topic-4`} className="button-primary">
+              {ar ? "الدرس السابق: تشريح القلب والأوعية" : "Previous Lesson: Cardiovascular Anatomy"}
+            </Link>
+            <Link href={`/${locale}/anatomical-sciences`} className="button-primary">
+              {ar ? "العودة إلى العلوم التشريحية" : "Back to Anatomical Sciences"}
+            </Link>
+          </div>
+        </article>
+
+        <aside className="content-aside">
+          <h3>{ar ? "محاور الدرس" : "Lesson Contents"}</h3>
+          <ol style={{ paddingInlineStart: 20, lineHeight: 2.2, fontSize: 12 }}>
+            {(ar
+              ? ["مقدمة", "الأهداف التعليمية", "التنظيم العام", "التجويف الأنفي", "البلعوم والحنجرة", "القصبة والشعب", "الرئتان والفصوص", "غشاء الجنب", "القصيبات والحويصلات", "عضلات التنفس", "الأهمية السريرية", "المصطلحات", "الاختبار", "المراجع"]
+              : ["Introduction", "Learning Objectives", "General Organization", "Nasal Cavity", "Pharynx and Larynx", "Trachea and Bronchi", "Lungs and Lobes", "Pleura", "Bronchioles and Alveoli", "Respiratory Muscles", "Clinical Relevance", "Terminology", "Quiz", "References"]
+            ).map((item) => <li key={item}>{item}</li>)}
+          </ol>
+
+          <div style={{ borderTop: "1px solid var(--line)", paddingTop: 18, marginTop: 18 }}>
+            <h3>{ar ? "مفهوم أساسي" : "Key Concept"}</h3>
+            <p>
+              {ar
+                ? "تحدث عملية التبادل الغازي في الحويصلات الهوائية، بينما تعمل الممرات الهوائية على توصيل الهواء إليها."
+                : "Gas exchange occurs in the alveoli, while the conducting airways transport air to them."}
+            </p>
+          </div>
+        </aside>
+      </div>
+    </main>
+  );
+}
+
 if (topic === "topic-3") {
   const topics = ar
     ? [
