@@ -1,5 +1,6 @@
 
 
+
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { sections } from "@/lib/sections";
@@ -24,6 +25,20 @@ export default async function SectionPage({
   const title = section.title[ar ? "ar" : "en"];
   const description = section.description[ar ? "ar" : "en"];
   const groups = section.groups[ar ? "ar" : "en"];
+
+  const anatomyDescriptions = ar
+    ? [
+        "مقدمة في علم التشريح والمصطلحات التشريحية.",
+        "دراسة العظام والمفاصل والعضلات والتنظيم الحركي.",
+        "دراسة الدماغ والحبل الشوكي والأعصاب والمسارات العصبية.",
+        "دراسة القلب وحجراته وصماماته والأوعية والدورة الدموية.",
+      ]
+    : [
+        "Introduction to anatomy and anatomical terminology.",
+        "Study of bones, joints, muscles, and movement.",
+        "Study of the brain, spinal cord, nerves, and neural pathways.",
+        "Study of the heart, chambers, valves, vessels, and circulation.",
+      ];
 
   return (
     <main>
@@ -56,18 +71,10 @@ export default async function SectionPage({
           <div className="section-grid">
             {groups.map((group, index) => (
               <div className="section-card" key={group}>
-                {slug === "anatomical-sciences" && index < 3 ? (
+                {slug === "anatomical-sciences" && index < 4 ? (
                   <Link href={`/${locale}/${slug}/topic-${index + 1}`}>
                     <h3>{group}</h3>
-                    <p>
-                      {ar
-                        ? index === 0
-                          ? "مقدمة في علم التشريح والمصطلحات التشريحية."
-                          : "دراسة العظام والمفاصل والعضلات والتنظيم الحركي."
-                        : index === 0
-                          ? "Introduction to anatomy and anatomical terminology."
-                          : "Study of bones, joints, muscles, and movement."}
-                    </p>
+                    <p>{anatomyDescriptions[index]}</p>
                     <span className="card-bottom">
                       {ar ? "ابدأ الدرس ←" : "Start lesson →"}
                     </span>
