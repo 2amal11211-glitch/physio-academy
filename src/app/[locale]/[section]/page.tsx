@@ -32,13 +32,13 @@ export default async function SectionPage({
         "دراسة العظام والمفاصل والعضلات والتنظيم الحركي.",
         "دراسة الدماغ والحبل الشوكي والأعصاب والمسارات العصبية.",
         "دراسة القلب وحجراته وصماماته والأوعية والدورة الدموية.",
-      ]
+     "دراسة المفاصل والأربطة وتركيبها وثباتها وحركتها.", ]
     : [
         "Introduction to anatomy and anatomical terminology.",
         "Study of bones, joints, muscles, and movement.",
         "Study of the brain, spinal cord, nerves, and neural pathways.",
         "Study of the heart, chambers, valves, vessels, and circulation.",
-      ];
+   "Joint and ligament structure, stability, and movement.",   ];
 
   return (
     <main>
@@ -71,7 +71,7 @@ export default async function SectionPage({
           <div className="section-grid">
             {groups.map((group, index) => (
               <div className="section-card" key={group}>
-                {slug === "anatomical-sciences" && index < 5 ? (
+                {slug === "anatomical-sciences" && index < 6 ? (
                   <Link href={`/${locale}/${slug}/topic-${index + 1}`}>
                     <h3>{group}</h3>
                     <p>{anatomyDescriptions[index]}</p>
