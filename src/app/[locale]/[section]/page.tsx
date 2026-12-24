@@ -72,9 +72,7 @@ export default async function SectionPage({
             {groups.map((group, index) => (
               <div className="section-card" key={group}>
            {(
-  slug === "anatomical-sciences" ||
-  slug === "human-physiology"
-) ? (
+  {(slug === "anatomical-sciences" || slug === "human-physiology") ? (
   <Link href={`/${locale}/${slug}/topic-${index + 1}`}>
     <h3>{group}</h3>
     <p>
