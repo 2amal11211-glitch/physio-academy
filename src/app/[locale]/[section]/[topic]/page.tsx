@@ -16,12 +16,287 @@ export default async function TopicPage({
 
 if (
   section !== "anatomical-sciences" ||
-  !["topic-1", "topic-2", "topic-3"].includes(topic)
+!["topic-1", "topic-2", "topic-3", "topic-4"].includes(topic)
 ) {
   notFound();
 }  
   
   const ar = locale === "ar";
+
+if (topic === "topic-4") {
+  const topics = ar
+    ? [
+        ["الموقع والتجويف القلبي", "يقع القلب داخل المنصف الأوسط في التجويف الصدري، بين الرئتين، خلف عظم القص وأمام العمود الفقري. يحيط به غشاء التامور، ويتكون جداره من النِّخاب وعضلة القلب والشغاف."],
+        ["حجرات القلب", "يتكون القلب من أربع حجرات: الأذين الأيمن والأذين الأيسر والبطين الأيمن والبطين الأيسر. يستقبل الأذينان الدم، بينما تضخ البطينات الدم إلى الدورة الرئوية والجهازية. يفصل الحاجز بين الجانب الأيمن والأيسر."],
+        ["صمامات القلب", "تشمل الصمامات الأذينية البطينية: ثلاثي الشرفات بين الأذين الأيمن والبطين الأيمن، والتاجي بين الأذين الأيسر والبطين الأيسر. وتشمل الصمامات الهلالية: الرئوي والأبهري. تضمن الصمامات تدفق الدم باتجاه واحد."],
+        ["الأوعية الدموية الكبرى", "يدخل الدم إلى الأذين الأيمن عبر الوريدين الأجوفين العلوي والسفلي، ويخرج من البطين الأيمن عبر الجذع الرئوي. تعيد الأوردة الرئوية الدم إلى الأذين الأيسر، ويضخه البطين الأيسر إلى الأبهر."],
+        ["الدورة الدموية", "تنقل الدورة الرئوية الدم من البطين الأيمن إلى الرئتين لتبادل الغازات، ثم تعيده إلى الأذين الأيسر. أما الدورة الجهازية فتنقل الدم من البطين الأيسر عبر الأبهر إلى أنسجة الجسم، ثم تعيده الأوردة إلى الأذين الأيمن."],
+        ["التروية الدموية للقلب", "تغذي الشرايين التاجية عضلة القلب. ينشأ الشريان التاجي الأيمن والأيسر من بداية الأبهر الصاعد. ويتفرع الأيسر غالبًا إلى الشريان الأمامي النازل والشريان المنعطف. ويُصرّف معظم الدم الوريدي القلبي عبر الجيب التاجي إلى الأذين الأيمن."],
+        ["الجهاز الناقل للقلب", "يتكون نظام التوصيل من العقدة الجيبية الأذينية، والعقدة الأذينية البطينية، وحزمة هِس، وفرعي الحزمة الأيمن والأيسر، وألياف بوركنجي. ينسق هذا النظام النشاط الكهربائي الذي يسبق انقباض عضلة القلب."],
+        ["الأهمية في العلاج الطبيعي", "يساعد فهم التشريح القلبي الوعائي على تفسير استجابة النبض وضغط الدم والنتاج القلبي للجهد البدني. كما يدعم فهم التأهيل القلبي ومراقبة الاستجابة للتمرين، مع مراعاة الحالة الطبية والتقييم السريري."]
+      ]
+    : [
+        ["Location and Pericardium", "The heart lies in the middle mediastinum within the thoracic cavity, between the lungs, posterior to the sternum and anterior to the vertebral column. It is enclosed by the pericardium. Its wall consists of the epicardium, myocardium, and endocardium."],
+        ["Heart Chambers", "The heart has four chambers: right atrium, left atrium, right ventricle, and left ventricle. The atria receive blood, while the ventricles propel it into the pulmonary and systemic circuits. The septum separates the right and left sides."],
+        ["Heart Valves", "The atrioventricular valves are the tricuspid valve and mitral valve. The semilunar valves are the pulmonary and aortic valves. Together, they maintain unidirectional blood flow."],
+        ["Major Blood Vessels", "The superior and inferior venae cavae return blood to the right atrium. The right ventricle ejects blood into the pulmonary trunk. Pulmonary veins return blood to the left atrium, and the left ventricle ejects blood into the aorta."],
+        ["Pulmonary and Systemic Circulation", "The pulmonary circuit carries blood from the right ventricle to the lungs for gas exchange and returns it to the left atrium. The systemic circuit carries blood from the left ventricle through the aorta to body tissues and returns it to the right atrium."],
+        ["Coronary Circulation", "The coronary arteries supply the myocardium. The right and left coronary arteries arise from the root of the ascending aorta. The left coronary artery commonly divides into the anterior interventricular artery and circumflex artery. Most cardiac venous blood drains through the coronary sinus into the right atrium."],
+        ["Cardiac Conduction System", "The conduction system includes the sinoatrial node, atrioventricular node, bundle of His, right and left bundle branches, and Purkinje fibers. This system coordinates the electrical activity that precedes myocardial contraction."],
+        ["Relevance to Physiotherapy", "Cardiovascular anatomy helps explain changes in heart rate, blood pressure, and cardiac output during physical activity. It supports understanding of cardiac rehabilitation and exercise monitoring alongside appropriate clinical assessment."]
+      ];
+
+  const terms = ar
+    ? [
+        ["الأذين", "Atrium", "حجرة علوية تستقبل الدم العائد إلى القلب."],
+        ["البطين", "Ventricle", "حجرة سفلية تضخ الدم خارج القلب."],
+        ["الحاجز القلبي", "Septum", "جدار يفصل الجانب الأيمن عن الأيسر."],
+        ["الصمام التاجي", "Mitral Valve", "يفصل الأذين الأيسر عن البطين الأيسر."],
+        ["الأبهر", "Aorta", "الشريان الرئيسي الذي ينقل الدم من البطين الأيسر."],
+        ["الشرايين التاجية", "Coronary Arteries", "أوعية تمد عضلة القلب بالدم."],
+        ["عضلة القلب", "Myocardium", "الطبقة العضلية المسؤولة عن ضخ الدم."],
+        ["النتاج القلبي", "Cardiac Output", "حجم الدم الذي يضخه القلب في الدقيقة."]
+      ]
+    : [
+        ["Atrium", "الأذين", "An upper chamber that receives blood returning to the heart."],
+        ["Ventricle", "البطين", "A lower chamber that pumps blood out of the heart."],
+        ["Septum", "الحاجز القلبي", "A wall separating the right and left sides."],
+        ["Mitral Valve", "الصمام التاجي", "The valve between the left atrium and left ventricle."],
+        ["Aorta", "الأبهر", "The main artery carrying blood from the left ventricle."],
+        ["Coronary Arteries", "الشرايين التاجية", "Vessels supplying the myocardium."],
+        ["Myocardium", "عضلة القلب", "The muscular layer responsible for pumping blood."],
+        ["Cardiac Output", "النتاج القلبي", "The volume of blood pumped by the heart per minute."]
+      ];
+
+  const questions = ar
+    ? [
+        { q: "أي حجرة تضخ الدم إلى الدورة الرئوية؟", options: ["الأذين الأيمن", "البطين الأيمن", "الأذين الأيسر", "البطين الأيسر"], answer: 1, why: "يضخ البطين الأيمن الدم إلى الجذع الرئوي باتجاه الرئتين." },
+        { q: "ما الصمام الواقع بين الأذين الأيسر والبطين الأيسر؟", options: ["ثلاثي الشرفات", "الرئوي", "التاجي", "الأبهري"], answer: 2, why: "الصمام التاجي هو الصمام الأذيني البطيني الأيسر." },
+        { q: "ما الوعاء الذي يعيد الدم المؤكسج من الرئتين؟", options: ["الشريان الرئوي", "الأبهر", "الوريد الأجوف", "الأوردة الرئوية"], answer: 3, why: "تعيد الأوردة الرئوية الدم المؤكسج إلى الأذين الأيسر." },
+        { q: "ما الوظيفة الأساسية للشرايين التاجية؟", options: ["تغذية عضلة القلب", "نقل الدم إلى الرئتين", "إعادة الدم إلى الأذين الأيمن", "توصيل الإشارات العصبية"], answer: 0, why: "توفر الشرايين التاجية الأكسجين والمواد الغذائية لعضلة القلب." },
+        { q: "أين توجد العقدة الجيبية الأذينية؟", options: ["في البطين الأيسر", "في الأذين الأيمن", "في الحاجز بين البطينين", "في الأبهر"], answer: 1, why: "تقع العقدة الجيبية الأذينية في جدار الأذين الأيمن قرب مدخل الوريد الأجوف العلوي." }
+      ]
+    : [
+        { q: "Which chamber pumps blood into the pulmonary circuit?", options: ["Right atrium", "Right ventricle", "Left atrium", "Left ventricle"], answer: 1, why: "The right ventricle pumps blood into the pulmonary trunk toward the lungs." },
+        { q: "Which valve lies between the left atrium and left ventricle?", options: ["Tricuspid", "Pulmonary", "Mitral", "Aortic"], answer: 2, why: "The mitral valve is the left atrioventricular valve." },
+        { q: "Which vessels return oxygenated blood from the lungs?", options: ["Pulmonary arteries", "Aorta", "Venae cavae", "Pulmonary veins"], answer: 3, why: "Pulmonary veins return oxygenated blood to the left atrium." },
+        { q: "What is the primary function of the coronary arteries?", options: ["Supply the myocardium", "Carry blood to the lungs", "Return blood to the right atrium", "Conduct nerve signals"], answer: 0, why: "Coronary arteries supply oxygen and nutrients to the myocardium." },
+        { q: "Where is the sinoatrial node located?", options: ["Left ventricle", "Right atrium", "Interventricular septum", "Aorta"], answer: 1, why: "The sinoatrial node is located in the right atrium near the superior vena cava opening." }
+      ];
+
+  return (
+    <main dir={ar ? "rtl" : "ltr"}>
+      <section className="page-hero">
+        <div className="container">
+          <div className="breadcrumb">
+            <Link href={`/${locale}`}>PHYSIO ACADEMY</Link>
+            {" / "}
+            <Link href={`/${locale}/anatomical-sciences`}>
+              {ar ? "العلوم التشريحية" : "ANATOMICAL SCIENCES"}
+            </Link>
+            {" / "}
+            {ar ? "تشريح الجهاز القلبي الوعائي" : "CARDIOVASCULAR ANATOMY"}
+          </div>
+          <div className="section-kicker" style={{ marginTop: 25 }}>
+            {ar ? "الدرس الرابع · تشريح الجهاز القلبي الوعائي" : "LESSON 04 · CARDIOVASCULAR ANATOMY"}
+          </div>
+          <h1>
+            {ar ? "تشريح الجهاز القلبي الوعائي: القلب والأوعية والدورة الدموية" : "Cardiovascular Anatomy: The Heart, Vessels and Circulation"}
+          </h1>
+          <p>
+            {ar
+              ? "دراسة البنية التشريحية للقلب وحجراته وصماماته والأوعية الدموية، ومسارات الدورة الرئوية والجهازية، والتروية التاجية ونظام التوصيل القلبي، مع ربطها بالتطبيقات الأساسية في العلاج الطبيعي."
+              : "A study of the heart, chambers, valves, blood vessels, pulmonary and systemic circuits, coronary circulation, and cardiac conduction, with foundational applications to physiotherapy."}
+          </p>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 18, marginTop: 25, fontSize: 12 }}>
+            <span>{ar ? "المستوى: جامعي" : "Level: Undergraduate"}</span>
+            <span>{ar ? "المجال: العلوم التشريحية" : "Field: Anatomical Sciences"}</span>
+            <span>{ar ? "اللغة: عربي / English" : "Language: English / Arabic"}</span>
+          </div>
+        </div>
+      </section>
+
+      <div className="container content-layout">
+        <article className="content-main">
+          <div className="section-kicker">01 · {ar ? "مقدمة" : "INTRODUCTION"}</div>
+          <h2>{ar ? "ما التشريح القلبي الوعائي؟" : "What Is Cardiovascular Anatomy?"}</h2>
+          <p>
+            {ar
+              ? "يدرس التشريح القلبي الوعائي البنية المادية للقلب والأوعية الدموية وعلاقاتها المكانية. ويُعد فهم هذه التراكيب أساسًا لفهم نقل الأكسجين والمواد الغذائية، والمحافظة على تروية الأنسجة، والاستجابة الفسيولوجية للنشاط البدني."
+              : "Cardiovascular anatomy examines the structural organization of the heart and blood vessels and their spatial relationships. It provides the foundation for understanding oxygen and nutrient delivery, tissue perfusion, and physiological responses to physical activity."}
+          </p>
+
+          <figure style={{ margin: "25px 0", padding: 18, background: "#f4efe4", border: "1px solid var(--line)" }}>
+            <img
+              src={ar
+                ? "https://commons.wikimedia.org/wiki/Special:FilePath/Heart_diagram-ar.svg"
+                : "https://commons.wikimedia.org/wiki/Special:FilePath/Heart_diagram-en.svg"}
+              alt={ar ? "رسم تشريحي للقلب وحجراته وصماماته" : "Labeled anatomical diagram of the human heart"}
+              style={{ width: "100%", maxHeight: 480, objectFit: "contain" }}
+              loading="lazy"
+            />
+            <figcaption style={{ fontSize: 12, lineHeight: 1.8, color: "var(--muted)" }}>
+              {ar ? "مخطط تشريحي للقلب ومسارات الدم. المصدر: Wikimedia Commons، ترخيص CC BY-SA." : "Labeled heart anatomy and blood-flow pathways. Source: Wikimedia Commons, CC BY-SA."}
+              {" "}
+              <a href={ar
+                ? "https://commons.wikimedia.org/wiki/File:Heart_diagram-ar.svg"
+                : "https://commons.wikimedia.org/wiki/File:Heart_diagram-en.svg"}
+                target="_blank" rel="noreferrer">Wikimedia Commons</a>
+            </figcaption>
+          </figure>
+
+          <div className="section-kicker">02 · {ar ? "الأهداف التعليمية" : "LEARNING OBJECTIVES"}</div>
+          <h2>{ar ? "بنهاية الدرس ستكون قادرًا على:" : "By the end of this lesson, you should be able to:"}</h2>
+          <ul>
+            {(ar ? [
+              "تحديد موقع القلب ووصف طبقاته وغلافه.",
+              "تمييز حجرات القلب والصمامات ووظائفها.",
+              "تتبع مسار الدم خلال القلب والدورتين الرئوية والجهازية.",
+              "التعرف على الأوعية الدموية الكبرى والتروية التاجية.",
+              "شرح المكونات التشريحية لنظام التوصيل القلبي.",
+              "ربط البنية القلبية الوعائية باستجابات الجسم للتمرين."
+            ] : [
+              "Locate the heart and describe its coverings and wall layers.",
+              "Differentiate the cardiac chambers and valves.",
+              "Trace blood flow through the heart and both circulatory circuits.",
+              "Identify major vessels and coronary circulation.",
+              "Describe the anatomical components of the cardiac conduction system.",
+              "Relate cardiovascular structure to exercise responses."
+            ]).map((item) => <li key={item}>{item}</li>)}
+          </ul>
+
+          <div className="section-kicker">03 · {ar ? "المحتوى العلمي" : "CORE ANATOMY"}</div>
+          <h2>{ar ? "التراكيب القلبية الوعائية" : "Cardiovascular Structures"}</h2>
+          <div style={{ display: "grid", gap: 16 }}>
+            {topics.map(([title, text], i) => (
+              <section key={title} style={{ padding: 18, border: "1px solid var(--line)", background: i % 2 === 0 ? "#fbf8f1" : "#fff" }}>
+                <h3 style={{ color: "var(--navy)", marginTop: 0 }}>{String(i + 1).padStart(2, "0")}. {title}</h3>
+                <p>{text}</p>
+              </section>
+            ))}
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>04 · {ar ? "مسار تدفق الدم" : "BLOOD FLOW SEQUENCE"}</div>
+          <h2>{ar ? "تتبّع مسار الدم عبر القلب" : "Trace Blood Flow Through the Heart"}</h2>
+          <ol>
+            {(ar ? [
+              "الوريدان الأجوفان العلوي والسفلي.",
+              "الأذين الأيمن.",
+              "الصمام ثلاثي الشرفات.",
+              "البطين الأيمن.",
+              "الصمام الرئوي ثم الشرايين الرئوية.",
+              "الشعيرات الدموية الرئوية لتبادل الغازات.",
+              "الأوردة الرئوية ثم الأذين الأيسر.",
+              "الصمام التاجي ثم البطين الأيسر.",
+              "الصمام الأبهري ثم الأبهر إلى أنسجة الجسم."
+            ] : [
+              "Superior and inferior venae cavae.",
+              "Right atrium.",
+              "Tricuspid valve.",
+              "Right ventricle.",
+              "Pulmonary valve and pulmonary arteries.",
+              "Pulmonary capillaries for gas exchange.",
+              "Pulmonary veins and left atrium.",
+              "Mitral valve and left ventricle.",
+              "Aortic valve and aorta to systemic tissues."
+            ]).map((item) => <li key={item}>{item}</li>)}
+          </ol>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>05 · {ar ? "المصطلحات" : "TERMINOLOGY"}</div>
+          <h2>{ar ? "مصطلحات تشريحية أساسية" : "Key Anatomical Terminology"}</h2>
+          <div style={{ overflowX: "auto" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 520 }}>
+              <thead>
+                <tr style={{ background: "var(--navy)", color: "#fff" }}>
+                  <th style={{ padding: 12 }}>{ar ? "العربية" : "Arabic"}</th>
+                  <th style={{ padding: 12 }}>{ar ? "English" : "English"}</th>
+                  <th style={{ padding: 12 }}>{ar ? "التعريف" : "Definition"}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {terms.map((term, i) => (
+                  <tr key={term[1]} style={{ background: i % 2 ? "#fbf8f1" : "#fff", borderBottom: "1px solid var(--line)" }}>
+                    {term.map((cell) => <td key={cell} style={{ padding: 12 }}>{cell}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>06 · {ar ? "التطبيق السريري" : "CLINICAL RELEVANCE"}</div>
+          <h2>{ar ? "لماذا يهم هذا الدرس أخصائي العلاج الطبيعي؟" : "Why Does This Matter in Physiotherapy?"}</h2>
+          <p>
+            {ar
+              ? "تتطلب برامج التأهيل الحركي فهم العلاقة بين الجهد البدني والطلب العضلي على الأكسجين واستجابة القلب والأوعية. ويساعد ذلك على فهم مراقبة معدل ضربات القلب وضغط الدم والأعراض أثناء التمرين، وتفسير مبادئ التأهيل القلبي. ويجب أن تُحدد شدة التمرين وفق التقييم السريري والحالة الصحية لكل مريض."
+              : "Rehabilitation requires an understanding of the relationship between physical effort, muscular oxygen demand, and cardiovascular responses. This supports interpretation of heart rate, blood pressure, and symptoms during exercise, as well as the principles of cardiac rehabilitation. Exercise intensity must be guided by clinical assessment and the individual's health status."}
+          </p>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>07 · {ar ? "اختبر فهمك" : "KNOWLEDGE CHECK"}</div>
+          <h2>{ar ? "اختبار قصير" : "Short Quiz"}</h2>
+          <div style={{ display: "grid", gap: 14 }}>
+            {questions.map((question, i) => (
+              <details key={question.q} style={{ padding: 16, border: "1px solid var(--line)", background: "#fff" }}>
+                <summary style={{ cursor: "pointer", fontWeight: 600 }}>
+                  {i + 1}. {question.q}
+                </summary>
+                <ol type="A" style={{ marginTop: 12 }}>
+                  {question.options.map((option) => <li key={option}>{option}</li>)}
+                </ol>
+                <p style={{ color: "var(--navy)", fontWeight: 600 }}>
+                  {ar ? "الإجابة الصحيحة: " : "Correct answer: "}
+                  {question.options[question.answer]}
+                </p>
+                <p>{question.why}</p>
+              </details>
+            ))}
+          </div>
+
+          <div className="section-kicker" style={{ marginTop: 38 }}>08 · {ar ? "المراجع" : "REFERENCES"}</div>
+          <h2>{ar ? "مصادر للتوسع والمراجعة" : "Further Reading"}</h2>
+          <ul>
+            <li>OpenStax. Anatomy and Physiology 2e, Chapter 19: The Cardiovascular System: The Heart.</li>
+            <li>OpenStax. Anatomy and Physiology 2e, Chapter 20: The Cardiovascular System: Blood Vessels and Circulation.</li>
+            <li>Moore, K. L., Dalley, A. F., & Agur, A. M. R. Clinically Oriented Anatomy.</li>
+            <li>Standring, S. Gray's Anatomy: The Anatomical Basis of Clinical Practice.</li>
+          </ul>
+
+          <p style={{ fontSize: 12, color: "var(--muted)", borderTop: "1px solid var(--line)", paddingTop: 18 }}>
+            {ar
+              ? "ملاحظة أكاديمية: المحتوى تعليمي، ويحتاج إلى مراجعة أكاديمية قبل اعتماده رسميًا، ولا يُعد بديلًا عن التقييم الطبي أو السريري."
+              : "Academic note: This educational content requires academic review before formal adoption and is not a substitute for medical or clinical assessment."}
+          </p>
+
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 12, marginTop: 25 }}>
+            <Link href={`/${locale}/anatomical-sciences/topic-3`} className="button-primary">
+              {ar ? "الدرس السابق: التشريح العصبي" : "Previous Lesson: Neuroanatomy"}
+            </Link>
+            <Link href={`/${locale}/anatomical-sciences`} className="button-primary">
+              {ar ? "العودة إلى العلوم التشريحية" : "Back to Anatomical Sciences"}
+            </Link>
+          </div>
+        </article>
+
+        <aside className="content-aside">
+          <h3>{ar ? "محاور الدرس" : "Lesson Contents"}</h3>
+          <ol style={{ paddingInlineStart: 20, lineHeight: 2.2, fontSize: 12 }}>
+            {(ar
+              ? ["مقدمة", "الأهداف", "موقع القلب وطبقاته", "حجرات القلب", "الصمامات", "الأوعية الكبرى", "الدورة الدموية", "التروية التاجية", "نظام التوصيل", "الأهمية السريرية", "المصطلحات", "الاختبار", "المراجع"]
+              : ["Introduction", "Objectives", "Location and Layers", "Heart Chambers", "Valves", "Major Vessels", "Circulation", "Coronary Supply", "Conduction System", "Clinical Relevance", "Terminology", "Quiz", "References"]
+            ).map((item) => <li key={item}>{item}</li>)}
+          </ol>
+          <div style={{ borderTop: "1px solid var(--line)", paddingTop: 18, marginTop: 18 }}>
+            <h3>{ar ? "مفهوم أساسي" : "Key Concept"}</h3>
+            <p>
+              {ar
+                ? "الجانب الأيمن من القلب يضخ الدم نحو الرئتين، والجانب الأيسر يضخه نحو أنسجة الجسم."
+                : "The right side pumps blood to the lungs; the left side pumps blood to the systemic tissues."}
+            </p>
+          </div>
+        </aside>
+      </div>
+    </main>
+  );
+}
 
 if (topic === "topic-3") {
   const topics = ar
