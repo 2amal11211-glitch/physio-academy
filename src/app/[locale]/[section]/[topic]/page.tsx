@@ -16,7 +16,7 @@ export default async function TopicPage({
 
 if (
   section !== "anatomical-sciences" ||
-!["topic-1", "topic-2", "topic-3", "topic-4"].includes(topic)
+!["topic-1", "topic-2", "topic-3", "topic-4", "topic-5"].includes(topic)
 ) {
   notFound();
 }  
