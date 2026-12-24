@@ -358,7 +358,7 @@ if (topic === "topic-5") {
         { q: "What is the primary site of gas exchange?", options: ["Trachea", "Larynx", "Alveoli", "Pharynx"], answer: 2, why: "Thin alveolar walls allow gases to diffuse across the surrounding capillary network." },
         { q: "What is the primary muscle of inspiration?", options: ["Rectus abdominis", "Diaphragm", "Internal intercostal", "Trapezius"], answer: 1, why: "The diaphragm contracts and descends during inspiration, increasing thoracic volume." },
         { q: "Which pleural layer directly covers the lung surface?", options: ["Parietal", "Visceral", "Fibrous", "Mucosal"], answer: 1, why: "The visceral pleura directly covers the lung surface." },
-        { q: "How many lobes does the left lung have?", options: ["One", "Two", "Three", "Four"], answer: 1, why: "The left lung has superior and inferior lobes and a cardiac notch."]
+   { q: "How many lobes does the left lung have?", options: ["One", "Two", "Three", "Four"], answer: 1, why: "The left lung has superior and inferior lobes and a cardiac notch." },
       ];
 
   return (
