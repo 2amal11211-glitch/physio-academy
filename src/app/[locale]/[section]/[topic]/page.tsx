@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { PhysiologyLesson } from "@/components/physiology-lesson";
 
 export default async function TopicPage({
   params,
@@ -28,6 +29,9 @@ if (
 }
   
   const ar = locale === "ar";
+  if (section === "human-physiology" && topic !== "topic-1") {
+    return <PhysiologyLesson locale={locale} topic={topic} />;
+  }
 if (section === "human-physiology" && topic === "topic-1") {
   const content = ar
     ? [
