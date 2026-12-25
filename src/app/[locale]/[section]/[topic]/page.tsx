@@ -32,7 +32,739 @@ if (
   if (section === "human-physiology" && topic !== "topic-1") {
     return <PhysiologyLesson locale={locale} topic={topic} />;
   }
+
 if (section === "human-physiology" && topic === "topic-1") {
+  const content = ar
+    ? [
+        {
+          title: "1. مفهوم علم وظائف الأعضاء ونطاقه",
+          body: `علم وظائف الأعضاء (Physiology) هو أحد العلوم الأساسية في العلوم الطبية والحيوية، ويختص بدراسة الوظائف الطبيعية للكائن الحي، والآليات الفيزيائية والكيميائية التي تعمل من خلالها الخلايا والأنسجة والأعضاء والأجهزة للمحافظة على الحياة.
+
+لا يقتصر هذا العلم على وصف وظيفة عضو معين، بل يدرس كيفية حدوث الوظيفة، والعوامل التي تنظمها، وكيفية استجابة الجسم للتغيرات البيئية والداخلية. فعلى سبيل المثال، لا يدرس فسيولوجيا القلب ضخ الدم فحسب، بل تشمل دراسة النشاط الكهربائي للقلب، وتنظيم معدل ضرباته، والعوامل المؤثرة في قوة انقباض عضلته، والتفاعل بين القلب والأوعية الدموية والجهاز العصبي.
+
+يمكن تقسيم دراسة وظائف الأعضاء إلى مجالات متعددة، منها فسيولوجيا الخلية، والفسيولوجيا العصبية، وفسيولوجيا العضلات، وفسيولوجيا القلب والأوعية الدموية، والفسيولوجيا التنفسية، وفسيولوجيا الكلى، وفسيولوجيا الغدد الصماء، وفسيولوجيا التمارين.
+
+ويُعد فهم هذه المجالات أساسًا لتفسير الاستجابات الطبيعية للجسم، وفهم التغيرات التي تحدث أثناء المرض والإصابة والتأهيل.`
+        },
+        {
+          title: "2. العلاقة بين التشريح وعلم وظائف الأعضاء",
+          body: `يرتبط علم التشريح (Anatomy) بعلم وظائف الأعضاء ارتباطًا وثيقًا؛ إذ يدرس التشريح تركيب الجسم ومكوناته ومواقعها وعلاقاتها المكانية، بينما يدرس علم وظائف الأعضاء كيفية عمل هذه التراكيب.
+
+تعتمد الوظيفة الطبيعية للعضو على خصائص تركيبه. فتركيب الحويصلات الهوائية في الرئتين، على سبيل المثال، يوفر مساحة سطحية كبيرة وجدرانًا رقيقة تسمح بتبادل الغازات بكفاءة. كما أن ترتيب الألياف العضلية والبروتينات الانقباضية داخل العضلة يتيح إنتاج القوة والحركة.
+
+ويُعبّر عن هذه العلاقة بمبدأ أساسي في العلوم الطبية: التركيب والوظيفة مترابطان، ولا يمكن فهم أحدهما بصورة كاملة دون الآخر.
+
+أمثلة:
+- القلب: يتكون جداره من طبقات متخصصة تساعده على الانقباض وضخ الدم.
+- الكلية: تحتوي على وحدات وظيفية تسمى النيفرونات، تقوم بترشيح الدم وتنظيم الماء والأملاح.
+- العضلات الهيكلية: تتكون من ألياف متخصصة قادرة على الانقباض استجابة للتنبيه العصبي.
+- الرئتان: تحتويان على حويصلات هوائية تتيح تبادل الأكسجين وثاني أكسيد الكربون.`
+        },
+        {
+          title: "3. مستويات التنظيم الوظيفي في جسم الإنسان",
+          body: `يعمل جسم الإنسان وفق مستويات تنظيمية مترابطة، يبدأ أصغرها بالمكونات الكيميائية وينتهي بالكائن الحي المتكامل.
+
+أولًا: المستوى الكيميائي (Chemical Level): يشمل الذرات والجزيئات والمركبات الحيوية، مثل الماء والأيونات والبروتينات والدهون والكربوهيدرات والأحماض النووية. وتشارك هذه المكونات في التفاعلات الكيميائية اللازمة للحياة.
+
+ثانيًا: المستوى الخلوي (Cellular Level): الخلية هي الوحدة التركيبية والوظيفية الأساسية للحياة. وتحتوي على عضيات متخصصة تؤدي وظائف مثل إنتاج الطاقة، وتصنيع البروتينات، وتنظيم انتقال المواد.
+
+ثالثًا: المستوى النسيجي (Tissue Level): تتجمع الخلايا المتشابهة والمتعاونة لتكوين الأنسجة. وتشمل الأنسجة الأساسية النسيج الطلائي، والضام، والعضلي، والعصبي.
+
+رابعًا: مستوى الأعضاء (Organ Level): يتكون العضو من نوعين أو أكثر من الأنسجة تعمل معًا لأداء وظيفة محددة، مثل القلب والرئتين والكليتين.
+
+خامسًا: مستوى الأجهزة (Organ-System Level): تتعاون مجموعة من الأعضاء لتكوين جهاز يؤدي مجموعة من الوظائف، مثل الجهاز العصبي والجهاز العضلي الهيكلي والجهاز التنفسي.
+
+سادسًا: مستوى الكائن الحي (Organism Level): يمثل المستوى الذي تتكامل فيه جميع الأجهزة للحفاظ على حياة الإنسان وقدرته على التكيف والاستجابة للبيئة.
+
+أهمية هذه المستويات: أي تغير في مستوى معين قد يؤثر في المستويات الأخرى؛ فالتغيرات الكيميائية داخل الخلية قد تؤثر في وظيفة النسيج، ثم العضو، ثم أداء الجهاز بأكمله.`
+        },
+        {
+          title: "4. البيئة الداخلية والاتزان الداخلي",
+          body: `البيئة الداخلية (Internal Environment) هي الوسط السائل المحيط بخلايا الجسم، ويُعد السائل خارج الخلوي (Extracellular Fluid) مكونًا رئيسيًا فيها. ويشمل السائل خارج الخلوي السائل الخلالي المحيط بالخلايا وبلازما الدم داخل الأوعية الدموية.
+
+تحتاج الخلايا إلى بيئة مناسبة لتعمل بكفاءة، تشمل توافر الأكسجين والمواد الغذائية، والمحافظة على تركيزات مناسبة للأيونات، ودرجة الحموضة، ودرجة الحرارة، وتوازن الماء.
+
+الاتزان الداخلي (Homeostasis) هو قدرة الجسم على المحافظة على استقرار نسبي للمتغيرات الداخلية ضمن نطاقات فسيولوجية مناسبة، رغم استمرار التغيرات داخل الجسم وخارجه.
+
+لا يعني الاتزان الداخلي ثبات جميع القيم بصورة مطلقة، بل يعني تنظيمها ضمن نطاقات محددة تتغير أحيانًا وفق النشاط البدني والوقت والحالة الفسيولوجية.
+
+من أهم المتغيرات التي ينظمها الجسم:
+- درجة حرارة الجسم.
+- تركيز الجلوكوز في الدم.
+- ضغط الدم.
+- تركيز الأيونات مثل الصوديوم والبوتاسيوم والكالسيوم.
+- توازن السوائل وحجم الدم.
+- درجة الحموضة (pH).
+- تركيز الأكسجين وثاني أكسيد الكربون.
+
+تعتمد المحافظة على الاتزان الداخلي على عمل أجهزة الجسم بصورة متكاملة، وخاصة الجهاز العصبي وجهاز الغدد الصماء والدورة الدموية والكليتين والرئتين.`
+        },
+        {
+          title: "5. آليات التغذية الراجعة",
+          body: `تستخدم أجهزة الجسم آليات تنظيمية لمراقبة التغيرات والاستجابة لها. وتُعد آليات التغذية الراجعة (Feedback Mechanisms) من أهم الوسائل المستخدمة في المحافظة على الاتزان الداخلي.
+
+تتكون حلقة التنظيم عادة من ثلاثة عناصر رئيسية:
+
+1. المستقبل (Receptor): يستشعر التغير في أحد المتغيرات الفسيولوجية ويرسل المعلومات.
+2. مركز التحكم (Control Center): يستقبل المعلومات ويقارنها بالقيمة أو النطاق المرجعي، ثم يحدد الاستجابة المناسبة.
+3. العضو المنفذ (Effector): ينفذ الاستجابة التي تؤدي إلى تعديل المتغير.
+
+التغذية الراجعة السلبية (Negative Feedback):
+هي الآلية الأكثر شيوعًا في تنظيم وظائف الجسم. تعمل على مقاومة التغير الأولي وإعادة المتغير نحو نطاقه الفسيولوجي المناسب.
+
+مثال تنظيم درجة الحرارة: عندما ترتفع درجة حرارة الجسم، تستشعر المستقبلات الحرارية هذا التغير، ويعالج مركز التنظيم الحراري في منطقة تحت المهاد المعلومات، ثم تنشط استجابات مثل التعرق وتوسع الأوعية الدموية الجلدية، مما يساعد على فقدان الحرارة.
+
+وعندما تنخفض درجة الحرارة، تنشط استجابات مثل الارتعاش وتضيق الأوعية الجلدية للمساعدة على المحافظة على الحرارة.
+
+التغذية الراجعة الإيجابية (Positive Feedback):
+تعمل على تعزيز التغير بدلًا من مقاومته، وتستمر عادة حتى اكتمال حدث فسيولوجي محدد.
+
+مثال الولادة: يؤدي تمدد عنق الرحم إلى زيادة الإشارات العصبية التي تحفز إفراز الأوكسيتوسين، فيزداد انقباض الرحم، مما يؤدي إلى مزيد من تمدد عنق الرحم. تستمر الحلقة حتى اكتمال الولادة.
+
+الفرق الأساسي: التغذية الراجعة السلبية تقلل الانحراف عن النطاق الفسيولوجي، بينما التغذية الراجعة الإيجابية تضخم الاستجابة حتى الوصول إلى نتيجة محددة.`
+        },
+        {
+          title: "6. التكامل بين أجهزة الجسم",
+          body: `لا تعمل أجهزة الجسم بصورة مستقلة، بل تعتمد على التواصل والتكامل المستمر فيما بينها. وتظهر أهمية هذا التكامل عند أداء الأنشطة اليومية أو مواجهة التغيرات الفسيولوجية، مثل ممارسة التمارين الرياضية.
+
+أثناء النشاط البدني:
+- الجهاز العصبي: ينظم الحركة ويضبط التنسيق بين العضلات.
+- الجهاز العضلي الهيكلي: ينتج القوة اللازمة للحركة ويحافظ على وضعية الجسم.
+- الجهاز القلبي الوعائي: يزيد توصيل الدم والأكسجين والمواد الغذائية إلى الأنسجة النشطة.
+- الجهاز التنفسي: يزيد التهوية الرئوية لدعم تبادل الغازات.
+- الجهاز العصبي والغدد الصماء: يساهمان في تنظيم الاستجابة وتعديل نشاط الأعضاء.
+- الكلى: تشارك في تنظيم توازن الماء والأملاح، خاصة مع استمرار الجهد والتعرق.
+
+توضح هذه الاستجابات أن الأداء البدني يعتمد على التنسيق بين عدة أجهزة، وليس على وظيفة العضلات وحدها.`
+        },
+        {
+          title: "7. المتغيرات الفسيولوجية والنطاقات المرجعية",
+          body: `تُستخدم المتغيرات الفسيولوجية (Physiological Variables) لوصف حالة الجسم ووظائف أجهزته. ويستفيد المختصون من قياس هذه المتغيرات لمتابعة الحالة الصحية والاستجابة للنشاط البدني والتدخلات العلاجية.
+
+من الأمثلة المهمة:
+- معدل ضربات القلب (Heart Rate): عدد ضربات القلب خلال الدقيقة.
+- ضغط الدم (Blood Pressure): الضغط الذي يمارسه الدم على جدران الأوعية الدموية.
+- معدل التنفس (Respiratory Rate): عدد دورات التنفس خلال الدقيقة.
+- درجة حرارة الجسم (Body Temperature): مؤشر على التوازن الحراري.
+- تشبع الأكسجين (SpO₂): تقدير نسبة الهيموغلوبين المرتبط بالأكسجين في الدم الشرياني المحيطي.
+
+تختلف القيم المرجعية باختلاف العمر والحالة الصحية واللياقة البدنية والأدوية والظروف المحيطة. لذلك يجب تفسير القياسات في سياقها السريري، وعدم الاعتماد على رقم واحد بمعزل عن الأعراض والتاريخ الصحي.
+
+في العلاج الطبيعي، تساعد مراقبة هذه المؤشرات على تقييم استجابة المريض للتمارين، وملاحظة التغيرات غير المتوقعة، وتحديد الحاجة إلى تعديل شدة النشاط أو إيقافه وفق التقييم السريري.`
+        },
+        {
+          title: "8. أهمية علم وظائف الأعضاء في العلاج الطبيعي",
+          body: `يُعد علم وظائف الأعضاء أساسًا علميًا للممارسة المهنية في العلاج الطبيعي؛ لأنه يساعد على فهم كيفية استجابة الجسم للحركة والتمارين والإصابات وبرامج التأهيل.
+
+أولًا: فهم وظيفة العضلات: يوضح كيفية حدوث الانقباض العضلي، ودور الجهاز العصبي في تنشيط الألياف العضلية، والعوامل المؤثرة في إنتاج القوة والتعب.
+
+ثانيًا: فهم الاستجابة القلبية التنفسية: يساعد على تفسير تغير معدل ضربات القلب والتهوية الرئوية واستهلاك الأكسجين أثناء النشاط البدني.
+
+ثالثًا: فهم التكيف مع التمارين: يوضح كيف تؤدي الممارسة المنتظمة للنشاط البدني إلى تغيرات فسيولوجية في الجهاز العضلي والقلبي الوعائي والتنفسي.
+
+رابعًا: تفسير التعب والاستشفاء: يساعد على فهم العوامل المرتبطة بانخفاض القدرة على الاستمرار في النشاط، وأهمية الراحة والتعافي والتدرج في الحمل التدريبي.
+
+خامسًا: التقييم السريري: يدعم تفسير العلامات الحيوية والاستجابات الفسيولوجية قبل التمرين وأثناءه وبعده.
+
+سادسًا: تصميم برامج التأهيل: يساهم في اختيار شدة التمارين ومدتها وتكرارها بما يتناسب مع الحالة الوظيفية للمريض وأهداف التأهيل.
+
+يجب أن تُبنى القرارات العلاجية على التقييم الشامل والأدلة العلمية والحالة الفردية للمريض، وليس على المبادئ النظرية وحدها.`
+        },
+        {
+          title: "9. تطبيق سريري: استجابة الجسم للمشي",
+          body: `الحالة: يبدأ شخص سليم بالمشي بسرعة معتدلة لمدة عشر دقائق.
+
+الملاحظات الفسيولوجية المتوقعة:
+1. يزداد نشاط العضلات الهيكلية لتوليد القوة اللازمة للحركة.
+2. يرتفع معدل ضربات القلب تدريجيًا لدعم زيادة تدفق الدم.
+3. تزداد التهوية الرئوية لتلبية الاحتياجات المتزايدة للأكسجين والتخلص من ثاني أكسيد الكربون.
+4. يزداد تدفق الدم إلى العضلات النشطة نتيجة آليات تنظيم الدورة الدموية.
+5. يزداد إنتاج الحرارة في العضلات، وتعمل آليات تنظيم الحرارة على المساعدة في المحافظة على درجة حرارة الجسم.
+
+التحليل الفسيولوجي:
+تمثل هذه التغيرات استجابات تكيفية متكاملة تهدف إلى تلبية متطلبات النشاط البدني والمحافظة على الاتزان الداخلي قدر الإمكان.
+
+الأهمية في العلاج الطبيعي:
+يمكن للمختص متابعة استجابة المريض للمشي من خلال مراقبة الأعراض ومعدل ضربات القلب والتنفس وتشبع الأكسجين عند الحاجة، ثم تعديل مدة النشاط وشدته وفق الحالة السريرية.`
+        }
+      ]
+    : [
+        {
+          title: "1. Definition and Scope of Human Physiology",
+          body: `Physiology is a fundamental biomedical science concerned with the normal functions of living organisms and the physical and chemical mechanisms that sustain life.
+
+It does not simply describe what an organ does. It examines how a function occurs, how it is regulated, and how the body responds to internal and external changes. For example, cardiovascular physiology examines cardiac pumping, electrical activity, heart rate regulation, myocardial contraction, and interactions between the heart and blood vessels.
+
+Major areas include cell physiology, neurophysiology, muscle physiology, cardiovascular physiology, respiratory physiology, renal physiology, endocrine physiology, and exercise physiology.
+
+Understanding these areas provides the foundation for interpreting normal body responses and the physiological changes associated with disease, injury, and rehabilitation.`
+        },
+        {
+          title: "2. Relationship Between Anatomy and Physiology",
+          body: `Anatomy and physiology are closely related biomedical sciences. Anatomy studies the structures of the body, their locations, and their spatial relationships, whereas physiology examines how these structures function.
+
+The normal function of an organ depends on its structural characteristics. For example, the thin walls and large surface area of pulmonary alveoli facilitate gas exchange. Similarly, the arrangement of contractile proteins within skeletal muscle fibers enables force production.
+
+Structure and function are therefore interdependent, and neither can be fully understood in isolation.
+
+Examples:
+- Heart: Its specialized wall structure supports contraction and blood pumping.
+- Kidney: Its functional units, called nephrons, filter blood and regulate water and electrolytes.
+- Skeletal muscle: Specialized muscle fibers contract in response to neural stimulation.
+- Lungs: Their alveoli provide the surface for oxygen and carbon dioxide exchange.`
+        },
+        {
+          title: "3. Levels of Functional Organization",
+          body: `The human body is organized into interconnected levels, progressing from chemical components to the complete organism.
+
+1. Chemical level: Includes atoms, molecules, and biological compounds such as water, ions, proteins, lipids, carbohydrates, and nucleic acids.
+2. Cellular level: The cell is the basic structural and functional unit of life. Its organelles perform specialized functions, including energy production and protein synthesis.
+3. Tissue level: Groups of similar and cooperating cells form tissues. The four primary tissue types are epithelial, connective, muscle, and nervous tissue.
+4. Organ level: An organ consists of two or more tissue types working together to perform specific functions.
+5. Organ-system level: Multiple organs cooperate to perform broader functions, such as movement, circulation, and respiration.
+6. Organism level: All body systems integrate to maintain life and enable adaptation to the environment.
+
+A change at one level may influence other levels. For example, altered cellular chemistry can affect tissue function, organ performance, and ultimately the function of an entire body system.`
+        },
+        {
+          title: "4. Internal Environment and Homeostasis",
+          body: `The internal environment refers to the fluid surrounding body cells. Extracellular fluid is a major component and includes interstitial fluid surrounding cells and blood plasma within blood vessels.
+
+Cells require an appropriate environment to function effectively. This includes adequate oxygen and nutrients, suitable ion concentrations, proper pH, temperature regulation, and fluid balance.
+
+Homeostasis is the body's ability to maintain relative stability of its internal conditions within appropriate physiological ranges despite continuous internal and external changes.
+
+Homeostasis does not mean that every variable remains absolutely constant. Instead, regulatory mechanisms maintain variables within suitable ranges that may change with physical activity, time, and physiological state.
+
+Important regulated variables include:
+- Body temperature.
+- Blood glucose concentration.
+- Blood pressure.
+- Electrolyte concentrations, including sodium, potassium, and calcium.
+- Fluid balance and blood volume.
+- Blood pH.
+- Oxygen and carbon dioxide levels.
+
+Homeostasis depends on coordinated activity among several systems, particularly the nervous, endocrine, cardiovascular, respiratory, and renal systems.`
+        },
+        {
+          title: "5. Feedback Mechanisms",
+          body: `The body uses regulatory mechanisms to detect changes and produce appropriate responses. Feedback mechanisms are essential for maintaining homeostasis.
+
+A basic regulatory loop includes three components:
+
+1. Receptor: Detects a change in a physiological variable and sends information.
+2. Control center: Receives and processes the information, compares it with an appropriate reference range, and determines the response.
+3. Effector: Produces the response that modifies the regulated variable.
+
+Negative feedback:
+This is the most common regulatory mechanism in the body. It counteracts the initial change and moves a variable toward its appropriate physiological range.
+
+Example: Temperature regulation. When body temperature rises, thermoreceptors detect the change. The hypothalamus processes the information and activates responses such as sweating and cutaneous vasodilation, which promote heat loss.
+
+When body temperature falls, responses such as shivering and cutaneous vasoconstriction help conserve or generate heat.
+
+Positive feedback:
+Positive feedback amplifies an initial change rather than opposing it. It generally continues until a specific physiological event is completed.
+
+Example: Childbirth. Cervical stretching stimulates neural signals that promote oxytocin release. Oxytocin increases uterine contractions, causing further cervical stretching. This cycle continues until delivery.
+
+The key difference is that negative feedback reduces deviation from a regulated range, whereas positive feedback amplifies a response until a defined outcome occurs.`
+        },
+        {
+          title: "6. Integration of Body Systems",
+          body: `Body systems do not function independently. They communicate and coordinate continuously to maintain physiological function.
+
+This integration becomes especially clear during physical activity.
+
+During exercise:
+- The nervous system coordinates movement and regulates muscle activation.
+- The musculoskeletal system produces force and maintains posture.
+- The cardiovascular system increases the delivery of blood, oxygen, and nutrients to active tissues.
+- The respiratory system increases ventilation to support gas exchange.
+- The nervous and endocrine systems contribute to regulation and adjustment of organ activity.
+- The kidneys participate in fluid and electrolyte regulation, particularly during prolonged activity and sweating.
+
+These responses demonstrate that physical performance depends on coordinated activity across multiple systems rather than muscle function alone.`
+        },
+        {
+          title: "7. Physiological Variables and Reference Ranges",
+          body: `Physiological variables are measurable indicators of body function. They are used to monitor health, evaluate responses to physical activity, and assess clinical interventions.
+
+Important examples include:
+- Heart rate: The number of heartbeats per minute.
+- Blood pressure: The pressure exerted by circulating blood against vessel walls.
+- Respiratory rate: The number of breathing cycles per minute.
+- Body temperature: An indicator of thermal regulation.
+- Peripheral oxygen saturation (SpO2): An estimate of the percentage of arterial hemoglobin bound to oxygen.
+
+Reference values vary with age, health status, fitness, medication, and environmental conditions. Measurements should therefore be interpreted in their clinical context rather than as isolated numbers.
+
+In physiotherapy, monitoring these variables can help evaluate a patient's response to exercise, identify unexpected changes, and guide decisions about modifying or stopping activity when clinically indicated.`
+        },
+        {
+          title: "8. Importance of Physiology in Physiotherapy",
+          body: `Physiology provides an essential scientific foundation for physiotherapy practice because it explains how the body responds to movement, exercise, injury, and rehabilitation.
+
+1. Muscle function: Explains muscle contraction, neural activation, force production, and factors contributing to fatigue.
+2. Cardiorespiratory responses: Helps interpret changes in heart rate, pulmonary ventilation, and oxygen consumption during physical activity.
+3. Exercise adaptation: Explains physiological changes that occur with regular physical activity in the muscular, cardiovascular, and respiratory systems.
+4. Fatigue and recovery: Provides a basis for understanding reduced exercise capacity and the importance of rest, recovery, and progressive loading.
+5. Clinical assessment: Supports interpretation of vital signs and physiological responses before, during, and after exercise.
+6. Rehabilitation planning: Helps guide the selection of exercise intensity, duration, and frequency according to functional status and rehabilitation goals.
+
+Clinical decisions should be based on comprehensive assessment, scientific evidence, and the individual patient's condition rather than theoretical principles alone.`
+        },
+        {
+          title: "9. Clinical Application: Physiological Responses to Walking",
+          body: `Case: A healthy individual begins walking at a moderate pace for ten minutes.
+
+Expected physiological responses:
+1. Skeletal muscle activity increases to generate the force required for movement.
+2. Heart rate gradually rises to support increased blood flow.
+3. Pulmonary ventilation increases to meet oxygen requirements and eliminate additional carbon dioxide.
+4. Blood flow to active muscles increases through cardiovascular regulatory mechanisms.
+5. Heat production in active muscles rises, and thermoregulatory mechanisms help maintain body temperature.
+
+Physiological interpretation:
+These changes represent coordinated adaptive responses that meet the demands of physical activity while maintaining homeostasis as effectively as possible.
+
+Physiotherapy relevance:
+A physiotherapist may monitor symptoms, heart rate, respiratory response, and oxygen saturation when clinically indicated, then adjust exercise duration and intensity according to the patient's clinical condition.`
+        }
+      ];
+
+  const objectives = ar
+    ? [
+        "تعريف علم وظائف الأعضاء وتوضيح نطاقه في العلوم الطبية.",
+        "شرح العلاقة التكاملية بين التشريح ووظائف الأعضاء.",
+        "تحديد مستويات التنظيم الوظيفي في جسم الإنسان.",
+        "تفسير مفهوم البيئة الداخلية والاتزان الداخلي.",
+        "شرح مكونات آليات التغذية الراجعة والتمييز بين أنواعها.",
+        "توضيح التكامل الوظيفي بين أجهزة الجسم.",
+        "تحديد أهم المتغيرات الفسيولوجية وطرق الاستفادة منها سريريًا.",
+        "ربط المبادئ الفسيولوجية بتقييم المرضى وبرامج العلاج الطبيعي."
+      ]
+    : [
+        "Define physiology and describe its scope in biomedical sciences.",
+        "Explain the relationship between anatomy and physiology.",
+        "Identify the levels of functional organization in the human body.",
+        "Explain the internal environment and homeostasis.",
+        "Describe feedback mechanisms and distinguish between their types.",
+        "Explain the functional integration of body systems.",
+        "Identify major physiological variables and their clinical relevance.",
+        "Relate physiological principles to patient assessment and physiotherapy."
+      ];
+
+  const terms = ar
+    ? [
+        ["علم وظائف الأعضاء", "Physiology", "دراسة وظائف الجسم والآليات التي تنظمها."],
+        ["علم التشريح", "Anatomy", "دراسة تراكيب الجسم ومواقعها وعلاقاتها."],
+        ["الخلية", "Cell", "الوحدة التركيبية والوظيفية الأساسية للحياة."],
+        ["البيئة الداخلية", "Internal Environment", "الوسط السائل الذي يحيط بخلايا الجسم."],
+        ["الاتزان الداخلي", "Homeostasis", "المحافظة على استقرار نسبي للمتغيرات الداخلية."],
+        ["التغذية الراجعة السلبية", "Negative Feedback", "آلية تقلل التغير وتعيد المتغير نحو نطاقه المناسب."],
+        ["التغذية الراجعة الإيجابية", "Positive Feedback", "آلية تعزز التغير حتى اكتمال حدث محدد."],
+        ["المستقبل", "Receptor", "عنصر يستشعر التغير في المتغير الفسيولوجي."],
+        ["مركز التحكم", "Control Center", "يعالج المعلومات وينظم الاستجابة."],
+        ["العضو المنفذ", "Effector", "ينفذ الاستجابة التنظيمية."]
+      ]
+    : [
+        ["Physiology", "علم وظائف الأعضاء", "Study of body functions and their regulatory mechanisms."],
+        ["Anatomy", "علم التشريح", "Study of body structures and their relationships."],
+        ["Cell", "الخلية", "The basic structural and functional unit of life."],
+        ["Internal Environment", "البيئة الداخلية", "The fluid environment surrounding body cells."],
+        ["Homeostasis", "الاتزان الداخلي", "Relative stability of internal physiological conditions."],
+        ["Negative Feedback", "التغذية الراجعة السلبية", "A mechanism that counteracts a change."],
+        ["Positive Feedback", "التغذية الراجعة الإيجابية", "A mechanism that amplifies a change until an event is completed."],
+        ["Receptor", "المستقبل", "Detects a change in a physiological variable."],
+        ["Control Center", "مركز التحكم", "Processes information and coordinates a response."],
+        ["Effector", "العضو المنفذ", "Carries out the regulatory response."]
+      ];
+
+  const questions = ar
+    ? [
+        {
+          question: "ما الهدف الأساسي من علم وظائف الأعضاء؟",
+          options: [
+            "دراسة شكل الأعضاء ومواقعها فقط",
+            "دراسة وظائف الجسم والآليات التي تنظمها",
+            "تصنيف الأمراض حسب شدتها",
+            "دراسة تركيب العظام فقط"
+          ],
+          answer: 1,
+          explanation: "يدرس علم وظائف الأعضاء كيفية عمل الخلايا والأنسجة والأعضاء والأجهزة، والآليات التي تنظم وظائفها."
+        },
+        {
+          question: "ما العلاقة الصحيحة بين التشريح وعلم وظائف الأعضاء؟",
+          options: [
+            "لا توجد علاقة بينهما",
+            "التشريح يدرس الوظيفة والفسيولوجيا تدرس التركيب",
+            "التشريح يدرس التركيب والفسيولوجيا تدرس الوظيفة",
+            "كلاهما يدرس الأمراض فقط"
+          ],
+          answer: 2,
+          explanation: "يدرس التشريح بنية الجسم، بينما تدرس الفسيولوجيا وظائف هذه البنى، وهما مجالان متكاملان."
+        },
+        {
+          question: "ما الوحدة التركيبية والوظيفية الأساسية للحياة؟",
+          options: ["النسيج", "العضو", "الخلية", "الجهاز"],
+          answer: 2,
+          explanation: "الخلية هي أصغر وحدة حية تؤدي الوظائف الأساسية اللازمة للحياة."
+        },
+        {
+          question: "أي مما يلي يمثل المستوى الذي يتكون من مجموعة أنسجة تعمل معًا؟",
+          options: ["المستوى الكيميائي", "المستوى الخلوي", "مستوى العضو", "مستوى الكائن الحي"],
+          answer: 2,
+          explanation: "يتكون العضو من نوعين أو أكثر من الأنسجة التي تتعاون لأداء وظيفة محددة."
+        },
+        {
+          question: "ما المقصود بالاتزان الداخلي؟",
+          options: [
+            "إيقاف جميع التغيرات داخل الجسم",
+            "المحافظة على استقرار نسبي للبيئة الداخلية",
+            "منع الجسم من الاستجابة للتمارين",
+            "ثبات جميع المتغيرات عند قيمة واحدة"
+          ],
+          answer: 1,
+          explanation: "الاتزان الداخلي يعني تنظيم المتغيرات الفسيولوجية ضمن نطاقات مناسبة، وليس منع التغير بصورة مطلقة."
+        },
+        {
+          question: "أي آلية تغذية راجعة تُعد الأكثر شيوعًا في جسم الإنسان؟",
+          options: [
+            "التغذية الراجعة الإيجابية",
+            "التغذية الراجعة السلبية",
+            "التغذية العشوائية",
+            "لا توجد آليات تغذية راجعة"
+          ],
+          answer: 1,
+          explanation: "التغذية الراجعة السلبية هي الآلية الأكثر شيوعًا؛ لأنها تقاوم التغير وتساعد على المحافظة على الاتزان الداخلي."
+        },
+        {
+          question: "ما الجزء الذي يستشعر التغير في حلقة التغذية الراجعة؟",
+          options: ["العضو المنفذ", "المستقبل", "النسيج العضلي", "الجهاز التنفسي"],
+          answer: 1,
+          explanation: "المستقبل يستشعر التغير ويرسل المعلومات إلى مركز التحكم."
+        },
+        {
+          question: "أي مما يلي يمثل مثالًا على التغذية الراجعة الإيجابية؟",
+          options: [
+            "التعرق عند ارتفاع درجة الحرارة",
+            "تضيق الأوعية عند البرد",
+            "انقباضات الرحم أثناء الولادة",
+            "تنظيم مستوى الجلوكوز"
+          ],
+          answer: 2,
+          explanation: "تؤدي انقباضات الرحم إلى مزيد من تمدد عنق الرحم، مما يعزز الانقباضات حتى اكتمال الولادة."
+        },
+        {
+          question: "لماذا يزداد معدل ضربات القلب أثناء المشي؟",
+          options: [
+            "لتقليل تدفق الدم إلى العضلات",
+            "لدعم زيادة احتياجات الأنسجة النشطة من الدم والأكسجين",
+            "لإيقاف التهوية الرئوية",
+            "لمنع إنتاج الحرارة"
+          ],
+          answer: 1,
+          explanation: "يساعد ارتفاع معدل ضربات القلب على دعم النتاج القلبي وتوصيل الدم إلى الأنسجة النشطة أثناء النشاط البدني."
+        },
+        {
+          question: "كيف يستفيد اختصاصي العلاج الطبيعي من علم وظائف الأعضاء؟",
+          options: [
+            "تحديد لون الملابس العلاجية",
+            "فهم الاستجابات الفسيولوجية للحركة والتمارين ومراقبتها",
+            "الاستغناء عن التقييم السريري",
+            "تحديد التشخيص اعتمادًا على معدل القلب وحده"
+          ],
+          answer: 1,
+          explanation: "يساعد علم وظائف الأعضاء على تفسير استجابة الجسم للنشاط البدني ودعم التقييم والتخطيط العلاجي."
+        }
+      ]
+    : [
+        {
+          question: "What is the primary purpose of physiology?",
+          options: [
+            "To study organ shapes and locations only",
+            "To study body functions and their regulatory mechanisms",
+            "To classify diseases by severity",
+            "To study bone structure only"
+          ],
+          answer: 1,
+          explanation: "Physiology examines how cells, tissues, organs, and systems function and how these functions are regulated."
+        },
+        {
+          question: "Which statement correctly describes anatomy and physiology?",
+          options: [
+            "They are unrelated sciences",
+            "Anatomy studies function and physiology studies structure",
+            "Anatomy studies structure and physiology studies function",
+            "Both study diseases only"
+          ],
+          answer: 2,
+          explanation: "Anatomy examines body structures, whereas physiology examines how those structures function."
+        },
+        {
+          question: "What is the basic structural and functional unit of life?",
+          options: ["Tissue", "Organ", "Cell", "Organ system"],
+          answer: 2,
+          explanation: "The cell is the smallest living unit capable of performing the essential functions of life."
+        },
+        {
+          question: "Which level consists of multiple tissues working together?",
+          options: ["Chemical level", "Cellular level", "Organ level", "Organism level"],
+          answer: 2,
+          explanation: "An organ consists of two or more tissue types that cooperate to perform a specific function."
+        },
+        {
+          question: "What does homeostasis mean?",
+          options: [
+            "Elimination of all internal changes",
+            "Maintenance of relative stability in the internal environment",
+            "Prevention of responses to exercise",
+            "Keeping all variables at one exact value"
+          ],
+          answer: 1,
+          explanation: "Homeostasis regulates physiological variables within appropriate ranges rather than preventing all changes."
+        },
+        {
+          question: "Which feedback mechanism is most common in the human body?",
+          options: [
+            "Positive feedback",
+            "Negative feedback",
+            "Random feedback",
+            "No feedback mechanisms"
+          ],
+          answer: 1,
+          explanation: "Negative feedback is the most common mechanism because it counteracts changes and supports homeostasis."
+        },
+        {
+          question: "Which component detects a change in a feedback loop?",
+          options: ["Effector", "Receptor", "Muscle tissue", "Respiratory system"],
+          answer: 1,
+          explanation: "The receptor detects a change and sends information to the control center."
+        },
+        {
+          question: "Which is an example of positive feedback?",
+          options: [
+            "Sweating when body temperature rises",
+            "Vasoconstriction in cold conditions",
+            "Uterine contractions during childbirth",
+            "Regulation of blood glucose"
+          ],
+          answer: 2,
+          explanation: "Uterine contractions promote further cervical stretching, which strengthens contractions until delivery."
+        },
+        {
+          question: "Why does heart rate increase during walking?",
+          options: [
+            "To reduce blood flow to muscles",
+            "To support increased blood and oxygen demands of active tissues",
+            "To stop pulmonary ventilation",
+            "To prevent heat production"
+          ],
+          answer: 1,
+          explanation: "An increased heart rate helps support cardiac output and blood delivery to active tissues."
+        },
+        {
+          question: "How does physiology benefit physiotherapists?",
+          options: [
+            "By selecting treatment clothing",
+            "By explaining and monitoring physiological responses to movement and exercise",
+            "By eliminating the need for clinical assessment",
+            "By diagnosing patients using heart rate alone"
+          ],
+          answer: 1,
+          explanation: "Physiology helps clinicians interpret responses to physical activity and supports assessment and rehabilitation planning."
+        }
+      ];
+
+  return (
+    <main className="mx-auto max-w-5xl space-y-8 px-4 py-10" dir={ar ? "rtl" : "ltr"}>
+      <header className="space-y-4">
+        <p className="text-sm font-semibold text-blue-600">
+          {ar ? "علم وظائف الأعضاء | المستوى التمهيدي" : "Human Physiology | Introductory Level"}
+        </p>
+        <h1 className="text-3xl font-bold leading-tight">
+          {ar ? "مقدمة في علم وظائف الأعضاء" : "Introduction to Human Physiology"}
+        </h1>
+        <p className="text-lg leading-8 text-gray-600">
+          {ar
+            ? "مدخل علمي لفهم وظائف جسم الإنسان، وتنظيم البيئة الداخلية، والتكامل بين أجهزة الجسم، وتطبيق المبادئ الفسيولوجية في العلاج الطبيعي."
+            : "A scientific introduction to human body functions, internal regulation, the integration of body systems, and the application of physiological principles in physiotherapy."}
+        </p>
+        <div className="flex flex-wrap gap-2">
+          {[
+            ar ? "المفاهيم الأساسية" : "Core Concepts",
+            ar ? "الاتزان الداخلي" : "Homeostasis",
+            ar ? "التكامل الوظيفي" : "System Integration",
+            ar ? "التطبيق السريري" : "Clinical Application"
+          ].map((tag) => (
+            <span key={tag} className="rounded-full bg-blue-50 px-3 py-1 text-sm text-blue-700">
+              {tag}
+            </span>
+          ))}
+        </div>
+      </header>
+
+      <section className="rounded-2xl border p-6 space-y-4">
+        <h2 className="text-xl font-bold">
+          {ar ? "أهداف التعلم" : "Learning Objectives"}
+        </h2>
+        <p className="leading-7 text-gray-600">
+          {ar
+            ? "بعد إكمال هذا الدرس، يُتوقع أن يكون الطالب قادرًا على:"
+            : "After completing this lesson, the student should be able to:"}
+        </p>
+        <ul className="list-disc space-y-2 pr-5 leading-7">
+          {objectives.map((item, index) => (
+            <li key={index}>{item}</li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="space-y-5">
+        <h2 className="text-2xl font-bold">
+          {ar ? "المحتوى العلمي" : "Academic Content"}
+        </h2>
+        {content.map((item, index) => (
+          <article key={index} className="rounded-2xl border p-6 space-y-3">
+            <h3 className="text-xl font-bold leading-8">{item.title}</h3>
+            <p className="whitespace-pre-line leading-8 text-gray-700">
+              {item.body}
+            </p>
+          </article>
+        ))}
+      </section>
+
+      <section className="rounded-2xl border p-6 space-y-5">
+        <h2 className="text-xl font-bold">
+          {ar ? "رسم توضيحي: حلقة التغذية الراجعة" : "Diagram: The Feedback Loop"}
+        </h2>
+        <p className="leading-7 text-gray-600">
+          {ar
+            ? "توضح العناصر الأساسية التي تعمل معًا لاكتشاف التغير وتنظيم الاستجابة الفسيولوجية."
+            : "The diagram illustrates the main components involved in detecting a change and coordinating a physiological response."}
+        </p>
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+          {[
+            {
+              title: ar ? "1. المستقبل" : "1. Receptor",
+              body: ar ? "يكتشف التغير ويرسل المعلومات." : "Detects the change and sends information."
+            },
+            {
+              title: ar ? "2. مركز التحكم" : "2. Control Center",
+              body: ar ? "يعالج المعلومات ويحدد الاستجابة." : "Processes information and determines the response."
+            },
+            {
+              title: ar ? "3. العضو المنفذ" : "3. Effector",
+              body: ar ? "ينفذ الاستجابة التنظيمية." : "Carries out the regulatory response."
+            }
+          ].map((item, index) => (
+            <div key={index} className="rounded-xl bg-blue-50 p-4 text-center space-y-2">
+              <div className="font-bold text-blue-800">{item.title}</div>
+              <p className="text-sm leading-6 text-gray-700">{item.body}</p>
+            </div>
+          ))}
+        </div>
+        <p className="text-center text-sm font-semibold text-blue-700">
+          {ar
+            ? "المستقبل ← مركز التحكم ← العضو المنفذ ← الاستجابة"
+            : "Receptor → Control Center → Effector → Response"}
+        </p>
+        <p className="text-sm leading-7 text-gray-600">
+          {ar
+            ? "في التغذية الراجعة السلبية، تساعد الاستجابة على تقليل التغير الأولي وإعادة المتغير نحو نطاقه المناسب."
+            : "In negative feedback, the response counteracts the initial change and moves the regulated variable toward its appropriate range."}
+        </p>
+      </section>
+
+      <section className="rounded-2xl border p-6 space-y-4">
+        <h2 className="text-xl font-bold">
+          {ar ? "جدول المصطلحات العلمية" : "Scientific Terminology"}
+        </h2>
+        <div className="overflow-x-auto">
+          <table className="w-full min-w-[520px] text-sm">
+            <thead>
+              <tr className="border-b text-right">
+                <th className="p-3">{ar ? "المصطلح" : "Term"}</th>
+                <th className="p-3">{ar ? "باللغة الأخرى" : "Translation"}</th>
+                <th className="p-3">{ar ? "التعريف" : "Definition"}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {terms.map((term, index) => (
+                <tr key={index} className="border-b last:border-0">
+                  <td className="p-3 font-semibold">{term[0]}</td>
+                  <td className="p-3">{term[1]}</td>
+                  <td className="p-3 leading-6">{term[2]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className="rounded-2xl border p-6 space-y-5">
+        <h2 className="text-xl font-bold">
+          {ar ? "اختبر فهمك" : "Test Your Understanding"}
+        </h2>
+        <p className="text-sm leading-6 text-gray-600">
+          {ar
+            ? "اختر الإجابة المناسبة، ثم افتح قسم التفسير لمراجعة المفهوم العلمي."
+            : "Select the best answer, then open the explanation to review the underlying concept."}
+        </p>
+        {questions.map((q, index) => (
+          <div key={index} className="space-y-3 border-b pb-5 last:border-0">
+            <p className="font-semibold leading-7">
+              {index + 1}. {q.question}
+            </p>
+            <ol className="list-[upper-alpha] space-y-2 pr-6 leading-7">
+              {q.options.map((option, optionIndex) => (
+                <li key={optionIndex}>{option}</li>
+              ))}
+            </ol>
+            <details className="rounded-lg bg-gray-50 p-3">
+              <summary className="cursor-pointer font-semibold">
+                {ar ? "إظهار الإجابة والتفسير" : "Show Answer and Explanation"}
+              </summary>
+              <p className="mt-3 leading-7">
+                <strong>{ar ? "الإجابة الصحيحة: " : "Correct answer: "}</strong>
+                {q.options[q.answer]}
+              </p>
+              <p className="mt-2 leading-7 text-gray-600">{q.explanation}</p>
+            </details>
+          </div>
+        ))}
+      </section>
+
+      <section className="rounded-2xl border p-6 space-y-4">
+        <h2 className="text-xl font-bold">
+          {ar ? "المراجع العلمية" : "Scientific References"}
+        </h2>
+        <ol className="list-decimal space-y-3 pr-5 text-sm leading-7 text-gray-700">
+          <li>
+            Hall, J. E., & Hall, M. E. (2021). <em>Guyton and Hall Textbook of Medical Physiology</em> (14th ed.). Elsevier.
+          </li>
+          <li>
+            OpenStax. (2022). <em>Anatomy and Physiology 2e</em>. Rice University.
+            <a className="break-all text-blue-600 underline" href="https://openstax.org/details/books/anatomy-and-physiology-2e" target="_blank" rel="noreferrer">
+              {" "}OpenStax textbook
+            </a>
+          </li>
+          <li>
+            Silverthorn, D. U. (2019). <em>Human Physiology: An Integrated Approach</em> (8th ed.). Pearson.
+          </li>
+        </ol>
+        <p className="text-xs leading-6 text-gray-500">
+          {ar
+            ? "تُستخدم هذه المراجع للتوسع والتحقق من المفاهيم. ينبغي مطابقة أرقام الصفحات والفصول مع النسخة المعتمدة من كل كتاب."
+            : "These references support further study and verification. Page and chapter numbers should be checked against the specific edition used."}
+        </p>
+      </section>
+    </main>
+  );
+}
+
   const content = ar
     ? [
         {
