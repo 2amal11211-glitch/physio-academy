@@ -1,0 +1,155 @@
+from pathlib import Path
+
+COMPONENT = Path("src/components/physiology-lesson.tsx")
+
+TSX = r'''import Link from "next/link";
+
+type P = [string, string];
+type Lesson = { title: P; fig: P; parts: [P, P][]; quiz: [P, P[], number][]; refs: string };
+
+const lessons: Record<string, Lesson> = {
+  "topic-2": {
+    title: ["فسيولوجيا الخلية والاتزان الداخلي", "Cell Physiology and Homeostasis"],
+    fig: ["غشاء الخلية: طبقتان من الدهون الفسفورية يخترقهما بروتين ناقل (بالذهبي).", "Cell membrane: a phospholipid bilayer crossed by a transport protein (gold)."],
+    parts: [
+      [["غشاء الخلية", "Cell membrane"], ["طبقة مزدوجة من الدهون الفسفورية تتخللها بروتينات وكوليسترول. رؤوسها محبة للماء وذيولها كارهة له. وهو منفذ انتقائي: تعبره الغازات والجزيئات الصغيرة الذائبة في الدهون بسهولة، وتحتاج الأيونات والجلوكوز إلى قنوات أو نواقل.", "A phospholipid bilayer with proteins and cholesterol: hydrophilic heads, hydrophobic tails. It is selectively permeable: gases and small lipid-soluble molecules cross easily, while ions and glucose need channels or transporters."]],
+      [["العضيات", "Organelles"], ["النواة تحفظ المادة الوراثية. الميتوكوندريا تنتج معظم ATP بوجود الأكسجين. الريبوسومات تبني البروتين، وجهاز جولجي يعدله ويغلفه، والليسوسومات تهضم الفضلات. والشبكة الساركوبلازمية تخزن الكالسيوم في العضلات.", "The nucleus stores DNA. Mitochondria make most ATP using oxygen. Ribosomes build proteins, the Golgi apparatus modifies and packages them, lysosomes digest waste, and the sarcoplasmic reticulum stores muscle calcium."]],
+      [["النقل عبر الغشاء", "Membrane transport"], ["النقل السلبي (الانتشار، الانتشار المسهل، الأسموزية) يتبع التدرج ولا يستهلك طاقة مباشرة. النقل النشط يحرك المواد عكس تدرجها بالطاقة، ومضخة الصوديوم والبوتاسيوم تخرج 3 أيونات صوديوم وتدخل أيونَي بوتاسيوم لكل ATP. وتنتقل الجزيئات الكبيرة بالإدخال والإخراج الخلوي.", "Passive transport (diffusion, facilitated diffusion, osmosis) follows gradients. Active transport uses energy: the sodium-potassium pump moves 3 Na+ out and 2 K+ in per ATP. Large molecules move by endocytosis and exocytosis."]],
+      [["جهد الراحة", "Resting potential"], ["داخل الخلية سالب مقارنة بخارجها: نحو −70 ملي فولت في كثير من العصبونات و−90 في العضلات الهيكلية. ينشأ أساسًا من نفاذية الغشاء للبوتاسيوم وتدرجات الأيونات التي تحافظ عليها المضخة.", "The cell interior is negative: about −70 mV in many neurons and −90 mV in skeletal muscle, mainly due to potassium permeability and pump-maintained gradients."]],
+      [["الاتزان الداخلي", "Homeostasis"], ["حلقة التحكم: مستقبِل يرصد التغير، ومركز تحكم يقارنه بالقيمة المرجعية، ومنفذ يصححه. التغذية الراجعة السلبية تعاكس التغير مثل تنظيم الحرارة والجلوكوز، والإيجابية تعززه مثل انقباضات الولادة.", "A receptor detects change, a control center compares it with a set point, and an effector corrects it. Negative feedback opposes change (temperature, glucose); positive feedback amplifies it (labor contractions)."]],
+      [["في العلاج الطبيعي", "In physiotherapy"], ["يرفع التمرين استهلاك ATP وإنتاج الحرارة، فتزيد التهوية وتدفق الدم والتعرق. ومراقبة هذه الاستجابات تساعد على معرفة متى يلزم إيقاف التمرين وإعادة تقييم المريض.", "Exercise raises ATP demand and heat, increasing ventilation, blood flow, and sweating. Monitoring these helps decide when to stop and reassess."]],
+    ],
+    quiz: [
+      [["أي العمليات تستهلك ATP مباشرة؟", "Which uses ATP directly?"], [["الانتشار", "Diffusion"], ["مضخة الصوديوم والبوتاسيوم", "Na+/K+ pump"], ["الأسموزية", "Osmosis"]], 1],
+      [["أين يُنتج معظم ATP؟", "Where is most ATP made?"], [["الميتوكوندريا", "Mitochondria"], ["النواة", "Nucleus"], ["جهاز جولجي", "Golgi"]], 0],
+    ],
+    refs: "OpenStax, Anatomy and Physiology 2e, ch. 1 and 3.",
+  },
+  "topic-3": {
+    title: ["فسيولوجيا الجهاز العصبي", "Nervous System Physiology"],
+    fig: ["العصبون: التغصنات وجسم الخلية (يسارًا)، ثم المحور المغطى بالميالين، ثم النهايات المحورية.", "Neuron: dendrites and cell body (left), myelinated axon, then axon terminals."],
+    parts: [
+      [["التنظيم", "Organization"], ["الجهاز المركزي يشمل الدماغ والحبل الشوكي، والطرفي يشمل الأعصاب والعقد. ومن الطرفي الجهاز الجسدي للحركة الإرادية، والذاتي بقسميه الودي ونظير الودي.", "The CNS is the brain and spinal cord; the PNS is nerves and ganglia, including the somatic system and the autonomic sympathetic and parasympathetic divisions."]],
+      [["جهد الفعل", "Action potential"], ["عند بلوغ العتبة (نحو −55 ملي فولت) تنفتح قنوات الصوديوم فيدخل ويزول الاستقطاب، ثم يخرج البوتاسيوم فيعود الاستقطاب. وهو يتبع قانون الكل أو لا شيء، وتليه فترة عصيان تحدد اتجاه السيال.", "At threshold (about −55 mV) sodium channels open and the membrane depolarizes; potassium efflux repolarizes it. It is all-or-none, and the refractory period keeps the impulse moving one way."]],
+      [["التوصيل والمشبك", "Conduction and synapse"], ["يسرّع الميالين التوصيل لأن السيال يقفز بين عقد رانفييه. عند النهاية المحورية يدخل الكالسيوم فيتحرر الناقل العصبي ويرتبط بمستقبلات الخلية التالية، فيثيرها أو يثبطها.", "Myelin speeds conduction as impulses jump between nodes of Ranvier. At the terminal, calcium entry releases neurotransmitter that excites or inhibits the next cell."]],
+      [["الإحساس والمنعكسات", "Sensation and reflexes"], ["المغزل العضلي يستشعر طول العضلة وسرعة تغيره، وعضو جولجي الوتري يستشعر الشد. ومنعكس التمدد، مثل منعكس الرضفة، قوسه أحادي المشبك: مستقبِل ثم عصبون حسي ثم عصبون حركي ثم العضلة.", "Muscle spindles sense length and its rate of change; Golgi tendon organs sense tension. The stretch reflex, such as the knee jerk, is monosynaptic: receptor, sensory neuron, motor neuron, muscle."]],
+      [["التحكم الحركي", "Motor control"], ["القشرة الحركية تبدأ الحركة الإرادية، والعقد القاعدية تساعد على اختيارها وبدئها، والمخيخ يصحح دقتها وتوقيتها.", "The motor cortex initiates voluntary movement, the basal ganglia help select and start it, and the cerebellum refines accuracy and timing."]],
+      [["في العلاج الطبيعي", "In physiotherapy"], ["يعتمد التأهيل العصبي على اللدونة العصبية، ويدعمها التكرار والتدريب الموجه للمهمة. وفحص الإحساس والمنعكسات والتوتر العضلي يساعد على تحديد موضع الخلل ضمن تقييم متكامل.", "Neurorehabilitation relies on neuroplasticity, supported by repetitive task-specific practice. Testing sensation, reflexes, and tone helps localize problems within a full assessment."]],
+    ],
+    quiz: [
+      [["دخول أي أيون يسبب زوال الاستقطاب؟", "Which ion entry causes depolarization?"], [["البوتاسيوم", "Potassium"], ["الصوديوم", "Sodium"], ["الكلوريد", "Chloride"]], 1],
+      [["ماذا يستشعر المغزل العضلي؟", "What does the muscle spindle sense?"], [["طول العضلة", "Muscle length"], ["الحرارة", "Temperature"], ["الضوء", "Light"]], 0],
+    ],
+    refs: "OpenStax, Anatomy and Physiology 2e, ch. 12-16.",
+  },
+  "topic-4": {
+    title: ["فسيولوجيا العضلات", "Muscle Physiology"],
+    fig: ["القسيم العضلي: خيوط الأكتين (بالكحلي) تنزلق على الميوسين (بالذهبي) بين خطّي Z.", "Sarcomere: actin (navy) slides over myosin (gold) between Z lines."],
+    parts: [
+      [["التركيب", "Structure"], ["العضلة حزم من الألياف، وكل ليف يحوي لييفات مكونة من قسيمات متتالية. القسيم هو وحدة الانقباض، ويمتد بين خطّي Z.", "Muscle contains bundles of fibers; each fiber holds myofibrils made of sarcomeres. The sarcomere, between two Z lines, is the contractile unit."]],
+      [["اقتران الإثارة بالانقباض", "Excitation-contraction coupling"], ["يتحرر الأستيل كولين في الوصلة العصبية العضلية، فينتقل جهد الفعل عبر الأنابيب المستعرضة، ويخرج الكالسيوم من الشبكة الساركوبلازمية ويرتبط بالتروبونين فتنكشف مواقع ارتباط الميوسين.", "Acetylcholine at the neuromuscular junction triggers an action potential down T tubules; calcium released from the sarcoplasmic reticulum binds troponin, exposing myosin binding sites."]],
+      [["الخيوط المنزلقة", "Sliding filaments"], ["ترتبط رؤوس الميوسين بالأكتين وتسحبه ثم تنفصل بارتباط ATP جديد. تقصر المنطقة I والمنطقة H، ويبقى طول الشريط A ثابتًا.", "Myosin heads attach to actin, pull, and detach when new ATP binds. The I band and H zone shorten; the A band stays the same."]],
+      [["الطاقة وأنواع الألياف", "Energy and fiber types"], ["فوسفات الكرياتين للجهد القصير جدًا، ثم تحلل الجلوكوز، ثم الأكسدة الهوائية للجهد الطويل. ألياف النوع I بطيئة ومقاومة للتعب، وIIa سريعة ومقاومة نسبيًا، وIIx أسرع وأسرع تعبًا.", "Creatine phosphate fuels very brief effort, then glycolysis, then oxidative metabolism. Type I fibers are slow and fatigue-resistant, IIa fast and fairly resistant, IIx fastest and fatigable."]],
+      [["القوة وأنواع الانقباض", "Force and contraction types"], ["تزداد القوة بتجنيد وحدات حركية أكثر، من الأصغر إلى الأكبر، وبزيادة معدل إطلاقها. والانقباض إما ثابت (متساوي الطول) أو متحرك: مركزي تقصر فيه العضلة، أو لامركزي تطول.", "Force rises by recruiting motor units, small to large, and increasing firing rate. Contractions are isometric, concentric (shortening), or eccentric (lengthening)."]],
+      [["في العلاج الطبيعي", "In physiotherapy"], ["تحسن القوة في الأسابيع الأولى يعود أساسًا للتكيف العصبي، ثم يتضح التضخم. والتمرين اللامركزي غير المعتاد قد يسبب ألمًا متأخرًا، فيُدرّج الحمل بحسب حالة المريض.", "Early strength gains are mainly neural, with hypertrophy becoming clearer later. Unfamiliar eccentric work can cause delayed soreness, so load is progressed to the patient."]],
+    ],
+    quiz: [
+      [["بماذا يرتبط الكالسيوم في العضلة الهيكلية؟", "What does calcium bind in skeletal muscle?"], [["التروبونين", "Troponin"], ["الكولاجين", "Collagen"], ["الميالين", "Myelin"]], 0],
+      [["أي الألياف أكثر مقاومة للتعب؟", "Which fiber type resists fatigue most?"], [["IIx", "IIx"], ["IIa", "IIa"], ["I", "I"]], 2],
+    ],
+    refs: "OpenStax, Anatomy and Physiology 2e, ch. 10.",
+  },
+};
+
+const navy = "#243746";
+const gold = "#b18b56";
+
+function Figure({ topic }: { topic: string }) {
+  return (
+    <svg viewBox="0 0 400 160" style={{ width: "100%", maxWidth: 560 }} aria-hidden="true" fill="none" stroke={navy} strokeWidth="3">
+      {topic === "topic-2" && (
+        <>
+          {Array.from({ length: 18 }, (_, i) => 20 + i * 21).filter((x) => x < 170 || x > 230).map((x) => (
+            <g key={x}>
+              <circle cx={x} cy="45" r="8" /><path d={`M${x} 53v24`} />
+              <circle cx={x} cy="115" r="8" /><path d={`M${x} 107v-24`} />
+            </g>
+          ))}
+          <path d="M180 30q20 20 0 50t0 50M220 30q-20 20 0 50t0 50" stroke={gold} strokeWidth="10" />
+        </>
+      )}
+      {topic === "topic-3" && (
+        <>
+          <circle cx="70" cy="80" r="28" /><circle cx="70" cy="80" r="8" fill={navy} />
+          <path d="M45 65L15 35M42 82H8M48 100L20 130M70 52V20M98 80H330M330 80l45-35M330 80h55M330 80l45 35" />
+          {[120, 175, 230, 285].map((x) => <rect key={x} x={x} y="68" width="38" height="24" rx="10" fill={gold} stroke="none" />)}
+        </>
+      )}
+      {topic === "topic-4" && (
+        <>
+          <path d="M30 20v120M370 20v120" strokeWidth="6" />
+          <path d="M30 40h120M30 80h120M30 120h120M250 40h120M250 80h120M250 120h120" />
+          <path d="M100 60h200M100 100h200" stroke={gold} strokeWidth="10" />
+        </>
+      )}
+    </svg>
+  );
+}
+
+export function PhysiologyLesson({ locale, topic }: { locale: string; topic: string }) {
+  const ar = locale === "ar";
+  const i = ar ? 0 : 1;
+  const lesson = lessons[topic];
+  return (
+    <main dir={ar ? "rtl" : "ltr"}>
+      <section className="page-hero">
+        <div className="container">
+          <div className="breadcrumb">
+            <Link href={`/${locale}/human-physiology`}>{ar ? "علم وظائف الأعضاء" : "Human Physiology"}</Link>
+          </div>
+          <h1>{lesson ? lesson.title[i] : ar ? "هذا الدرس قيد الإعداد" : "This lesson is in preparation"}</h1>
+        </div>
+      </section>
+      {lesson && (
+        <div className="container content-layout">
+          <article className="content-main">
+            <figure style={{ margin: 0, padding: 18, background: "#f4efe4", textAlign: "center" }}>
+              <Figure topic={topic} />
+              <figcaption style={{ fontSize: 13 }}>{lesson.fig[i]}</figcaption>
+            </figure>
+            {lesson.parts.map(([title, body]) => (
+              <section key={title[1]}>
+                <h2>{title[i]}</h2>
+                <p>{body[i]}</p>
+              </section>
+            ))}
+            <h2>{ar ? "اختبر فهمك" : "Check Your Understanding"}</h2>
+            {lesson.quiz.map(([q, options, answer]) => (
+              <div key={q[1]}>
+                <h3>{q[i]}</h3>
+                <ul>{options.map((o) => <li key={o[1]}>{o[i]}</li>)}</ul>
+                <details>
+                  <summary>{ar ? "إظهار الإجابة" : "Show answer"}</summary>
+                  <p>{options[answer][i]}</p>
+                </details>
+              </div>
+            ))}
+            <h2>{ar ? "المراجع" : "References"}</h2>
+            <p>{lesson.refs}</p>
+            <p>{ar ? "محتوى تعليمي يحتاج إلى مراجعة أكاديمية." : "Educational content that requires academic review."}</p>
+          </article>
+          <aside className="content-aside">
+            <h3>{ar ? "محاور الدرس" : "Contents"}</h3>
+            <ol>{lesson.parts.map(([title]) => <li key={title[1]}>{title[i]}</li>)}</ol>
+          </aside>
+        </div>
+      )}
+    </main>
+  );
+}
+'''
+
+if not COMPONENT.exists():
+    raise SystemExit("STOP: run add-lesson.py first")
+COMPONENT.write_text(TSX, encoding="utf-8")
+print("OK")
