@@ -42,6 +42,13 @@ const lessons: Record<string, Lesson> = {
         "Cellular function is directly related to the body's response to exercise and rehabilitation. During exercise, muscle cells require more ATP and increase oxygen consumption, carbon dioxide production, and heat generation. The body responds by increasing ventilation, directing more blood to active muscles, and producing sweat to help maintain homeostasis. Muscle recovery after injury also depends on protein synthesis, membrane and tissue repair, and adaptation to training loads. Understanding membrane transport, ion gradients, and organelle function helps explain neuromuscular responses to exercise. In clinical practice, symptoms, vital signs, and exercise tolerance should be monitored, and activity intensity adjusted to the patient's condition."
       ]],
     ],
+    quiz: [
+      [["أي العمليات تستهلك ATP مباشرة؟", "Which process directly uses ATP?"], [["الانتشار", "Diffusion"], ["مضخة الصوديوم والبوتاسيوم", "Sodium-potassium pump"], ["الأسموزية", "Osmosis"]], 1],
+      [["أين يُنتج معظم ATP؟", "Where is most ATP produced?"], [["الميتوكوندريا", "Mitochondria"], ["النواة", "Nucleus"], ["جهاز جولجي", "Golgi apparatus"]], 0],
+    ],
+    refs: "OpenStax, Anatomy and Physiology 2e, Chapters 1 and 3.",
+  },
+  "topic-4": {
 
   "topic-4": {
     title: ["فسيولوجيا العضلات", "Muscle Physiology"],
