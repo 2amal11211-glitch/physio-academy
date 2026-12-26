@@ -636,46 +636,75 @@ A physiotherapist may monitor symptoms, heart rate, respiratory response, and ox
         ))}
       </section>
 
+  
       <section className="rounded-2xl border p-6 space-y-5">
         <h2 className="text-xl font-bold">
-          {ar ? "رسم توضيحي: حلقة التغذية الراجعة" : "Diagram: The Feedback Loop"}
+          {ar ? "آلية التغذية الراجعة السلبية: تنظيم حرارة الجسم" : "Negative Feedback: Body Temperature Regulation"}
         </h2>
-        <p className="leading-7 text-gray-600">
-          {ar
-            ? "توضح العناصر الأساسية التي تعمل معًا لاكتشاف التغير وتنظيم الاستجابة الفسيولوجية."
-            : "The diagram illustrates the main components involved in detecting a change and coordinating a physiological response."}
-        </p>
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
-          {[
-            {
-              title: ar ? "1. المستقبل" : "1. Receptor",
-              body: ar ? "يكتشف التغير ويرسل المعلومات." : "Detects the change and sends information."
-            },
-            {
-              title: ar ? "2. مركز التحكم" : "2. Control Center",
-              body: ar ? "يعالج المعلومات ويحدد الاستجابة." : "Processes information and determines the response."
-            },
-            {
-              title: ar ? "3. العضو المنفذ" : "3. Effector",
-              body: ar ? "ينفذ الاستجابة التنظيمية." : "Carries out the regulatory response."
-            }
-          ].map((item, index) => (
-            <div key={index} className="rounded-xl bg-blue-50 p-4 text-center space-y-2">
-              <div className="font-bold text-blue-800">{item.title}</div>
-              <p className="text-sm leading-6 text-gray-700">{item.body}</p>
-            </div>
-          ))}
-        </div>
-        <p className="text-center text-sm font-semibold text-blue-700">
-          {ar
-            ? "المستقبل ← مركز التحكم ← العضو المنفذ ← الاستجابة"
-            : "Receptor → Control Center → Effector → Response"}
-        </p>
         <p className="text-sm leading-7 text-gray-600">
           {ar
-            ? "في التغذية الراجعة السلبية، تساعد الاستجابة على تقليل التغير الأولي وإعادة المتغير نحو نطاقه المناسب."
-            : "In negative feedback, the response counteracts the initial change and moves the regulated variable toward its appropriate range."}
+            ? "يوضح المخطط كيف يستجيب الجسم لارتفاع درجة حرارته ويعيدها نحو النطاق الطبيعي."
+            : "This diagram shows how the body responds to increased temperature and returns it toward its normal range."}
         </p>
+
+        <div className="overflow-x-auto">
+          <svg viewBox="0 0 1000 350" className="w-full min-w-[720px]" role="img" aria-label={ar ? "مخطط التغذية الراجعة السلبية لتنظيم الحرارة" : "Negative feedback diagram for temperature regulation"}>
+            <defs>
+              <marker id="physio-arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                <path d="M0,0 L0,6 L9,3 z" fill="#2563eb" />
+              </marker>
+              <marker id="physio-return" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                <path d="M0,0 L0,6 L9,3 z" fill="#16a34a" />
+              </marker>
+            </defs>
+
+            {[
+              { x: 15, title: ar ? "ارتفاع الحرارة" : "Temperature rises", sub: ar ? "تغير المتغير" : "Initial change" },
+              { x: 215, title: ar ? "المستقبلات" : "Receptors", sub: ar ? "ترصد التغير" : "Detect the change" },
+              { x: 415, title: ar ? "تحت المهاد" : "Hypothalamus", sub: ar ? "مركز التحكم" : "Control center" },
+              { x: 615, title: ar ? "الأعضاء المنفذة" : "Effectors", sub: ar ? "الجلد والغدد العرقية" : "Skin and sweat glands" },
+              { x: 815, title: ar ? "فقدان الحرارة" : "Heat loss", sub: ar ? "انخفاض الحرارة" : "Temperature decreases" }
+            ].map((item, i) => (
+              <g key={i}>
+                <rect x={item.x} y="75" width="170" height="105" rx="16" fill={i === 4 ? "#dcfce7" : "#eff6ff"} stroke={i === 4 ? "#16a34a" : "#60a5fa"} strokeWidth="2" />
+                <text x={item.x + 85} y="118" textAnchor="middle" fontSize="17" fontWeight="bold" fill="#1e3a8a">{item.title}</text>
+                <text x={item.x + 85} y="148" textAnchor="middle" fontSize="13" fill="#475569">{item.sub}</text>
+                {i < 4 && (
+                  <path d={`M${item.x + 174} 127 H${item.x + 196}`} stroke="#2563eb" strokeWidth="3" fill="none" markerEnd="url(#physio-arrow)" />
+                )}
+              </g>
+            ))}
+
+            <path d="M900 195 V270 H100 V195" stroke="#16a34a" strokeWidth="3" strokeDasharray="8 6" fill="none" markerEnd="url(#physio-return)" />
+            <rect x="345" y="245" width="310" height="48" rx="12" fill="#f0fdf4" stroke="#16a34a" />
+            <text x="500" y="275" textAnchor="middle" fontSize="16" fontWeight="bold" fill="#166534">
+              {ar ? "تقل الاستجابة التغير الأصلي" : "Response opposes the initial change"}
+            </text>
+          </svg>
+        </div>
+
+        <div className="grid gap-3 sm:grid-cols-2">
+          <div className="rounded-xl bg-blue-50 p-4">
+            <h3 className="font-bold text-blue-900">
+              {ar ? "الاستجابة الفسيولوجية" : "Physiological response"}
+            </h3>
+            <p className="mt-2 text-sm leading-7 text-gray-700">
+              {ar
+                ? "يزداد التعرق وتتوسع الأوعية الدموية الجلدية، فيزداد فقدان الحرارة إلى البيئة."
+                : "Sweating increases and cutaneous blood vessels dilate, promoting heat loss to the environment."}
+            </p>
+          </div>
+          <div className="rounded-xl bg-green-50 p-4">
+            <h3 className="font-bold text-green-900">
+              {ar ? "النتيجة" : "Outcome"}
+            </h3>
+            <p className="mt-2 text-sm leading-7 text-gray-700">
+              {ar
+                ? "تنخفض درجة الحرارة باتجاه نطاقها الفسيولوجي، فتقل شدة الاستجابة التنظيمية."
+                : "Body temperature moves toward its physiological range, reducing the regulatory response."}
+            </p>
+          </div>
+        </div>
       </section>
 
       <section className="rounded-2xl border p-6 space-y-4">
