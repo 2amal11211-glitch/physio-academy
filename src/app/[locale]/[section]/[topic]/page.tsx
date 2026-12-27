@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { PhysiologyLesson } from "@/components/physiology-lesson";
+import PhysiologyLesson from "@/components/physiology-lesson";
 
 export default async function TopicPage({
   params,
