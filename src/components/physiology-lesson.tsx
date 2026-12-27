@@ -48,7 +48,6 @@ const lessons: Record<string, Lesson> = {
     ],
     refs: "OpenStax, Anatomy and Physiology 2e, Chapters 1 and 3.",
   },
-  "topic-4": {
 
   "topic-4": {
     title: ["فسيولوجيا العضلات", "Muscle Physiology"],
